@@ -1,0 +1,11398 @@
+[
+  {
+    "name": "'T Goy",
+    "stop_count": 4
+  },
+  {
+    "name": "'T Zand",
+    "stop_count": 2
+  },
+  {
+    "name": "'s Heeren Loo",
+    "stop_count": 2
+  },
+  {
+    "name": "'s-Graveland",
+    "stop_count": 13
+  },
+  {
+    "name": "'s-Gravendeel",
+    "stop_count": 21
+  },
+  {
+    "name": "'s-Gravenhage",
+    "stop_count": 833
+  },
+  {
+    "name": "'s-Gravenhage ",
+    "stop_count": 2
+  },
+  {
+    "name": "'s-Gravenmoer",
+    "stop_count": 6
+  },
+  {
+    "name": "'s-Gravenpolder",
+    "stop_count": 10
+  },
+  {
+    "name": "'s-Gravenzande",
+    "stop_count": 35
+  },
+  {
+    "name": "'s-Heer Abtskerke",
+    "stop_count": 1
+  },
+  {
+    "name": "'s-Heer Arendskerke",
+    "stop_count": 4
+  },
+  {
+    "name": "'s-Heer Hendrikskinderen",
+    "stop_count": 6
+  },
+  {
+    "name": "'s-Heerenberg",
+    "stop_count": 21
+  },
+  {
+    "name": "'s-Heerenbroek",
+    "stop_count": 8
+  },
+  {
+    "name": "'s-Heerenhoek",
+    "stop_count": 26
+  },
+  {
+    "name": "'s-Hertogenbosch",
+    "stop_count": 272
+  },
+  {
+    "name": "'t Goy",
+    "stop_count": 4
+  },
+  {
+    "name": "'t Harde",
+    "stop_count": 11
+  },
+  {
+    "name": "'t Hoekje",
+    "stop_count": 2
+  },
+  {
+    "name": "'t Horntje",
+    "stop_count": 3
+  },
+  {
+    "name": "'t Loo",
+    "stop_count": 11
+  },
+  {
+    "name": "'t Veld",
+    "stop_count": 14
+  },
+  {
+    "name": "'t Waar",
+    "stop_count": 3
+  },
+  {
+    "name": "'t Zand",
+    "stop_count": 3
+  },
+  {
+    "name": "'t Zandt",
+    "stop_count": 12
+  },
+  {
+    "name": "2e Exloërmond",
+    "stop_count": 28
+  },
+  {
+    "name": "Aachen",
+    "stop_count": 24
+  },
+  {
+    "name": "Aachen Hbf",
+    "stop_count": 1
+  },
+  {
+    "name": "Aachen West",
+    "stop_count": 1
+  },
+  {
+    "name": "Aadorp",
+    "stop_count": 6
+  },
+  {
+    "name": "Aagtdorp",
+    "stop_count": 6
+  },
+  {
+    "name": "Aagtekerke",
+    "stop_count": 4
+  },
+  {
+    "name": "Aalbeek",
+    "stop_count": 2
+  },
+  {
+    "name": "Aalden",
+    "stop_count": 6
+  },
+  {
+    "name": "Aalsmeer",
+    "stop_count": 63
+  },
+  {
+    "name": "Aalsmeerderbrug",
+    "stop_count": 8
+  },
+  {
+    "name": "Aalst",
+    "stop_count": 63
+  },
+  {
+    "name": "Aalst, Burgemeester Houtkoperweg",
+    "stop_count": 2
+  },
+  {
+    "name": "Aalsum",
+    "stop_count": 3
+  },
+  {
+    "name": "Aalten",
+    "stop_count": 31
+  },
+  {
+    "name": "Aardenburg",
+    "stop_count": 10
+  },
+  {
+    "name": "Aarlanderveen",
+    "stop_count": 6
+  },
+  {
+    "name": "Aarle Rixtel",
+    "stop_count": 16
+  },
+  {
+    "name": "Aartswoud",
+    "stop_count": 2
+  },
+  {
+    "name": "Abbega",
+    "stop_count": 1
+  },
+  {
+    "name": "Abbekerk",
+    "stop_count": 8
+  },
+  {
+    "name": "Abbenbroek",
+    "stop_count": 4
+  },
+  {
+    "name": "Abbenes",
+    "stop_count": 10
+  },
+  {
+    "name": "Abcoude",
+    "stop_count": 26
+  },
+  {
+    "name": "Absdale",
+    "stop_count": 6
+  },
+  {
+    "name": "Achel",
+    "stop_count": 10
+  },
+  {
+    "name": "Achlum",
+    "stop_count": 4
+  },
+  {
+    "name": "Achterveld",
+    "stop_count": 12
+  },
+  {
+    "name": "Achthoven",
+    "stop_count": 6
+  },
+  {
+    "name": "Achthuizen",
+    "stop_count": 8
+  },
+  {
+    "name": "Achtmaal",
+    "stop_count": 1
+  },
+  {
+    "name": "Acquoy",
+    "stop_count": 4
+  },
+  {
+    "name": "Adorp",
+    "stop_count": 10
+  },
+  {
+    "name": "Aduard",
+    "stop_count": 12
+  },
+  {
+    "name": "Aerdenhout",
+    "stop_count": 11
+  },
+  {
+    "name": "Aerdt",
+    "stop_count": 5
+  },
+  {
+    "name": "Afferden",
+    "stop_count": 24
+  },
+  {
+    "name": "Afsluitdijk",
+    "stop_count": 6
+  },
+  {
+    "name": "Agelo",
+    "stop_count": 2
+  },
+  {
+    "name": "Aijen",
+    "stop_count": 4
+  },
+  {
+    "name": "Akersloot",
+    "stop_count": 20
+  },
+  {
+    "name": "Akkrum",
+    "stop_count": 20
+  },
+  {
+    "name": "Akmarijp",
+    "stop_count": 4
+  },
+  {
+    "name": "Albergen",
+    "stop_count": 20
+  },
+  {
+    "name": "Alblasserdam",
+    "stop_count": 34
+  },
+  {
+    "name": "Alde Leie",
+    "stop_count": 6
+  },
+  {
+    "name": "Aldeboarn",
+    "stop_count": 8
+  },
+  {
+    "name": "Aldtsjerk",
+    "stop_count": 8
+  },
+  {
+    "name": "Aldwâld",
+    "stop_count": 4
+  },
+  {
+    "name": "Alem",
+    "stop_count": 2
+  },
+  {
+    "name": "Alkmaar",
+    "stop_count": 190
+  },
+  {
+    "name": "Allardsoog",
+    "stop_count": 2
+  },
+  {
+    "name": "Allingawier",
+    "stop_count": 4
+  },
+  {
+    "name": "Almelo",
+    "stop_count": 205
+  },
+  {
+    "name": "Almen",
+    "stop_count": 12
+  },
+  {
+    "name": "Almere",
+    "stop_count": 12
+  },
+  {
+    "name": "Almere Buiten",
+    "stop_count": 62
+  },
+  {
+    "name": "Almere Haven",
+    "stop_count": 24
+  },
+  {
+    "name": "Almere Hout",
+    "stop_count": 29
+  },
+  {
+    "name": "Almere Poort",
+    "stop_count": 33
+  },
+  {
+    "name": "Almere Stad",
+    "stop_count": 140
+  },
+  {
+    "name": "Almkerk",
+    "stop_count": 12
+  },
+  {
+    "name": "Alphen",
+    "stop_count": 33
+  },
+  {
+    "name": "Alphen A/D Rijn",
+    "stop_count": 12
+  },
+  {
+    "name": "Alphen a/d Rijn",
+    "stop_count": 153
+  },
+  {
+    "name": "Alphen aan den Rijn",
+    "stop_count": 6
+  },
+  {
+    "name": "Alteveer",
+    "stop_count": 14
+  },
+  {
+    "name": "Altforst",
+    "stop_count": 6
+  },
+  {
+    "name": "Altweerterheide",
+    "stop_count": 1
+  },
+  {
+    "name": "Alverna",
+    "stop_count": 13
+  },
+  {
+    "name": "Ambt Delden",
+    "stop_count": 1
+  },
+  {
+    "name": "Ameide",
+    "stop_count": 14
+  },
+  {
+    "name": "America",
+    "stop_count": 2
+  },
+  {
+    "name": "Amerongen",
+    "stop_count": 6
+  },
+  {
+    "name": "Amersfoort",
+    "stop_count": 329
+  },
+  {
+    "name": "Ammerstol",
+    "stop_count": 2
+  },
+  {
+    "name": "Ammerzoden",
+    "stop_count": 15
+  },
+  {
+    "name": "Amstelhoek",
+    "stop_count": 5
+  },
+  {
+    "name": "Amstelveen",
+    "stop_count": 193
+  },
+  {
+    "name": "Amstenrade",
+    "stop_count": 6
+  },
+  {
+    "name": "Amsterdam",
+    "stop_count": 1916
+  },
+  {
+    "name": "Amsterdamscheveld",
+    "stop_count": 2
+  },
+  {
+    "name": "Andel",
+    "stop_count": 18
+  },
+  {
+    "name": "Andelst",
+    "stop_count": 11
+  },
+  {
+    "name": "Anderen",
+    "stop_count": 2
+  },
+  {
+    "name": "Andijk",
+    "stop_count": 27
+  },
+  {
+    "name": "Ane",
+    "stop_count": 10
+  },
+  {
+    "name": "Angeren",
+    "stop_count": 11
+  },
+  {
+    "name": "Angerlo",
+    "stop_count": 5
+  },
+  {
+    "name": "Anholt",
+    "stop_count": 2
+  },
+  {
+    "name": "Anjum",
+    "stop_count": 2
+  },
+  {
+    "name": "Ankeveen",
+    "stop_count": 14
+  },
+  {
+    "name": "Ankum",
+    "stop_count": 4
+  },
+  {
+    "name": "Anloo",
+    "stop_count": 6
+  },
+  {
+    "name": "Anna Jacobapolder",
+    "stop_count": 5
+  },
+  {
+    "name": "Anna Paulowna",
+    "stop_count": 12
+  },
+  {
+    "name": "Annen",
+    "stop_count": 15
+  },
+  {
+    "name": "Annerveenschekanaal",
+    "stop_count": 6
+  },
+  {
+    "name": "Antwerpen",
+    "stop_count": 3
+  },
+  {
+    "name": "Apeldoorn",
+    "stop_count": 387
+  },
+  {
+    "name": "Apeldoorn De Maten",
+    "stop_count": 1
+  },
+  {
+    "name": "Appel",
+    "stop_count": 4
+  },
+  {
+    "name": "Appelscha",
+    "stop_count": 27
+  },
+  {
+    "name": "Appeltern",
+    "stop_count": 7
+  },
+  {
+    "name": "Appingedam",
+    "stop_count": 38
+  },
+  {
+    "name": "Arcen",
+    "stop_count": 9
+  },
+  {
+    "name": "Arensgenhout",
+    "stop_count": 4
+  },
+  {
+    "name": "Arkel",
+    "stop_count": 25
+  },
+  {
+    "name": "Arnemuiden",
+    "stop_count": 10
+  },
+  {
+    "name": "Arnhem",
+    "stop_count": 448
+  },
+  {
+    "name": "Arnhem Centraal",
+    "stop_count": 5
+  },
+  {
+    "name": "Arnhem Velperpoort",
+    "stop_count": 2
+  },
+  {
+    "name": "Arriën",
+    "stop_count": 2
+  },
+  {
+    "name": "Arum",
+    "stop_count": 12
+  },
+  {
+    "name": "Asch",
+    "stop_count": 6
+  },
+  {
+    "name": "Asenray",
+    "stop_count": 6
+  },
+  {
+    "name": "Asperen",
+    "stop_count": 18
+  },
+  {
+    "name": "Assen",
+    "stop_count": 213
+  },
+  {
+    "name": "Assendelft",
+    "stop_count": 50
+  },
+  {
+    "name": "Assenede",
+    "stop_count": 1
+  },
+  {
+    "name": "Asten",
+    "stop_count": 16
+  },
+  {
+    "name": "Augsbuert-Lytsewâld",
+    "stop_count": 1
+  },
+  {
+    "name": "Augustinusga",
+    "stop_count": 7
+  },
+  {
+    "name": "Austerlitz",
+    "stop_count": 15
+  },
+  {
+    "name": "Avantis",
+    "stop_count": 5
+  },
+  {
+    "name": "Avenhorn",
+    "stop_count": 8
+  },
+  {
+    "name": "Axel",
+    "stop_count": 26
+  },
+  {
+    "name": "Azewijn",
+    "stop_count": 2
+  },
+  {
+    "name": "Baaiduinen",
+    "stop_count": 4
+  },
+  {
+    "name": "Baak",
+    "stop_count": 4
+  },
+  {
+    "name": "Baambrugge",
+    "stop_count": 12
+  },
+  {
+    "name": "Baard",
+    "stop_count": 2
+  },
+  {
+    "name": "Baarland",
+    "stop_count": 6
+  },
+  {
+    "name": "Baarle-Nassau",
+    "stop_count": 33
+  },
+  {
+    "name": "Baarlo",
+    "stop_count": 10
+  },
+  {
+    "name": "Baarn",
+    "stop_count": 34
+  },
+  {
+    "name": "Baarschot",
+    "stop_count": 4
+  },
+  {
+    "name": "Babberich",
+    "stop_count": 10
+  },
+  {
+    "name": "Babylonienbroek",
+    "stop_count": 4
+  },
+  {
+    "name": "Babyloniënbroek",
+    "stop_count": 2
+  },
+  {
+    "name": "Bad Nieuweschans",
+    "stop_count": 16
+  },
+  {
+    "name": "Badhoevedorp",
+    "stop_count": 48
+  },
+  {
+    "name": "Baexem",
+    "stop_count": 10
+  },
+  {
+    "name": "Baflo",
+    "stop_count": 7
+  },
+  {
+    "name": "Baijum",
+    "stop_count": 1
+  },
+  {
+    "name": "Bakel",
+    "stop_count": 17
+  },
+  {
+    "name": "Bakhuizen",
+    "stop_count": 4
+  },
+  {
+    "name": "Bakkeveen",
+    "stop_count": 16
+  },
+  {
+    "name": "Bakkum",
+    "stop_count": 8
+  },
+  {
+    "name": "Balgoij",
+    "stop_count": 4
+  },
+  {
+    "name": "Balinge",
+    "stop_count": 2
+  },
+  {
+    "name": "Balk",
+    "stop_count": 10
+  },
+  {
+    "name": "Balkbrug",
+    "stop_count": 30
+  },
+  {
+    "name": "Ballum",
+    "stop_count": 12
+  },
+  {
+    "name": "Banholt",
+    "stop_count": 6
+  },
+  {
+    "name": "Bant",
+    "stop_count": 1
+  },
+  {
+    "name": "Bantega",
+    "stop_count": 1
+  },
+  {
+    "name": "Barchem",
+    "stop_count": 13
+  },
+  {
+    "name": "Barendrecht",
+    "stop_count": 129
+  },
+  {
+    "name": "Bareveld",
+    "stop_count": 3
+  },
+  {
+    "name": "Barger-Compascuum",
+    "stop_count": 10
+  },
+  {
+    "name": "Barger-Oosterveen",
+    "stop_count": 8
+  },
+  {
+    "name": "Barger-Oosterveld",
+    "stop_count": 12
+  },
+  {
+    "name": "Barlage",
+    "stop_count": 6
+  },
+  {
+    "name": "Barlo",
+    "stop_count": 4
+  },
+  {
+    "name": "Barneveld",
+    "stop_count": 66
+  },
+  {
+    "name": "Barnflair",
+    "stop_count": 6
+  },
+  {
+    "name": "Barsingerhorn",
+    "stop_count": 14
+  },
+  {
+    "name": "Bartlehiem",
+    "stop_count": 2
+  },
+  {
+    "name": "Batenburg",
+    "stop_count": 3
+  },
+  {
+    "name": "Bathmen",
+    "stop_count": 24
+  },
+  {
+    "name": "Bauchem",
+    "stop_count": 4
+  },
+  {
+    "name": "Bavel",
+    "stop_count": 11
+  },
+  {
+    "name": "Bears",
+    "stop_count": 4
+  },
+  {
+    "name": "Beckum",
+    "stop_count": 10
+  },
+  {
+    "name": "Bedum",
+    "stop_count": 19
+  },
+  {
+    "name": "Beegden",
+    "stop_count": 6
+  },
+  {
+    "name": "Beek",
+    "stop_count": 46
+  },
+  {
+    "name": "Beek en Donk",
+    "stop_count": 36
+  },
+  {
+    "name": "Beek-Elsloo",
+    "stop_count": 7
+  },
+  {
+    "name": "Beekbergen",
+    "stop_count": 33
+  },
+  {
+    "name": "Beemte Broekland",
+    "stop_count": 1
+  },
+  {
+    "name": "Beers",
+    "stop_count": 8
+  },
+  {
+    "name": "Beerta",
+    "stop_count": 15
+  },
+  {
+    "name": "Beerze",
+    "stop_count": 4
+  },
+  {
+    "name": "Beerzerhaar",
+    "stop_count": 1
+  },
+  {
+    "name": "Beerzerveld",
+    "stop_count": 3
+  },
+  {
+    "name": "Beesd",
+    "stop_count": 14
+  },
+  {
+    "name": "Beesel",
+    "stop_count": 4
+  },
+  {
+    "name": "Beets",
+    "stop_count": 8
+  },
+  {
+    "name": "Beetsterzwaag",
+    "stop_count": 14
+  },
+  {
+    "name": "Beilen",
+    "stop_count": 35
+  },
+  {
+    "name": "Beinsdorp",
+    "stop_count": 7
+  },
+  {
+    "name": "Belfeld",
+    "stop_count": 16
+  },
+  {
+    "name": "Bellingwolde",
+    "stop_count": 31
+  },
+  {
+    "name": "Belt Schutsloot",
+    "stop_count": 4
+  },
+  {
+    "name": "Beltrum",
+    "stop_count": 2
+  },
+  {
+    "name": "Bemelen",
+    "stop_count": 12
+  },
+  {
+    "name": "Bemmel",
+    "stop_count": 30
+  },
+  {
+    "name": "Beneden-Leeuwen",
+    "stop_count": 10
+  },
+  {
+    "name": "Bennebroek",
+    "stop_count": 17
+  },
+  {
+    "name": "Bennekom",
+    "stop_count": 21
+  },
+  {
+    "name": "Benningbroek",
+    "stop_count": 4
+  },
+  {
+    "name": "Benschop",
+    "stop_count": 32
+  },
+  {
+    "name": "Bentelo",
+    "stop_count": 12
+  },
+  {
+    "name": "Benthuizen",
+    "stop_count": 8
+  },
+  {
+    "name": "Bentveld",
+    "stop_count": 2
+  },
+  {
+    "name": "Berg En Dal",
+    "stop_count": 1
+  },
+  {
+    "name": "Berg En Terblijt",
+    "stop_count": 6
+  },
+  {
+    "name": "Berg a/d Maas",
+    "stop_count": 8
+  },
+  {
+    "name": "Berg en Dal",
+    "stop_count": 9
+  },
+  {
+    "name": "Bergambacht",
+    "stop_count": 20
+  },
+  {
+    "name": "Bergeijk",
+    "stop_count": 32
+  },
+  {
+    "name": "Bergen",
+    "stop_count": 17
+  },
+  {
+    "name": "Bergen Aan Zee",
+    "stop_count": 1
+  },
+  {
+    "name": "Bergen NH",
+    "stop_count": 32
+  },
+  {
+    "name": "Bergen Op Zoom",
+    "stop_count": 8
+  },
+  {
+    "name": "Bergen aan Zee",
+    "stop_count": 6
+  },
+  {
+    "name": "Bergen op Zoom",
+    "stop_count": 118
+  },
+  {
+    "name": "Bergentheim",
+    "stop_count": 16
+  },
+  {
+    "name": "Bergharen",
+    "stop_count": 6
+  },
+  {
+    "name": "Berghem",
+    "stop_count": 28
+  },
+  {
+    "name": "Bergschenhoek",
+    "stop_count": 39
+  },
+  {
+    "name": "Beringe",
+    "stop_count": 6
+  },
+  {
+    "name": "Berkel En Rodenrijs",
+    "stop_count": 3
+  },
+  {
+    "name": "Berkel en Rodenrijs",
+    "stop_count": 38
+  },
+  {
+    "name": "Berkel-Enschot",
+    "stop_count": 24
+  },
+  {
+    "name": "Berkenwoude",
+    "stop_count": 20
+  },
+  {
+    "name": "Berkhout",
+    "stop_count": 20
+  },
+  {
+    "name": "Berlicum",
+    "stop_count": 14
+  },
+  {
+    "name": "Berltsum",
+    "stop_count": 10
+  },
+  {
+    "name": "Best",
+    "stop_count": 51
+  },
+  {
+    "name": "Beugen",
+    "stop_count": 5
+  },
+  {
+    "name": "Beukers",
+    "stop_count": 2
+  },
+  {
+    "name": "Beuningen",
+    "stop_count": 43
+  },
+  {
+    "name": "Beuningen Gld",
+    "stop_count": 2
+  },
+  {
+    "name": "Beusichem",
+    "stop_count": 16
+  },
+  {
+    "name": "Beverwijk",
+    "stop_count": 68
+  },
+  {
+    "name": "Biddinghuizen",
+    "stop_count": 20
+  },
+  {
+    "name": "Bierum",
+    "stop_count": 5
+  },
+  {
+    "name": "Biervliet",
+    "stop_count": 8
+  },
+  {
+    "name": "Biest-Houtakker",
+    "stop_count": 4
+  },
+  {
+    "name": "Biezelinge",
+    "stop_count": 10
+  },
+  {
+    "name": "Biezenmortel",
+    "stop_count": 11
+  },
+  {
+    "name": "Biggekerke",
+    "stop_count": 8
+  },
+  {
+    "name": "Bilthoven",
+    "stop_count": 61
+  },
+  {
+    "name": "Bingelrade",
+    "stop_count": 2
+  },
+  {
+    "name": "Bitgum",
+    "stop_count": 4
+  },
+  {
+    "name": "Bitgummole",
+    "stop_count": 8
+  },
+  {
+    "name": "Bladel",
+    "stop_count": 22
+  },
+  {
+    "name": "Blaricum",
+    "stop_count": 19
+  },
+  {
+    "name": "Blauwe Hand",
+    "stop_count": 4
+  },
+  {
+    "name": "Blauwe Sluis",
+    "stop_count": 2
+  },
+  {
+    "name": "Blauwe Stad",
+    "stop_count": 2
+  },
+  {
+    "name": "Blauwhuis",
+    "stop_count": 2
+  },
+  {
+    "name": "Bleiswijk",
+    "stop_count": 28
+  },
+  {
+    "name": "Blerick",
+    "stop_count": 65
+  },
+  {
+    "name": "Blesdijke",
+    "stop_count": 6
+  },
+  {
+    "name": "Bleskensgraaf",
+    "stop_count": 25
+  },
+  {
+    "name": "Blessum",
+    "stop_count": 1
+  },
+  {
+    "name": "Blije",
+    "stop_count": 9
+  },
+  {
+    "name": "Blijham",
+    "stop_count": 19
+  },
+  {
+    "name": "Blitterswijck",
+    "stop_count": 2
+  },
+  {
+    "name": "Bloemendaal",
+    "stop_count": 24
+  },
+  {
+    "name": "Blokker",
+    "stop_count": 13
+  },
+  {
+    "name": "Blokzijl",
+    "stop_count": 2
+  },
+  {
+    "name": "Boarnwert",
+    "stop_count": 3
+  },
+  {
+    "name": "Boazum",
+    "stop_count": 6
+  },
+  {
+    "name": "Bocholt",
+    "stop_count": 24
+  },
+  {
+    "name": "Bocholtz",
+    "stop_count": 14
+  },
+  {
+    "name": "Bodegraven",
+    "stop_count": 35
+  },
+  {
+    "name": "Bodegraven-Reeuwijk",
+    "stop_count": 1
+  },
+  {
+    "name": "Boekel",
+    "stop_count": 24
+  },
+  {
+    "name": "Boekelo",
+    "stop_count": 24
+  },
+  {
+    "name": "Boelenslaan",
+    "stop_count": 4
+  },
+  {
+    "name": "Boer",
+    "stop_count": 1
+  },
+  {
+    "name": "Boerakker",
+    "stop_count": 9
+  },
+  {
+    "name": "Boerdonk",
+    "stop_count": 3
+  },
+  {
+    "name": "Boerenhol",
+    "stop_count": 2
+  },
+  {
+    "name": "Boerhaar",
+    "stop_count": 1
+  },
+  {
+    "name": "Boesingheliede",
+    "stop_count": 2
+  },
+  {
+    "name": "Boijl",
+    "stop_count": 8
+  },
+  {
+    "name": "Bokhoven",
+    "stop_count": 2
+  },
+  {
+    "name": "Boksum",
+    "stop_count": 4
+  },
+  {
+    "name": "Bolnes",
+    "stop_count": 2
+  },
+  {
+    "name": "Bolsward",
+    "stop_count": 33
+  },
+  {
+    "name": "Bontebok",
+    "stop_count": 1
+  },
+  {
+    "name": "Bontebrug",
+    "stop_count": 2
+  },
+  {
+    "name": "Boornbergum",
+    "stop_count": 8
+  },
+  {
+    "name": "Boornzwaag",
+    "stop_count": 2
+  },
+  {
+    "name": "Borculo",
+    "stop_count": 30
+  },
+  {
+    "name": "Borger",
+    "stop_count": 26
+  },
+  {
+    "name": "Borgercompagnie",
+    "stop_count": 2
+  },
+  {
+    "name": "Borgharen",
+    "stop_count": 10
+  },
+  {
+    "name": "Borgsweer",
+    "stop_count": 4
+  },
+  {
+    "name": "Borkel",
+    "stop_count": 8
+  },
+  {
+    "name": "Born",
+    "stop_count": 15
+  },
+  {
+    "name": "Borne",
+    "stop_count": 124
+  },
+  {
+    "name": "Bornerbroek",
+    "stop_count": 13
+  },
+  {
+    "name": "Borssele",
+    "stop_count": 10
+  },
+  {
+    "name": "Bosch en Duin",
+    "stop_count": 2
+  },
+  {
+    "name": "Boskamp",
+    "stop_count": 16
+  },
+  {
+    "name": "Boskoop",
+    "stop_count": 34
+  },
+  {
+    "name": "Bosschenhoofd",
+    "stop_count": 9
+  },
+  {
+    "name": "Botlek",
+    "stop_count": 17
+  },
+  {
+    "name": "Botlek Rotterdam",
+    "stop_count": 3
+  },
+  {
+    "name": "Boukoul",
+    "stop_count": 3
+  },
+  {
+    "name": "Bourtange",
+    "stop_count": 13
+  },
+  {
+    "name": "Boven Pekela",
+    "stop_count": 12
+  },
+  {
+    "name": "Boven-Hardinxveld",
+    "stop_count": 3
+  },
+  {
+    "name": "Boven-Leeuwen",
+    "stop_count": 8
+  },
+  {
+    "name": "Bovenkarspel",
+    "stop_count": 8
+  },
+  {
+    "name": "Bovensmilde",
+    "stop_count": 8
+  },
+  {
+    "name": "Boxmeer",
+    "stop_count": 27
+  },
+  {
+    "name": "Boxtel",
+    "stop_count": 47
+  },
+  {
+    "name": "Braamt",
+    "stop_count": 2
+  },
+  {
+    "name": "Brakel",
+    "stop_count": 11
+  },
+  {
+    "name": "Brammelo",
+    "stop_count": 8
+  },
+  {
+    "name": "Brandwijk",
+    "stop_count": 8
+  },
+  {
+    "name": "Brantgum",
+    "stop_count": 2
+  },
+  {
+    "name": "Breda",
+    "stop_count": 335
+  },
+  {
+    "name": "Bredevoort",
+    "stop_count": 2
+  },
+  {
+    "name": "Breedenbroek",
+    "stop_count": 12
+  },
+  {
+    "name": "Breedeweg",
+    "stop_count": 3
+  },
+  {
+    "name": "Breezand",
+    "stop_count": 24
+  },
+  {
+    "name": "Breezanddijk",
+    "stop_count": 1
+  },
+  {
+    "name": "Breskens",
+    "stop_count": 37
+  },
+  {
+    "name": "Breugel",
+    "stop_count": 11
+  },
+  {
+    "name": "Breukelen",
+    "stop_count": 37
+  },
+  {
+    "name": "Breukeleveen",
+    "stop_count": 4
+  },
+  {
+    "name": "Brielle",
+    "stop_count": 45
+  },
+  {
+    "name": "Brijdorpe",
+    "stop_count": 4
+  },
+  {
+    "name": "Britsum",
+    "stop_count": 4
+  },
+  {
+    "name": "Britswert",
+    "stop_count": 2
+  },
+  {
+    "name": "Broek",
+    "stop_count": 8
+  },
+  {
+    "name": "Broek Op Langedijk",
+    "stop_count": 8
+  },
+  {
+    "name": "Broek in Waterland",
+    "stop_count": 6
+  },
+  {
+    "name": "Broek op Langedijk",
+    "stop_count": 4
+  },
+  {
+    "name": "Broekhuizen",
+    "stop_count": 4
+  },
+  {
+    "name": "Broekhuizenvorst",
+    "stop_count": 6
+  },
+  {
+    "name": "Broekland",
+    "stop_count": 2
+  },
+  {
+    "name": "Broeksterwâld",
+    "stop_count": 2
+  },
+  {
+    "name": "Brommelen",
+    "stop_count": 2
+  },
+  {
+    "name": "Bronkhorst",
+    "stop_count": 3
+  },
+  {
+    "name": "Brouwershaven",
+    "stop_count": 13
+  },
+  {
+    "name": "Bruchem",
+    "stop_count": 6
+  },
+  {
+    "name": "Brucht",
+    "stop_count": 6
+  },
+  {
+    "name": "Bruchterveld",
+    "stop_count": 14
+  },
+  {
+    "name": "Brugge",
+    "stop_count": 18
+  },
+  {
+    "name": "Bruinehaar",
+    "stop_count": 1
+  },
+  {
+    "name": "Bruinisse",
+    "stop_count": 14
+  },
+  {
+    "name": "Bruisterbosch",
+    "stop_count": 2
+  },
+  {
+    "name": "Brummen",
+    "stop_count": 33
+  },
+  {
+    "name": "Brunssum",
+    "stop_count": 58
+  },
+  {
+    "name": "Buchten",
+    "stop_count": 6
+  },
+  {
+    "name": "Budel",
+    "stop_count": 19
+  },
+  {
+    "name": "Budel-Dorplein",
+    "stop_count": 12
+  },
+  {
+    "name": "Budel-Schoot",
+    "stop_count": 5
+  },
+  {
+    "name": "Buggenum",
+    "stop_count": 2
+  },
+  {
+    "name": "Buinen",
+    "stop_count": 6
+  },
+  {
+    "name": "Buinerveen",
+    "stop_count": 4
+  },
+  {
+    "name": "Buitenkaag",
+    "stop_count": 12
+  },
+  {
+    "name": "Buitenpost",
+    "stop_count": 26
+  },
+  {
+    "name": "Bunde",
+    "stop_count": 11
+  },
+  {
+    "name": "Bunne",
+    "stop_count": 2
+  },
+  {
+    "name": "Bunnik",
+    "stop_count": 11
+  },
+  {
+    "name": "Bunschoten",
+    "stop_count": 10
+  },
+  {
+    "name": "Bunschoten-Spakenburg",
+    "stop_count": 20
+  },
+  {
+    "name": "Burdaard",
+    "stop_count": 2
+  },
+  {
+    "name": "Buren",
+    "stop_count": 14
+  },
+  {
+    "name": "Burgerbrug",
+    "stop_count": 6
+  },
+  {
+    "name": "Burgh",
+    "stop_count": 6
+  },
+  {
+    "name": "Burgh-Haamstede",
+    "stop_count": 3
+  },
+  {
+    "name": "Burgh-Sluis",
+    "stop_count": 2
+  },
+  {
+    "name": "Burgum",
+    "stop_count": 14
+  },
+  {
+    "name": "Burgwerd",
+    "stop_count": 4
+  },
+  {
+    "name": "Burum",
+    "stop_count": 2
+  },
+  {
+    "name": "Bussloo",
+    "stop_count": 3
+  },
+  {
+    "name": "Bussum",
+    "stop_count": 56
+  },
+  {
+    "name": "Buttinge",
+    "stop_count": 2
+  },
+  {
+    "name": "Buurmalsen",
+    "stop_count": 10
+  },
+  {
+    "name": "Buurse",
+    "stop_count": 13
+  },
+  {
+    "name": "Cabauw",
+    "stop_count": 6
+  },
+  {
+    "name": "Cabauw/Zevender",
+    "stop_count": 12
+  },
+  {
+    "name": "Cadier en Keer",
+    "stop_count": 10
+  },
+  {
+    "name": "Cadzand",
+    "stop_count": 1
+  },
+  {
+    "name": "Cadzand-Bad",
+    "stop_count": 18
+  },
+  {
+    "name": "Cadzand-Dorp",
+    "stop_count": 4
+  },
+  {
+    "name": "Callantsoog",
+    "stop_count": 22
+  },
+  {
+    "name": "Camperduin",
+    "stop_count": 1
+  },
+  {
+    "name": "Capelle Ad Ijssel",
+    "stop_count": 2
+  },
+  {
+    "name": "Capelle aan den IJssel",
+    "stop_count": 136
+  },
+  {
+    "name": "Castelre",
+    "stop_count": 2
+  },
+  {
+    "name": "Castenray",
+    "stop_count": 8
+  },
+  {
+    "name": "Casteren",
+    "stop_count": 4
+  },
+  {
+    "name": "Castricum",
+    "stop_count": 49
+  },
+  {
+    "name": "Castricum Aan Zee",
+    "stop_count": 2
+  },
+  {
+    "name": "Catsop",
+    "stop_count": 1
+  },
+  {
+    "name": "Chaam",
+    "stop_count": 16
+  },
+  {
+    "name": "Chevremont",
+    "stop_count": 1
+  },
+  {
+    "name": "Clinge",
+    "stop_count": 17
+  },
+  {
+    "name": "Coevorden",
+    "stop_count": 24
+  },
+  {
+    "name": "Colijnsplaat",
+    "stop_count": 11
+  },
+  {
+    "name": "Colmont",
+    "stop_count": 2
+  },
+  {
+    "name": "Cornwerd",
+    "stop_count": 4
+  },
+  {
+    "name": "Cothen",
+    "stop_count": 6
+  },
+  {
+    "name": "Creil",
+    "stop_count": 6
+  },
+  {
+    "name": "Cromvoirt",
+    "stop_count": 10
+  },
+  {
+    "name": "Cruquius",
+    "stop_count": 14
+  },
+  {
+    "name": "Cuijk",
+    "stop_count": 46
+  },
+  {
+    "name": "Culemborg",
+    "stop_count": 36
+  },
+  {
+    "name": "Daarle",
+    "stop_count": 4
+  },
+  {
+    "name": "Daarlerveen",
+    "stop_count": 4
+  },
+  {
+    "name": "Dalem",
+    "stop_count": 2
+  },
+  {
+    "name": "Dalen",
+    "stop_count": 9
+  },
+  {
+    "name": "Dalerpeel",
+    "stop_count": 14
+  },
+  {
+    "name": "Dalfsen",
+    "stop_count": 42
+  },
+  {
+    "name": "Dalmsholte",
+    "stop_count": 4
+  },
+  {
+    "name": "Damme",
+    "stop_count": 1
+  },
+  {
+    "name": "Damwoude",
+    "stop_count": 2
+  },
+  {
+    "name": "Damwâld",
+    "stop_count": 16
+  },
+  {
+    "name": "De Bilt",
+    "stop_count": 21
+  },
+  {
+    "name": "De Blesse",
+    "stop_count": 14
+  },
+  {
+    "name": "De Cocksdorp",
+    "stop_count": 17
+  },
+  {
+    "name": "De Falom",
+    "stop_count": 3
+  },
+  {
+    "name": "De Glind",
+    "stop_count": 10
+  },
+  {
+    "name": "De Goorn",
+    "stop_count": 6
+  },
+  {
+    "name": "De Heen",
+    "stop_count": 10
+  },
+  {
+    "name": "De Heurne",
+    "stop_count": 4
+  },
+  {
+    "name": "De Hilte",
+    "stop_count": 4
+  },
+  {
+    "name": "De Hoef",
+    "stop_count": 20
+  },
+  {
+    "name": "De Hoeve",
+    "stop_count": 1
+  },
+  {
+    "name": "De Hoge Veluwe",
+    "stop_count": 8
+  },
+  {
+    "name": "De Horst",
+    "stop_count": 3
+  },
+  {
+    "name": "De Hutten",
+    "stop_count": 2
+  },
+  {
+    "name": "De Kiel",
+    "stop_count": 8
+  },
+  {
+    "name": "De Klomp",
+    "stop_count": 10
+  },
+  {
+    "name": "De Knipe",
+    "stop_count": 4
+  },
+  {
+    "name": "De Koog",
+    "stop_count": 22
+  },
+  {
+    "name": "De Krieger",
+    "stop_count": 3
+  },
+  {
+    "name": "De Krim",
+    "stop_count": 22
+  },
+  {
+    "name": "De Kwakel",
+    "stop_count": 17
+  },
+  {
+    "name": "De Lier",
+    "stop_count": 14
+  },
+  {
+    "name": "De Lutte",
+    "stop_count": 8
+  },
+  {
+    "name": "De Meern",
+    "stop_count": 45
+  },
+  {
+    "name": "De Moer",
+    "stop_count": 2
+  },
+  {
+    "name": "De Mortel",
+    "stop_count": 4
+  },
+  {
+    "name": "De Poffert",
+    "stop_count": 4
+  },
+  {
+    "name": "De Punt",
+    "stop_count": 8
+  },
+  {
+    "name": "De Rijp",
+    "stop_count": 11
+  },
+  {
+    "name": "De Rips",
+    "stop_count": 10
+  },
+  {
+    "name": "De Schiphorst",
+    "stop_count": 1
+  },
+  {
+    "name": "De Skâns-Oostmahorn",
+    "stop_count": 1
+  },
+  {
+    "name": "De Stapel",
+    "stop_count": 2
+  },
+  {
+    "name": "De Steeg",
+    "stop_count": 8
+  },
+  {
+    "name": "De Stolpen",
+    "stop_count": 1
+  },
+  {
+    "name": "De Tike",
+    "stop_count": 3
+  },
+  {
+    "name": "De Valk",
+    "stop_count": 8
+  },
+  {
+    "name": "De Valom",
+    "stop_count": 1
+  },
+  {
+    "name": "De Veenhoop",
+    "stop_count": 1
+  },
+  {
+    "name": "De Velde",
+    "stop_count": 4
+  },
+  {
+    "name": "De Waal",
+    "stop_count": 8
+  },
+  {
+    "name": "De Weel",
+    "stop_count": 2
+  },
+  {
+    "name": "De Weere",
+    "stop_count": 8
+  },
+  {
+    "name": "De Westereen",
+    "stop_count": 17
+  },
+  {
+    "name": "De Wijk",
+    "stop_count": 4
+  },
+  {
+    "name": "De Wilgen",
+    "stop_count": 6
+  },
+  {
+    "name": "De Wilp",
+    "stop_count": 8
+  },
+  {
+    "name": "De Worp",
+    "stop_count": 10
+  },
+  {
+    "name": "De Zande",
+    "stop_count": 4
+  },
+  {
+    "name": "De Zilk",
+    "stop_count": 4
+  },
+  {
+    "name": "Dearsum",
+    "stop_count": 2
+  },
+  {
+    "name": "Dedemsvaart",
+    "stop_count": 45
+  },
+  {
+    "name": "Dedgum",
+    "stop_count": 4
+  },
+  {
+    "name": "Deelen",
+    "stop_count": 2
+  },
+  {
+    "name": "Deest",
+    "stop_count": 2
+  },
+  {
+    "name": "Deil",
+    "stop_count": 10
+  },
+  {
+    "name": "Deinum",
+    "stop_count": 3
+  },
+  {
+    "name": "Delden",
+    "stop_count": 17
+  },
+  {
+    "name": "Delfgauw",
+    "stop_count": 18
+  },
+  {
+    "name": "Delfstrahuizen",
+    "stop_count": 8
+  },
+  {
+    "name": "Delft",
+    "stop_count": 248
+  },
+  {
+    "name": "Delfzijl",
+    "stop_count": 72
+  },
+  {
+    "name": "Delfzijl West",
+    "stop_count": 1
+  },
+  {
+    "name": "Delwijnen",
+    "stop_count": 2
+  },
+  {
+    "name": "Demen",
+    "stop_count": 3
+  },
+  {
+    "name": "Den Andel",
+    "stop_count": 5
+  },
+  {
+    "name": "Den Bommel",
+    "stop_count": 13
+  },
+  {
+    "name": "Den Burg",
+    "stop_count": 39
+  },
+  {
+    "name": "Den Dolder",
+    "stop_count": 12
+  },
+  {
+    "name": "Den Dungen",
+    "stop_count": 13
+  },
+  {
+    "name": "Den Haag",
+    "stop_count": 385
+  },
+  {
+    "name": "Den Ham",
+    "stop_count": 24
+  },
+  {
+    "name": "Den Helder",
+    "stop_count": 116
+  },
+  {
+    "name": "Den Hoorn",
+    "stop_count": 39
+  },
+  {
+    "name": "Den Hout",
+    "stop_count": 10
+  },
+  {
+    "name": "Den Ilp",
+    "stop_count": 18
+  },
+  {
+    "name": "Den Nul",
+    "stop_count": 6
+  },
+  {
+    "name": "Den Oever",
+    "stop_count": 8
+  },
+  {
+    "name": "Den Oosterhuis",
+    "stop_count": 6
+  },
+  {
+    "name": "Den Osse",
+    "stop_count": 4
+  },
+  {
+    "name": "Denekamp",
+    "stop_count": 23
+  },
+  {
+    "name": "Deurne",
+    "stop_count": 60
+  },
+  {
+    "name": "Deurningen",
+    "stop_count": 4
+  },
+  {
+    "name": "Deursen en Dennenburg",
+    "stop_count": 4
+  },
+  {
+    "name": "Deurze",
+    "stop_count": 2
+  },
+  {
+    "name": "Deventer",
+    "stop_count": 231
+  },
+  {
+    "name": "Didam",
+    "stop_count": 20
+  },
+  {
+    "name": "Dieden",
+    "stop_count": 1
+  },
+  {
+    "name": "Diemen",
+    "stop_count": 76
+  },
+  {
+    "name": "Diepenheim",
+    "stop_count": 12
+  },
+  {
+    "name": "Diepenveen",
+    "stop_count": 11
+  },
+  {
+    "name": "Dieren",
+    "stop_count": 59
+  },
+  {
+    "name": "Diessen",
+    "stop_count": 14
+  },
+  {
+    "name": "Dieteren",
+    "stop_count": 2
+  },
+  {
+    "name": "Diever",
+    "stop_count": 13
+  },
+  {
+    "name": "Dieverbrug",
+    "stop_count": 4
+  },
+  {
+    "name": "Diffelen",
+    "stop_count": 2
+  },
+  {
+    "name": "Dijken",
+    "stop_count": 2
+  },
+  {
+    "name": "Dijkerhoek",
+    "stop_count": 6
+  },
+  {
+    "name": "Dijkshoek",
+    "stop_count": 2
+  },
+  {
+    "name": "Dinteloord",
+    "stop_count": 11
+  },
+  {
+    "name": "Dinxperlo",
+    "stop_count": 13
+  },
+  {
+    "name": "Dinxterveen",
+    "stop_count": 6
+  },
+  {
+    "name": "Dirkshorn",
+    "stop_count": 12
+  },
+  {
+    "name": "Dirksland",
+    "stop_count": 6
+  },
+  {
+    "name": "Dishoek",
+    "stop_count": 6
+  },
+  {
+    "name": "Dodewaard",
+    "stop_count": 13
+  },
+  {
+    "name": "Doenrade",
+    "stop_count": 11
+  },
+  {
+    "name": "Doesburg",
+    "stop_count": 29
+  },
+  {
+    "name": "Doetinchem",
+    "stop_count": 105
+  },
+  {
+    "name": "Doetinchem De Huet",
+    "stop_count": 1
+  },
+  {
+    "name": "Doeveren",
+    "stop_count": 4
+  },
+  {
+    "name": "Doezum",
+    "stop_count": 10
+  },
+  {
+    "name": "Dokkum",
+    "stop_count": 36
+  },
+  {
+    "name": "Domburg",
+    "stop_count": 17
+  },
+  {
+    "name": "Dommelen",
+    "stop_count": 13
+  },
+  {
+    "name": "Donderen",
+    "stop_count": 2
+  },
+  {
+    "name": "Dongen",
+    "stop_count": 26
+  },
+  {
+    "name": "Dongense Vaart",
+    "stop_count": 2
+  },
+  {
+    "name": "Dongjum",
+    "stop_count": 2
+  },
+  {
+    "name": "Doniaga",
+    "stop_count": 2
+  },
+  {
+    "name": "Donkerbroek",
+    "stop_count": 10
+  },
+  {
+    "name": "Donsbrüggen",
+    "stop_count": 6
+  },
+  {
+    "name": "Doodstil",
+    "stop_count": 2
+  },
+  {
+    "name": "Doorn",
+    "stop_count": 40
+  },
+  {
+    "name": "Doornenburg",
+    "stop_count": 14
+  },
+  {
+    "name": "Doornik",
+    "stop_count": 8
+  },
+  {
+    "name": "Doornspijk",
+    "stop_count": 6
+  },
+  {
+    "name": "Doorwerth",
+    "stop_count": 22
+  },
+  {
+    "name": "Dordrecht",
+    "stop_count": 318
+  },
+  {
+    "name": "Dorst",
+    "stop_count": 10
+  },
+  {
+    "name": "Draaibrug",
+    "stop_count": 1
+  },
+  {
+    "name": "Drachten",
+    "stop_count": 101
+  },
+  {
+    "name": "Drachtstercompagnie",
+    "stop_count": 4
+  },
+  {
+    "name": "Dreischor",
+    "stop_count": 5
+  },
+  {
+    "name": "Drempt",
+    "stop_count": 6
+  },
+  {
+    "name": "Dreumel",
+    "stop_count": 7
+  },
+  {
+    "name": "Drie",
+    "stop_count": 8
+  },
+  {
+    "name": "Driebergen",
+    "stop_count": 49
+  },
+  {
+    "name": "Driebergen-Rijsenburg",
+    "stop_count": 2
+  },
+  {
+    "name": "Drieborg",
+    "stop_count": 6
+  },
+  {
+    "name": "Driebruggen",
+    "stop_count": 6
+  },
+  {
+    "name": "Driedorp",
+    "stop_count": 6
+  },
+  {
+    "name": "Driehuis",
+    "stop_count": 6
+  },
+  {
+    "name": "Driehuis NH",
+    "stop_count": 1
+  },
+  {
+    "name": "Driel",
+    "stop_count": 16
+  },
+  {
+    "name": "Driewegen",
+    "stop_count": 12
+  },
+  {
+    "name": "Driezum",
+    "stop_count": 7
+  },
+  {
+    "name": "Drijber",
+    "stop_count": 14
+  },
+  {
+    "name": "Drimmelen",
+    "stop_count": 2
+  },
+  {
+    "name": "Drogeham",
+    "stop_count": 10
+  },
+  {
+    "name": "Drongelen",
+    "stop_count": 2
+  },
+  {
+    "name": "Dronryp",
+    "stop_count": 12
+  },
+  {
+    "name": "Dronten",
+    "stop_count": 102
+  },
+  {
+    "name": "Drouwen",
+    "stop_count": 2
+  },
+  {
+    "name": "Drunen",
+    "stop_count": 32
+  },
+  {
+    "name": "Druten",
+    "stop_count": 21
+  },
+  {
+    "name": "Dudzele",
+    "stop_count": 18
+  },
+  {
+    "name": "Duitsland",
+    "stop_count": 4
+  },
+  {
+    "name": "Duiven",
+    "stop_count": 58
+  },
+  {
+    "name": "Duivendrecht",
+    "stop_count": 19
+  },
+  {
+    "name": "Duizel",
+    "stop_count": 8
+  },
+  {
+    "name": "Durgerdam",
+    "stop_count": 10
+  },
+  {
+    "name": "Dussen",
+    "stop_count": 18
+  },
+  {
+    "name": "Dwingeloo",
+    "stop_count": 16
+  },
+  {
+    "name": "Eagum",
+    "stop_count": 2
+  },
+  {
+    "name": "Eanjum",
+    "stop_count": 6
+  },
+  {
+    "name": "Earnewâld",
+    "stop_count": 2
+  },
+  {
+    "name": "Easterein",
+    "stop_count": 4
+  },
+  {
+    "name": "Easterga",
+    "stop_count": 2
+  },
+  {
+    "name": "Easterlittens",
+    "stop_count": 4
+  },
+  {
+    "name": "Eastermar",
+    "stop_count": 3
+  },
+  {
+    "name": "Easternijtsjerk",
+    "stop_count": 4
+  },
+  {
+    "name": "Easterwierrum",
+    "stop_count": 4
+  },
+  {
+    "name": "Eastrum",
+    "stop_count": 2
+  },
+  {
+    "name": "Ebbenbroek",
+    "stop_count": 2
+  },
+  {
+    "name": "Echt",
+    "stop_count": 33
+  },
+  {
+    "name": "Echteld",
+    "stop_count": 4
+  },
+  {
+    "name": "Echten",
+    "stop_count": 2
+  },
+  {
+    "name": "Echtenerbrug",
+    "stop_count": 4
+  },
+  {
+    "name": "Echterbosch",
+    "stop_count": 4
+  },
+  {
+    "name": "Eck En Wiel",
+    "stop_count": 6
+  },
+  {
+    "name": "Eckelrade",
+    "stop_count": 4
+  },
+  {
+    "name": "Edam",
+    "stop_count": 18
+  },
+  {
+    "name": "Ede",
+    "stop_count": 178
+  },
+  {
+    "name": "Ederveen",
+    "stop_count": 11
+  },
+  {
+    "name": "Ee",
+    "stop_count": 2
+  },
+  {
+    "name": "Eede",
+    "stop_count": 7
+  },
+  {
+    "name": "Eefde",
+    "stop_count": 18
+  },
+  {
+    "name": "Eeklo",
+    "stop_count": 2
+  },
+  {
+    "name": "Eekwerd",
+    "stop_count": 2
+  },
+  {
+    "name": "Eelde",
+    "stop_count": 20
+  },
+  {
+    "name": "Eelderwolde",
+    "stop_count": 6
+  },
+  {
+    "name": "Eemdijk",
+    "stop_count": 3
+  },
+  {
+    "name": "Eemnes",
+    "stop_count": 35
+  },
+  {
+    "name": "Eemshaven",
+    "stop_count": 7
+  },
+  {
+    "name": "Eemten",
+    "stop_count": 2
+  },
+  {
+    "name": "Een",
+    "stop_count": 5
+  },
+  {
+    "name": "Een-West",
+    "stop_count": 5
+  },
+  {
+    "name": "Eenigenburg",
+    "stop_count": 2
+  },
+  {
+    "name": "Eenrum",
+    "stop_count": 6
+  },
+  {
+    "name": "Eenum",
+    "stop_count": 2
+  },
+  {
+    "name": "Eerbeek",
+    "stop_count": 43
+  },
+  {
+    "name": "Eerde",
+    "stop_count": 4
+  },
+  {
+    "name": "Eersel",
+    "stop_count": 29
+  },
+  {
+    "name": "Ees",
+    "stop_count": 10
+  },
+  {
+    "name": "Eesveen",
+    "stop_count": 8
+  },
+  {
+    "name": "Eethen",
+    "stop_count": 4
+  },
+  {
+    "name": "Eext",
+    "stop_count": 16
+  },
+  {
+    "name": "Eexterhalte",
+    "stop_count": 4
+  },
+  {
+    "name": "Eexterveenschekanaal",
+    "stop_count": 2
+  },
+  {
+    "name": "Effen",
+    "stop_count": 2
+  },
+  {
+    "name": "Egchel",
+    "stop_count": 2
+  },
+  {
+    "name": "Egchelheide",
+    "stop_count": 2
+  },
+  {
+    "name": "Egmond A/D Hoef",
+    "stop_count": 4
+  },
+  {
+    "name": "Egmond Binnen",
+    "stop_count": 1
+  },
+  {
+    "name": "Egmond aan Zee",
+    "stop_count": 20
+  },
+  {
+    "name": "Egmond aan den Hoef",
+    "stop_count": 16
+  },
+  {
+    "name": "Egmond-Binnen",
+    "stop_count": 5
+  },
+  {
+    "name": "Eibergen",
+    "stop_count": 16
+  },
+  {
+    "name": "Eibersburen",
+    "stop_count": 2
+  },
+  {
+    "name": "Eijsden",
+    "stop_count": 17
+  },
+  {
+    "name": "Eikelhof",
+    "stop_count": 2
+  },
+  {
+    "name": "Eind",
+    "stop_count": 8
+  },
+  {
+    "name": "Eindhoven",
+    "stop_count": 463
+  },
+  {
+    "name": "Einighausen",
+    "stop_count": 8
+  },
+  {
+    "name": "Elahuizen",
+    "stop_count": 8
+  },
+  {
+    "name": "Elburg",
+    "stop_count": 17
+  },
+  {
+    "name": "Elden",
+    "stop_count": 7
+  },
+  {
+    "name": "Elim",
+    "stop_count": 8
+  },
+  {
+    "name": "Elkenrade",
+    "stop_count": 2
+  },
+  {
+    "name": "Elkerzee",
+    "stop_count": 2
+  },
+  {
+    "name": "Ell",
+    "stop_count": 6
+  },
+  {
+    "name": "Ellecom",
+    "stop_count": 6
+  },
+  {
+    "name": "Ellemeet",
+    "stop_count": 11
+  },
+  {
+    "name": "Ellerhuizen",
+    "stop_count": 2
+  },
+  {
+    "name": "Ellertshaar",
+    "stop_count": 2
+  },
+  {
+    "name": "Ellewoutsdijk",
+    "stop_count": 5
+  },
+  {
+    "name": "Elsendorp",
+    "stop_count": 4
+  },
+  {
+    "name": "Elsenerbroek",
+    "stop_count": 4
+  },
+  {
+    "name": "Elshout",
+    "stop_count": 9
+  },
+  {
+    "name": "Elsloo",
+    "stop_count": 16
+  },
+  {
+    "name": "Elspeet",
+    "stop_count": 18
+  },
+  {
+    "name": "Elst",
+    "stop_count": 72
+  },
+  {
+    "name": "Elten",
+    "stop_count": 8
+  },
+  {
+    "name": "Emmadorp",
+    "stop_count": 1
+  },
+  {
+    "name": "Emmeloord",
+    "stop_count": 55
+  },
+  {
+    "name": "Emmen",
+    "stop_count": 161
+  },
+  {
+    "name": "Emmen Zuid",
+    "stop_count": 2
+  },
+  {
+    "name": "Emmer- Erfsch.veen ",
+    "stop_count": 18
+  },
+  {
+    "name": "Emmer-Compascuum",
+    "stop_count": 24
+  },
+  {
+    "name": "Emmerich",
+    "stop_count": 29
+  },
+  {
+    "name": "Emmerschans",
+    "stop_count": 4
+  },
+  {
+    "name": "Empel",
+    "stop_count": 6
+  },
+  {
+    "name": "Emst",
+    "stop_count": 7
+  },
+  {
+    "name": "Engelbert",
+    "stop_count": 6
+  },
+  {
+    "name": "Engelen",
+    "stop_count": 3
+  },
+  {
+    "name": "Engwierum",
+    "stop_count": 2
+  },
+  {
+    "name": "Enkhuizen",
+    "stop_count": 32
+  },
+  {
+    "name": "Ens",
+    "stop_count": 6
+  },
+  {
+    "name": "Enschede",
+    "stop_count": 318
+  },
+  {
+    "name": "Enspijk",
+    "stop_count": 5
+  },
+  {
+    "name": "Enter",
+    "stop_count": 16
+  },
+  {
+    "name": "Enumatil",
+    "stop_count": 8
+  },
+  {
+    "name": "Epe",
+    "stop_count": 23
+  },
+  {
+    "name": "Epen",
+    "stop_count": 8
+  },
+  {
+    "name": "Eppenhuizen",
+    "stop_count": 2
+  },
+  {
+    "name": "Epse",
+    "stop_count": 7
+  },
+  {
+    "name": "Erica",
+    "stop_count": 14
+  },
+  {
+    "name": "Erichem",
+    "stop_count": 8
+  },
+  {
+    "name": "Erlecom",
+    "stop_count": 4
+  },
+  {
+    "name": "Erm",
+    "stop_count": 6
+  },
+  {
+    "name": "Ermelo",
+    "stop_count": 44
+  },
+  {
+    "name": "Erp",
+    "stop_count": 16
+  },
+  {
+    "name": "Esbeek",
+    "stop_count": 10
+  },
+  {
+    "name": "Esch",
+    "stop_count": 8
+  },
+  {
+    "name": "Escharen",
+    "stop_count": 10
+  },
+  {
+    "name": "Espel",
+    "stop_count": 8
+  },
+  {
+    "name": "Est",
+    "stop_count": 1
+  },
+  {
+    "name": "Etersheim",
+    "stop_count": 1
+  },
+  {
+    "name": "Etten",
+    "stop_count": 4
+  },
+  {
+    "name": "Etten-Leur",
+    "stop_count": 82
+  },
+  {
+    "name": "Europapark",
+    "stop_count": 1
+  },
+  {
+    "name": "Europoort Rotterdam",
+    "stop_count": 9
+  },
+  {
+    "name": "Euverem",
+    "stop_count": 2
+  },
+  {
+    "name": "Everdingen",
+    "stop_count": 5
+  },
+  {
+    "name": "Evertsoord",
+    "stop_count": 4
+  },
+  {
+    "name": "Ewer",
+    "stop_count": 2
+  },
+  {
+    "name": "Ewijk",
+    "stop_count": 9
+  },
+  {
+    "name": "Exel",
+    "stop_count": 2
+  },
+  {
+    "name": "Exloo",
+    "stop_count": 16
+  },
+  {
+    "name": "Exloërkijl",
+    "stop_count": 10
+  },
+  {
+    "name": "Exmorra",
+    "stop_count": 2
+  },
+  {
+    "name": "Eygelshoven",
+    "stop_count": 18
+  },
+  {
+    "name": "Eygelshoven Markt",
+    "stop_count": 1
+  },
+  {
+    "name": "Eys",
+    "stop_count": 10
+  },
+  {
+    "name": "Eyserheide",
+    "stop_count": 2
+  },
+  {
+    "name": "Ezinge",
+    "stop_count": 6
+  },
+  {
+    "name": "Ezumazijl",
+    "stop_count": 1
+  },
+  {
+    "name": "Faan",
+    "stop_count": 2
+  },
+  {
+    "name": "Farmsum",
+    "stop_count": 14
+  },
+  {
+    "name": "Feankleaster",
+    "stop_count": 2
+  },
+  {
+    "name": "Feanwalden",
+    "stop_count": 5
+  },
+  {
+    "name": "Feanwâlden",
+    "stop_count": 16
+  },
+  {
+    "name": "Feerwerd",
+    "stop_count": 4
+  },
+  {
+    "name": "Feinsum",
+    "stop_count": 2
+  },
+  {
+    "name": "Ferwert",
+    "stop_count": 6
+  },
+  {
+    "name": "Ferwoude",
+    "stop_count": 6
+  },
+  {
+    "name": "Fijnaart",
+    "stop_count": 19
+  },
+  {
+    "name": "Finsterwolde",
+    "stop_count": 26
+  },
+  {
+    "name": "Firdgum",
+    "stop_count": 4
+  },
+  {
+    "name": "Fleringen",
+    "stop_count": 10
+  },
+  {
+    "name": "Fochteloo",
+    "stop_count": 2
+  },
+  {
+    "name": "Follega",
+    "stop_count": 4
+  },
+  {
+    "name": "Folsgare",
+    "stop_count": 4
+  },
+  {
+    "name": "Formerum",
+    "stop_count": 4
+  },
+  {
+    "name": "Foudgum",
+    "stop_count": 2
+  },
+  {
+    "name": "Foxhol",
+    "stop_count": 7
+  },
+  {
+    "name": "Fraamklap",
+    "stop_count": 2
+  },
+  {
+    "name": "Franeker",
+    "stop_count": 27
+  },
+  {
+    "name": "Frasselt",
+    "stop_count": 2
+  },
+  {
+    "name": "Frederiksoord",
+    "stop_count": 6
+  },
+  {
+    "name": "Friens",
+    "stop_count": 3
+  },
+  {
+    "name": "Frieschepalen",
+    "stop_count": 12
+  },
+  {
+    "name": "Froombosch",
+    "stop_count": 12
+  },
+  {
+    "name": "Gaanderen",
+    "stop_count": 8
+  },
+  {
+    "name": "Gaast",
+    "stop_count": 4
+  },
+  {
+    "name": "Gaastmeer",
+    "stop_count": 4
+  },
+  {
+    "name": "Galder",
+    "stop_count": 8
+  },
+  {
+    "name": "Gameren",
+    "stop_count": 12
+  },
+  {
+    "name": "Gammelke",
+    "stop_count": 10
+  },
+  {
+    "name": "Gangelt",
+    "stop_count": 6
+  },
+  {
+    "name": "Ganzedijk",
+    "stop_count": 9
+  },
+  {
+    "name": "Gapinge",
+    "stop_count": 2
+  },
+  {
+    "name": "Garderen",
+    "stop_count": 16
+  },
+  {
+    "name": "Garmerwolde",
+    "stop_count": 6
+  },
+  {
+    "name": "Garminge",
+    "stop_count": 2
+  },
+  {
+    "name": "Garnwerd",
+    "stop_count": 2
+  },
+  {
+    "name": "Garrelsweer",
+    "stop_count": 5
+  },
+  {
+    "name": "Garsthuizen",
+    "stop_count": 8
+  },
+  {
+    "name": "Garyp",
+    "stop_count": 4
+  },
+  {
+    "name": "Gassel",
+    "stop_count": 4
+  },
+  {
+    "name": "Gasselte",
+    "stop_count": 22
+  },
+  {
+    "name": "Gasselternijveen",
+    "stop_count": 10
+  },
+  {
+    "name": "Gasselternijveenschemond",
+    "stop_count": 4
+  },
+  {
+    "name": "Gastel",
+    "stop_count": 2
+  },
+  {
+    "name": "Gasteren",
+    "stop_count": 8
+  },
+  {
+    "name": "Gauw",
+    "stop_count": 4
+  },
+  {
+    "name": "Gawege",
+    "stop_count": 2
+  },
+  {
+    "name": "Geersdijk",
+    "stop_count": 3
+  },
+  {
+    "name": "Geertruidenberg",
+    "stop_count": 18
+  },
+  {
+    "name": "Geervliet",
+    "stop_count": 5
+  },
+  {
+    "name": "Gees",
+    "stop_count": 8
+  },
+  {
+    "name": "Geesbrug",
+    "stop_count": 10
+  },
+  {
+    "name": "Geesteren",
+    "stop_count": 24
+  },
+  {
+    "name": "Geeuwenbrug",
+    "stop_count": 4
+  },
+  {
+    "name": "Geffen",
+    "stop_count": 24
+  },
+  {
+    "name": "Geijsteren",
+    "stop_count": 2
+  },
+  {
+    "name": "Geilenkirchen",
+    "stop_count": 8
+  },
+  {
+    "name": "Geldermalsen",
+    "stop_count": 38
+  },
+  {
+    "name": "Geldrop",
+    "stop_count": 45
+  },
+  {
+    "name": "Geleen",
+    "stop_count": 43
+  },
+  {
+    "name": "Geleen Oost",
+    "stop_count": 2
+  },
+  {
+    "name": "Geleen-Lutterade",
+    "stop_count": 2
+  },
+  {
+    "name": "Gelkenes",
+    "stop_count": 1
+  },
+  {
+    "name": "Gellicum",
+    "stop_count": 2
+  },
+  {
+    "name": "Gelselaar",
+    "stop_count": 2
+  },
+  {
+    "name": "Gemert",
+    "stop_count": 38
+  },
+  {
+    "name": "Gemonde",
+    "stop_count": 12
+  },
+  {
+    "name": "Genderen",
+    "stop_count": 8
+  },
+  {
+    "name": "Gendringen",
+    "stop_count": 5
+  },
+  {
+    "name": "Gendt",
+    "stop_count": 20
+  },
+  {
+    "name": "Genemuiden",
+    "stop_count": 18
+  },
+  {
+    "name": "Genne",
+    "stop_count": 20
+  },
+  {
+    "name": "Gennep",
+    "stop_count": 14
+  },
+  {
+    "name": "Gent",
+    "stop_count": 3
+  },
+  {
+    "name": "Gerkesklooster",
+    "stop_count": 6
+  },
+  {
+    "name": "Gersloot",
+    "stop_count": 2
+  },
+  {
+    "name": "Gerwen",
+    "stop_count": 7
+  },
+  {
+    "name": "Geulle",
+    "stop_count": 10
+  },
+  {
+    "name": "Geverik",
+    "stop_count": 4
+  },
+  {
+    "name": "Giesbeek",
+    "stop_count": 6
+  },
+  {
+    "name": "Giessen",
+    "stop_count": 5
+  },
+  {
+    "name": "Giessen-Oudekerk",
+    "stop_count": 2
+  },
+  {
+    "name": "Giessenburg",
+    "stop_count": 29
+  },
+  {
+    "name": "Gietelo",
+    "stop_count": 2
+  },
+  {
+    "name": "Gieten",
+    "stop_count": 29
+  },
+  {
+    "name": "Giethmen",
+    "stop_count": 2
+  },
+  {
+    "name": "Giethoorn",
+    "stop_count": 18
+  },
+  {
+    "name": "Gillrath",
+    "stop_count": 8
+  },
+  {
+    "name": "Gilze",
+    "stop_count": 14
+  },
+  {
+    "name": "Ginnum",
+    "stop_count": 2
+  },
+  {
+    "name": "Glane",
+    "stop_count": 3
+  },
+  {
+    "name": "Glanerbrug",
+    "stop_count": 8
+  },
+  {
+    "name": "Glimmen",
+    "stop_count": 12
+  },
+  {
+    "name": "Godlinze",
+    "stop_count": 5
+  },
+  {
+    "name": "Goedereede",
+    "stop_count": 8
+  },
+  {
+    "name": "Goes",
+    "stop_count": 83
+  },
+  {
+    "name": "Goingarijp",
+    "stop_count": 2
+  },
+  {
+    "name": "Goirle",
+    "stop_count": 45
+  },
+  {
+    "name": "Goor",
+    "stop_count": 28
+  },
+  {
+    "name": "Gorinchem",
+    "stop_count": 99
+  },
+  {
+    "name": "Gorredijk",
+    "stop_count": 24
+  },
+  {
+    "name": "Gorssel",
+    "stop_count": 6
+  },
+  {
+    "name": "Gouda",
+    "stop_count": 149
+  },
+  {
+    "name": "Gouderak",
+    "stop_count": 20
+  },
+  {
+    "name": "Goudriaan",
+    "stop_count": 13
+  },
+  {
+    "name": "Goudswaard",
+    "stop_count": 12
+  },
+  {
+    "name": "Goutum",
+    "stop_count": 14
+  },
+  {
+    "name": "Goënga",
+    "stop_count": 4
+  },
+  {
+    "name": "Goëngahuizen",
+    "stop_count": 1
+  },
+  {
+    "name": "Graauw",
+    "stop_count": 4
+  },
+  {
+    "name": "Grafhorst",
+    "stop_count": 6
+  },
+  {
+    "name": "Graft",
+    "stop_count": 8
+  },
+  {
+    "name": "Gramsbergen",
+    "stop_count": 12
+  },
+  {
+    "name": "Grashoek",
+    "stop_count": 1
+  },
+  {
+    "name": "Graswijk",
+    "stop_count": 16
+  },
+  {
+    "name": "Grathem",
+    "stop_count": 8
+  },
+  {
+    "name": "Grave",
+    "stop_count": 16
+  },
+  {
+    "name": "Greonterp",
+    "stop_count": 2
+  },
+  {
+    "name": "Grevenbicht",
+    "stop_count": 10
+  },
+  {
+    "name": "Griendtsveen",
+    "stop_count": 4
+  },
+  {
+    "name": "Grijpskerk",
+    "stop_count": 14
+  },
+  {
+    "name": "Grijpskerke",
+    "stop_count": 4
+  },
+  {
+    "name": "Groede",
+    "stop_count": 15
+  },
+  {
+    "name": "Groenekan",
+    "stop_count": 6
+  },
+  {
+    "name": "Groeningen",
+    "stop_count": 4
+  },
+  {
+    "name": "Groenlo",
+    "stop_count": 32
+  },
+  {
+    "name": "Groesbeek",
+    "stop_count": 54
+  },
+  {
+    "name": "Groessen",
+    "stop_count": 1
+  },
+  {
+    "name": "Groet",
+    "stop_count": 6
+  },
+  {
+    "name": "Grolloo",
+    "stop_count": 10
+  },
+  {
+    "name": "Groningen",
+    "stop_count": 526
+  },
+  {
+    "name": "Groningen Europapark",
+    "stop_count": 1
+  },
+  {
+    "name": "Groningen Noord",
+    "stop_count": 1
+  },
+  {
+    "name": "Gronsveld",
+    "stop_count": 6
+  },
+  {
+    "name": "Groot Genhout",
+    "stop_count": 4
+  },
+  {
+    "name": "Groot Valkenisse",
+    "stop_count": 2
+  },
+  {
+    "name": "Groot-Ammers",
+    "stop_count": 19
+  },
+  {
+    "name": "Grootebroek",
+    "stop_count": 8
+  },
+  {
+    "name": "Grootegast",
+    "stop_count": 20
+  },
+  {
+    "name": "Grootschermer",
+    "stop_count": 10
+  },
+  {
+    "name": "Grou",
+    "stop_count": 12
+  },
+  {
+    "name": "Grubbenvorst",
+    "stop_count": 14
+  },
+  {
+    "name": "Gulpen",
+    "stop_count": 15
+  },
+  {
+    "name": "Guttecoven",
+    "stop_count": 7
+  },
+  {
+    "name": "Gytsjerk",
+    "stop_count": 8
+  },
+  {
+    "name": "Haaften",
+    "stop_count": 8
+  },
+  {
+    "name": "Haaksbergen",
+    "stop_count": 47
+  },
+  {
+    "name": "Haalderen",
+    "stop_count": 8
+  },
+  {
+    "name": "Haalweide",
+    "stop_count": 2
+  },
+  {
+    "name": "Haamstede",
+    "stop_count": 14
+  },
+  {
+    "name": "Haaren",
+    "stop_count": 19
+  },
+  {
+    "name": "Haarle",
+    "stop_count": 6
+  },
+  {
+    "name": "Haarlem",
+    "stop_count": 280
+  },
+  {
+    "name": "Haarlemmermeer",
+    "stop_count": 6
+  },
+  {
+    "name": "Haarlo",
+    "stop_count": 3
+  },
+  {
+    "name": "Haarsteeg",
+    "stop_count": 11
+  },
+  {
+    "name": "Haart",
+    "stop_count": 3
+  },
+  {
+    "name": "Haarzuilens",
+    "stop_count": 18
+  },
+  {
+    "name": "Haastrecht",
+    "stop_count": 18
+  },
+  {
+    "name": "Haelen",
+    "stop_count": 8
+  },
+  {
+    "name": "Hagestein",
+    "stop_count": 14
+  },
+  {
+    "name": "Haghorst",
+    "stop_count": 1
+  },
+  {
+    "name": "Haler",
+    "stop_count": 2
+  },
+  {
+    "name": "Halfweg",
+    "stop_count": 11
+  },
+  {
+    "name": "Hall",
+    "stop_count": 8
+  },
+  {
+    "name": "Halle",
+    "stop_count": 8
+  },
+  {
+    "name": "Hallum",
+    "stop_count": 6
+  },
+  {
+    "name": "Halsteren",
+    "stop_count": 31
+  },
+  {
+    "name": "Handel",
+    "stop_count": 8
+  },
+  {
+    "name": "Hank",
+    "stop_count": 8
+  },
+  {
+    "name": "Hankate",
+    "stop_count": 6
+  },
+  {
+    "name": "Hansweert",
+    "stop_count": 3
+  },
+  {
+    "name": "Hantum",
+    "stop_count": 4
+  },
+  {
+    "name": "Hantumerútbuorren",
+    "stop_count": 2
+  },
+  {
+    "name": "Hantumhuzen",
+    "stop_count": 2
+  },
+  {
+    "name": "Hapert",
+    "stop_count": 14
+  },
+  {
+    "name": "Haps",
+    "stop_count": 13
+  },
+  {
+    "name": "Harbrinkhoek",
+    "stop_count": 8
+  },
+  {
+    "name": "Hardenberg",
+    "stop_count": 47
+  },
+  {
+    "name": "Harderhaven",
+    "stop_count": 2
+  },
+  {
+    "name": "Harderwijk",
+    "stop_count": 79
+  },
+  {
+    "name": "Hardinxveld",
+    "stop_count": 2
+  },
+  {
+    "name": "Hardinxveld-Giessendam",
+    "stop_count": 40
+  },
+  {
+    "name": "Haren",
+    "stop_count": 59
+  },
+  {
+    "name": "Harendermolen",
+    "stop_count": 4
+  },
+  {
+    "name": "Harfsen",
+    "stop_count": 6
+  },
+  {
+    "name": "Haringhuizen",
+    "stop_count": 2
+  },
+  {
+    "name": "Harkema",
+    "stop_count": 10
+  },
+  {
+    "name": "Harkstede",
+    "stop_count": 16
+  },
+  {
+    "name": "Harles",
+    "stop_count": 2
+  },
+  {
+    "name": "Harlingen",
+    "stop_count": 24
+  },
+  {
+    "name": "Harmelen",
+    "stop_count": 28
+  },
+  {
+    "name": "Harreveld",
+    "stop_count": 2
+  },
+  {
+    "name": "Harskamp",
+    "stop_count": 17
+  },
+  {
+    "name": "Hartwerd",
+    "stop_count": 2
+  },
+  {
+    "name": "Haskerdijken",
+    "stop_count": 14
+  },
+  {
+    "name": "Haskerhorne",
+    "stop_count": 4
+  },
+  {
+    "name": "Hasselt",
+    "stop_count": 24
+  },
+  {
+    "name": "Hassink",
+    "stop_count": 4
+  },
+  {
+    "name": "Hattem",
+    "stop_count": 21
+  },
+  {
+    "name": "Hattemerbroek",
+    "stop_count": 2
+  },
+  {
+    "name": "Haule",
+    "stop_count": 3
+  },
+  {
+    "name": "Haulerwijk",
+    "stop_count": 28
+  },
+  {
+    "name": "Hauwert",
+    "stop_count": 12
+  },
+  {
+    "name": "Havelte",
+    "stop_count": 6
+  },
+  {
+    "name": "Havelterberg",
+    "stop_count": 4
+  },
+  {
+    "name": "Hazerswoude",
+    "stop_count": 11
+  },
+  {
+    "name": "Hazerswoude-Dorp",
+    "stop_count": 21
+  },
+  {
+    "name": "Hazerswoude-Rijndijk",
+    "stop_count": 24
+  },
+  {
+    "name": "Hedel",
+    "stop_count": 18
+  },
+  {
+    "name": "Hedikhuizen",
+    "stop_count": 3
+  },
+  {
+    "name": "Hee",
+    "stop_count": 4
+  },
+  {
+    "name": "Heeg",
+    "stop_count": 15
+  },
+  {
+    "name": "Heel",
+    "stop_count": 6
+  },
+  {
+    "name": "Heelsum",
+    "stop_count": 15
+  },
+  {
+    "name": "Heelweg",
+    "stop_count": 8
+  },
+  {
+    "name": "Heemserveen",
+    "stop_count": 8
+  },
+  {
+    "name": "Heemskerk",
+    "stop_count": 58
+  },
+  {
+    "name": "Heemstede",
+    "stop_count": 46
+  },
+  {
+    "name": "Heenvliet",
+    "stop_count": 17
+  },
+  {
+    "name": "Heerde",
+    "stop_count": 21
+  },
+  {
+    "name": "Heerenveen",
+    "stop_count": 85
+  },
+  {
+    "name": "Heerewaarden",
+    "stop_count": 2
+  },
+  {
+    "name": "Heerhugowaard",
+    "stop_count": 70
+  },
+  {
+    "name": "Heerjansdam",
+    "stop_count": 13
+  },
+  {
+    "name": "Heerle",
+    "stop_count": 10
+  },
+  {
+    "name": "Heerlen",
+    "stop_count": 175
+  },
+  {
+    "name": "Heerlen Woonboulevard",
+    "stop_count": 2
+  },
+  {
+    "name": "Heesbeen",
+    "stop_count": 2
+  },
+  {
+    "name": "Heesch",
+    "stop_count": 22
+  },
+  {
+    "name": "Heesselt",
+    "stop_count": 12
+  },
+  {
+    "name": "Heeswijk",
+    "stop_count": 6
+  },
+  {
+    "name": "Heeswijk-Dinther",
+    "stop_count": 26
+  },
+  {
+    "name": "Heeten",
+    "stop_count": 16
+  },
+  {
+    "name": "Heetveld",
+    "stop_count": 6
+  },
+  {
+    "name": "Heeze",
+    "stop_count": 22
+  },
+  {
+    "name": "Hegebeintum",
+    "stop_count": 2
+  },
+  {
+    "name": "Hei- en Boeicop",
+    "stop_count": 6
+  },
+  {
+    "name": "Heibloem",
+    "stop_count": 6
+  },
+  {
+    "name": "Heide",
+    "stop_count": 2
+  },
+  {
+    "name": "Heierhoeve",
+    "stop_count": 16
+  },
+  {
+    "name": "Heijen",
+    "stop_count": 16
+  },
+  {
+    "name": "Heijenrath",
+    "stop_count": 8
+  },
+  {
+    "name": "Heijningen",
+    "stop_count": 11
+  },
+  {
+    "name": "Heikant",
+    "stop_count": 8
+  },
+  {
+    "name": "Heilig Landstichting",
+    "stop_count": 3
+  },
+  {
+    "name": "Heiligerlee",
+    "stop_count": 10
+  },
+  {
+    "name": "Heiloo",
+    "stop_count": 28
+  },
+  {
+    "name": "Heinenoord",
+    "stop_count": 26
+  },
+  {
+    "name": "Heinkenszand",
+    "stop_count": 17
+  },
+  {
+    "name": "Heino",
+    "stop_count": 25
+  },
+  {
+    "name": "Heinsberg",
+    "stop_count": 10
+  },
+  {
+    "name": "Hekelingen",
+    "stop_count": 6
+  },
+  {
+    "name": "Helden",
+    "stop_count": 14
+  },
+  {
+    "name": "Helenaveen",
+    "stop_count": 11
+  },
+  {
+    "name": "Hellendoorn",
+    "stop_count": 34
+  },
+  {
+    "name": "Hellevoetsluis",
+    "stop_count": 68
+  },
+  {
+    "name": "Hellouw",
+    "stop_count": 2
+  },
+  {
+    "name": "Hellum",
+    "stop_count": 6
+  },
+  {
+    "name": "Helmond",
+    "stop_count": 157
+  },
+  {
+    "name": "Helvoirt",
+    "stop_count": 28
+  },
+  {
+    "name": "Hem",
+    "stop_count": 12
+  },
+  {
+    "name": "Hemelum",
+    "stop_count": 6
+  },
+  {
+    "name": "Hemmen-Dodewaard",
+    "stop_count": 2
+  },
+  {
+    "name": "Hempens",
+    "stop_count": 1
+  },
+  {
+    "name": "Hemrik",
+    "stop_count": 4
+  },
+  {
+    "name": "Hendrik-Ido-Ambacht",
+    "stop_count": 55
+  },
+  {
+    "name": "Hengelo",
+    "stop_count": 203
+  },
+  {
+    "name": "Hengelo (Gld)",
+    "stop_count": 10
+  },
+  {
+    "name": "Hengevelde",
+    "stop_count": 16
+  },
+  {
+    "name": "Hengstdijk",
+    "stop_count": 4
+  },
+  {
+    "name": "Hensbroek",
+    "stop_count": 5
+  },
+  {
+    "name": "Herbaijum",
+    "stop_count": 4
+  },
+  {
+    "name": "Herfte",
+    "stop_count": 1
+  },
+  {
+    "name": "Herikerberg",
+    "stop_count": 6
+  },
+  {
+    "name": "Herkenbosch",
+    "stop_count": 12
+  },
+  {
+    "name": "Herkenrade",
+    "stop_count": 2
+  },
+  {
+    "name": "Herkingen",
+    "stop_count": 5
+  },
+  {
+    "name": "Hernen",
+    "stop_count": 4
+  },
+  {
+    "name": "Herpen",
+    "stop_count": 12
+  },
+  {
+    "name": "Herpt",
+    "stop_count": 4
+  },
+  {
+    "name": "Herten",
+    "stop_count": 8
+  },
+  {
+    "name": "Hertme",
+    "stop_count": 7
+  },
+  {
+    "name": "Herveld",
+    "stop_count": 14
+  },
+  {
+    "name": "Herwen",
+    "stop_count": 10
+  },
+  {
+    "name": "Herwijnen",
+    "stop_count": 7
+  },
+  {
+    "name": "Herzogenrath",
+    "stop_count": 12
+  },
+  {
+    "name": "Hessum",
+    "stop_count": 2
+  },
+  {
+    "name": "Heteren",
+    "stop_count": 27
+  },
+  {
+    "name": "Heukelom",
+    "stop_count": 4
+  },
+  {
+    "name": "Heukelum",
+    "stop_count": 8
+  },
+  {
+    "name": "Heumen",
+    "stop_count": 4
+  },
+  {
+    "name": "Heusden",
+    "stop_count": 5
+  },
+  {
+    "name": "Heusden-Vesting",
+    "stop_count": 6
+  },
+  {
+    "name": "Heveadorp",
+    "stop_count": 8
+  },
+  {
+    "name": "Heveskes",
+    "stop_count": 4
+  },
+  {
+    "name": "Heythuysen",
+    "stop_count": 27
+  },
+  {
+    "name": "Hiaure",
+    "stop_count": 2
+  },
+  {
+    "name": "Hichtum",
+    "stop_count": 2
+  },
+  {
+    "name": "Hidaard",
+    "stop_count": 1
+  },
+  {
+    "name": "Hien",
+    "stop_count": 6
+  },
+  {
+    "name": "Hierden",
+    "stop_count": 7
+  },
+  {
+    "name": "Hijken",
+    "stop_count": 1
+  },
+  {
+    "name": "Hijkersmilde",
+    "stop_count": 6
+  },
+  {
+    "name": "Hijum",
+    "stop_count": 2
+  },
+  {
+    "name": "Hilaard",
+    "stop_count": 2
+  },
+  {
+    "name": "Hillegom",
+    "stop_count": 29
+  },
+  {
+    "name": "Hilvarenbeek",
+    "stop_count": 20
+  },
+  {
+    "name": "Hilversum",
+    "stop_count": 184
+  },
+  {
+    "name": "Hindeloopen",
+    "stop_count": 6
+  },
+  {
+    "name": "Hingen",
+    "stop_count": 4
+  },
+  {
+    "name": "Hinnaerd",
+    "stop_count": 1
+  },
+  {
+    "name": "Hintham",
+    "stop_count": 2
+  },
+  {
+    "name": "Hippolytushoef",
+    "stop_count": 2
+  },
+  {
+    "name": "Hitzum",
+    "stop_count": 2
+  },
+  {
+    "name": "Hobrede",
+    "stop_count": 2
+  },
+  {
+    "name": "Hoedekenskerke",
+    "stop_count": 4
+  },
+  {
+    "name": "Hoef",
+    "stop_count": 4
+  },
+  {
+    "name": "Hoef en Haag",
+    "stop_count": 2
+  },
+  {
+    "name": "Hoek",
+    "stop_count": 4
+  },
+  {
+    "name": "Hoek Van Holland",
+    "stop_count": 3
+  },
+  {
+    "name": "Hoek van Holland",
+    "stop_count": 18
+  },
+  {
+    "name": "Hoenderloo",
+    "stop_count": 14
+  },
+  {
+    "name": "Hoensbroek",
+    "stop_count": 34
+  },
+  {
+    "name": "Hoenzadriel",
+    "stop_count": 1
+  },
+  {
+    "name": "Hoevelaken",
+    "stop_count": 19
+  },
+  {
+    "name": "Hoeven",
+    "stop_count": 7
+  },
+  {
+    "name": "Hoge Enk",
+    "stop_count": 2
+  },
+  {
+    "name": "Hoge Hexel",
+    "stop_count": 2
+  },
+  {
+    "name": "Holk",
+    "stop_count": 2
+  },
+  {
+    "name": "Holkerveen",
+    "stop_count": 2
+  },
+  {
+    "name": "Hollandsche Rading",
+    "stop_count": 6
+  },
+  {
+    "name": "Hollandscheveld",
+    "stop_count": 14
+  },
+  {
+    "name": "Hollum",
+    "stop_count": 27
+  },
+  {
+    "name": "Holset",
+    "stop_count": 4
+  },
+  {
+    "name": "Holten",
+    "stop_count": 58
+  },
+  {
+    "name": "Holthe",
+    "stop_count": 2
+  },
+  {
+    "name": "Holthees",
+    "stop_count": 2
+  },
+  {
+    "name": "Holtum",
+    "stop_count": 6
+  },
+  {
+    "name": "Holwerd",
+    "stop_count": 3
+  },
+  {
+    "name": "Holwert",
+    "stop_count": 10
+  },
+  {
+    "name": "Holwierde",
+    "stop_count": 6
+  },
+  {
+    "name": "Holysloot",
+    "stop_count": 3
+  },
+  {
+    "name": "Hommerts",
+    "stop_count": 8
+  },
+  {
+    "name": "Hongen",
+    "stop_count": 1
+  },
+  {
+    "name": "Honselersdijk",
+    "stop_count": 16
+  },
+  {
+    "name": "Honswijk",
+    "stop_count": 2
+  },
+  {
+    "name": "Hoofddorp",
+    "stop_count": 153
+  },
+  {
+    "name": "Hoofdplaat",
+    "stop_count": 3
+  },
+  {
+    "name": "Hoog Keppel",
+    "stop_count": 4
+  },
+  {
+    "name": "Hoog Soeren",
+    "stop_count": 7
+  },
+  {
+    "name": "Hoogblokland",
+    "stop_count": 18
+  },
+  {
+    "name": "Hoogcruts",
+    "stop_count": 4
+  },
+  {
+    "name": "Hooge Mierde",
+    "stop_count": 12
+  },
+  {
+    "name": "Hooge Zwaluwe",
+    "stop_count": 8
+  },
+  {
+    "name": "Hoogeloon",
+    "stop_count": 7
+  },
+  {
+    "name": "Hoogerheide",
+    "stop_count": 13
+  },
+  {
+    "name": "Hoogersmilde",
+    "stop_count": 13
+  },
+  {
+    "name": "Hoogeveen",
+    "stop_count": 97
+  },
+  {
+    "name": "Hoogezand",
+    "stop_count": 53
+  },
+  {
+    "name": "Hoogezand-Sappemeer",
+    "stop_count": 2
+  },
+  {
+    "name": "Hooghalen",
+    "stop_count": 10
+  },
+  {
+    "name": "Hoogkarspel",
+    "stop_count": 6
+  },
+  {
+    "name": "Hoogkerk",
+    "stop_count": 35
+  },
+  {
+    "name": "Hoogland",
+    "stop_count": 10
+  },
+  {
+    "name": "Hooglanderveen",
+    "stop_count": 6
+  },
+  {
+    "name": "Hoogmade",
+    "stop_count": 11
+  },
+  {
+    "name": "Hoogstraten",
+    "stop_count": 2
+  },
+  {
+    "name": "Hoogvliet",
+    "stop_count": 1
+  },
+  {
+    "name": "Hoogvliet Rotterdam",
+    "stop_count": 82
+  },
+  {
+    "name": "Hoogwoud",
+    "stop_count": 17
+  },
+  {
+    "name": "Hoonhorst",
+    "stop_count": 8
+  },
+  {
+    "name": "Hoorn",
+    "stop_count": 68
+  },
+  {
+    "name": "Hoorn NH",
+    "stop_count": 52
+  },
+  {
+    "name": "Hoornaar",
+    "stop_count": 10
+  },
+  {
+    "name": "Hoornsterzwaag",
+    "stop_count": 12
+  },
+  {
+    "name": "Horbach",
+    "stop_count": 10
+  },
+  {
+    "name": "Horn",
+    "stop_count": 15
+  },
+  {
+    "name": "Hornhuizen",
+    "stop_count": 4
+  },
+  {
+    "name": "Horssen",
+    "stop_count": 6
+  },
+  {
+    "name": "Horst",
+    "stop_count": 33
+  },
+  {
+    "name": "Horst aan de Maas",
+    "stop_count": 3
+  },
+  {
+    "name": "Horstermeer",
+    "stop_count": 2
+  },
+  {
+    "name": "Hout-Blerick",
+    "stop_count": 6
+  },
+  {
+    "name": "Houten",
+    "stop_count": 102
+  },
+  {
+    "name": "Houthem",
+    "stop_count": 6
+  },
+  {
+    "name": "Houthem-St.Gerlach",
+    "stop_count": 2
+  },
+  {
+    "name": "Houtigehage",
+    "stop_count": 4
+  },
+  {
+    "name": "Houwerzijl",
+    "stop_count": 2
+  },
+  {
+    "name": "Huijbergen",
+    "stop_count": 10
+  },
+  {
+    "name": "Huinen",
+    "stop_count": 4
+  },
+  {
+    "name": "Huis Ter Heide",
+    "stop_count": 2
+  },
+  {
+    "name": "Huis ter Heide",
+    "stop_count": 19
+  },
+  {
+    "name": "Huissen",
+    "stop_count": 29
+  },
+  {
+    "name": "Huizen",
+    "stop_count": 75
+  },
+  {
+    "name": "Huizinge",
+    "stop_count": 1
+  },
+  {
+    "name": "Hulsberg",
+    "stop_count": 12
+  },
+  {
+    "name": "Hulsel",
+    "stop_count": 3
+  },
+  {
+    "name": "Hulsen",
+    "stop_count": 2
+  },
+  {
+    "name": "Hulshorst",
+    "stop_count": 10
+  },
+  {
+    "name": "Hulst",
+    "stop_count": 54
+  },
+  {
+    "name": "Hulten",
+    "stop_count": 2
+  },
+  {
+    "name": "Hummelo",
+    "stop_count": 4
+  },
+  {
+    "name": "Huns",
+    "stop_count": 2
+  },
+  {
+    "name": "Hunsel",
+    "stop_count": 4
+  },
+  {
+    "name": "Hupsel",
+    "stop_count": 1
+  },
+  {
+    "name": "Hurdegaryp",
+    "stop_count": 16
+  },
+  {
+    "name": "Hurwenen",
+    "stop_count": 11
+  },
+  {
+    "name": "Hussenberg",
+    "stop_count": 6
+  },
+  {
+    "name": "IJhorst",
+    "stop_count": 2
+  },
+  {
+    "name": "IJlst",
+    "stop_count": 5
+  },
+  {
+    "name": "IJmuiden",
+    "stop_count": 26
+  },
+  {
+    "name": "IJsselmuiden",
+    "stop_count": 24
+  },
+  {
+    "name": "IJsselstein",
+    "stop_count": 42
+  },
+  {
+    "name": "IJzendijke",
+    "stop_count": 8
+  },
+  {
+    "name": "IJzeren",
+    "stop_count": 2
+  },
+  {
+    "name": "Idaerd",
+    "stop_count": 3
+  },
+  {
+    "name": "Idsegahuizum",
+    "stop_count": 6
+  },
+  {
+    "name": "Idskenhuizen",
+    "stop_count": 1
+  },
+  {
+    "name": "Idzega",
+    "stop_count": 2
+  },
+  {
+    "name": "Ie",
+    "stop_count": 6
+  },
+  {
+    "name": "Iens",
+    "stop_count": 1
+  },
+  {
+    "name": "Ijlst",
+    "stop_count": 1
+  },
+  {
+    "name": "Ijmuiden",
+    "stop_count": 23
+  },
+  {
+    "name": "Ijsselmuiden",
+    "stop_count": 4
+  },
+  {
+    "name": "Ijsselstein",
+    "stop_count": 4
+  },
+  {
+    "name": "Ijzendijke",
+    "stop_count": 1
+  },
+  {
+    "name": "Ijzendoorn",
+    "stop_count": 2
+  },
+  {
+    "name": "Ilpendam",
+    "stop_count": 6
+  },
+  {
+    "name": "Indijk",
+    "stop_count": 2
+  },
+  {
+    "name": "Indoornik",
+    "stop_count": 2
+  },
+  {
+    "name": "Ingber",
+    "stop_count": 2
+  },
+  {
+    "name": "Ingelum",
+    "stop_count": 4
+  },
+  {
+    "name": "Ingen",
+    "stop_count": 2
+  },
+  {
+    "name": "Ingwierrum",
+    "stop_count": 8
+  },
+  {
+    "name": "It Heidenskip",
+    "stop_count": 3
+  },
+  {
+    "name": "Itens",
+    "stop_count": 2
+  },
+  {
+    "name": "Itteren",
+    "stop_count": 10
+  },
+  {
+    "name": "Ittervoort",
+    "stop_count": 12
+  },
+  {
+    "name": "Jaarsveld",
+    "stop_count": 2
+  },
+  {
+    "name": "Jabeek",
+    "stop_count": 7
+  },
+  {
+    "name": "Jannum",
+    "stop_count": 2
+  },
+  {
+    "name": "Jellum",
+    "stop_count": 4
+  },
+  {
+    "name": "Jelsum",
+    "stop_count": 4
+  },
+  {
+    "name": "Jipsingboertange",
+    "stop_count": 2
+  },
+  {
+    "name": "Jipsinghuizen",
+    "stop_count": 6
+  },
+  {
+    "name": "Jirnsum",
+    "stop_count": 10
+  },
+  {
+    "name": "Jislum",
+    "stop_count": 2
+  },
+  {
+    "name": "Jisp",
+    "stop_count": 15
+  },
+  {
+    "name": "Jistrum",
+    "stop_count": 3
+  },
+  {
+    "name": "Jonkerslân",
+    "stop_count": 1
+  },
+  {
+    "name": "Joppe",
+    "stop_count": 4
+  },
+  {
+    "name": "Jorwert",
+    "stop_count": 6
+  },
+  {
+    "name": "Joure",
+    "stop_count": 40
+  },
+  {
+    "name": "Jouswier",
+    "stop_count": 4
+  },
+  {
+    "name": "Jubbega",
+    "stop_count": 14
+  },
+  {
+    "name": "Jubbega 3e Sluis",
+    "stop_count": 2
+  },
+  {
+    "name": "Jubbega-Schurega",
+    "stop_count": 6
+  },
+  {
+    "name": "Julianadorp",
+    "stop_count": 40
+  },
+  {
+    "name": "Jutrijp",
+    "stop_count": 2
+  },
+  {
+    "name": "Kaatsheuvel",
+    "stop_count": 23
+  },
+  {
+    "name": "Kadoelen",
+    "stop_count": 2
+  },
+  {
+    "name": "Kaldenkirchen",
+    "stop_count": 8
+  },
+  {
+    "name": "Kallenkote",
+    "stop_count": 10
+  },
+  {
+    "name": "Kalverdijk",
+    "stop_count": 6
+  },
+  {
+    "name": "Kamerik",
+    "stop_count": 8
+  },
+  {
+    "name": "Kampen",
+    "stop_count": 115
+  },
+  {
+    "name": "Kampereiland",
+    "stop_count": 14
+  },
+  {
+    "name": "Kamperland",
+    "stop_count": 22
+  },
+  {
+    "name": "Kamperzeedijk",
+    "stop_count": 10
+  },
+  {
+    "name": "Kanis",
+    "stop_count": 2
+  },
+  {
+    "name": "Kanne",
+    "stop_count": 3
+  },
+  {
+    "name": "Kantens",
+    "stop_count": 6
+  },
+  {
+    "name": "Kapel Avezaath",
+    "stop_count": 2
+  },
+  {
+    "name": "Kapel Avezaath Buren",
+    "stop_count": 1
+  },
+  {
+    "name": "Kapel-Avezaath",
+    "stop_count": 2
+  },
+  {
+    "name": "Kapelle",
+    "stop_count": 13
+  },
+  {
+    "name": "Kapellebrug",
+    "stop_count": 2
+  },
+  {
+    "name": "Karken",
+    "stop_count": 8
+  },
+  {
+    "name": "Katlijk",
+    "stop_count": 5
+  },
+  {
+    "name": "Kats",
+    "stop_count": 5
+  },
+  {
+    "name": "Kattendijke",
+    "stop_count": 2
+  },
+  {
+    "name": "Katwijk",
+    "stop_count": 56
+  },
+  {
+    "name": "Katwijk NB",
+    "stop_count": 2
+  },
+  {
+    "name": "Katwijk a/d Rijn",
+    "stop_count": 17
+  },
+  {
+    "name": "Katwoude",
+    "stop_count": 6
+  },
+  {
+    "name": "Kedichem",
+    "stop_count": 2
+  },
+  {
+    "name": "Keelven",
+    "stop_count": 1
+  },
+  {
+    "name": "Keijenborg",
+    "stop_count": 8
+  },
+  {
+    "name": "Kekerdom",
+    "stop_count": 6
+  },
+  {
+    "name": "Keldonk",
+    "stop_count": 6
+  },
+  {
+    "name": "Kelmond",
+    "stop_count": 4
+  },
+  {
+    "name": "Kelpen-Oler",
+    "stop_count": 10
+  },
+  {
+    "name": "Kempen",
+    "stop_count": 6
+  },
+  {
+    "name": "Kemzeke",
+    "stop_count": 1
+  },
+  {
+    "name": "Kerk Avezaath",
+    "stop_count": 1
+  },
+  {
+    "name": "Kerkdriel",
+    "stop_count": 18
+  },
+  {
+    "name": "Kerkenveld",
+    "stop_count": 14
+  },
+  {
+    "name": "Kerkrade",
+    "stop_count": 126
+  },
+  {
+    "name": "Kerkrade Centrum",
+    "stop_count": 1
+  },
+  {
+    "name": "Kerkwerve",
+    "stop_count": 3
+  },
+  {
+    "name": "Kerkwijk",
+    "stop_count": 5
+  },
+  {
+    "name": "Kessel",
+    "stop_count": 16
+  },
+  {
+    "name": "Kesseleik",
+    "stop_count": 4
+  },
+  {
+    "name": "Kesteren",
+    "stop_count": 25
+  },
+  {
+    "name": "Kieldrecht",
+    "stop_count": 2
+  },
+  {
+    "name": "Kielwindeweer",
+    "stop_count": 9
+  },
+  {
+    "name": "Kilder",
+    "stop_count": 4
+  },
+  {
+    "name": "Kimswerd",
+    "stop_count": 6
+  },
+  {
+    "name": "Kinderdijk",
+    "stop_count": 7
+  },
+  {
+    "name": "Klaaswaal",
+    "stop_count": 8
+  },
+  {
+    "name": "Klarenbeek",
+    "stop_count": 9
+  },
+  {
+    "name": "Klazienaveen",
+    "stop_count": 28
+  },
+  {
+    "name": "Klein Genhout",
+    "stop_count": 2
+  },
+  {
+    "name": "Klein Ulsda",
+    "stop_count": 3
+  },
+  {
+    "name": "Klein Valkenisse",
+    "stop_count": 2
+  },
+  {
+    "name": "Kleine Huisjes",
+    "stop_count": 1
+  },
+  {
+    "name": "Kleve",
+    "stop_count": 34
+  },
+  {
+    "name": "Kleverskerke",
+    "stop_count": 2
+  },
+  {
+    "name": "Klijndijk",
+    "stop_count": 11
+  },
+  {
+    "name": "Klimmen",
+    "stop_count": 10
+  },
+  {
+    "name": "Klimmen-Ransdaal",
+    "stop_count": 2
+  },
+  {
+    "name": "Kloetinge",
+    "stop_count": 8
+  },
+  {
+    "name": "Klooster-Lidlum",
+    "stop_count": 2
+  },
+  {
+    "name": "Kloosterburen",
+    "stop_count": 12
+  },
+  {
+    "name": "Kloosterdijk",
+    "stop_count": 1
+  },
+  {
+    "name": "Kloosterhaar",
+    "stop_count": 18
+  },
+  {
+    "name": "Kloosterzande",
+    "stop_count": 14
+  },
+  {
+    "name": "Klundert",
+    "stop_count": 12
+  },
+  {
+    "name": "Knegsel",
+    "stop_count": 2
+  },
+  {
+    "name": "Knokke",
+    "stop_count": 2
+  },
+  {
+    "name": "Koarnjum",
+    "stop_count": 4
+  },
+  {
+    "name": "Kockengen",
+    "stop_count": 22
+  },
+  {
+    "name": "Koedijk",
+    "stop_count": 2
+  },
+  {
+    "name": "Koekange",
+    "stop_count": 12
+  },
+  {
+    "name": "Koewacht",
+    "stop_count": 16
+  },
+  {
+    "name": "Kolderveen",
+    "stop_count": 8
+  },
+  {
+    "name": "Kolderwolde",
+    "stop_count": 2
+  },
+  {
+    "name": "Kolham",
+    "stop_count": 12
+  },
+  {
+    "name": "Kolhorn",
+    "stop_count": 6
+  },
+  {
+    "name": "Kollum",
+    "stop_count": 22
+  },
+  {
+    "name": "Kollumerpomp",
+    "stop_count": 4
+  },
+  {
+    "name": "Kollumersweach",
+    "stop_count": 12
+  },
+  {
+    "name": "Kommerzijl",
+    "stop_count": 12
+  },
+  {
+    "name": "Koningsbosch",
+    "stop_count": 10
+  },
+  {
+    "name": "Koningslust",
+    "stop_count": 2
+  },
+  {
+    "name": "Koog a/d Zaan",
+    "stop_count": 18
+  },
+  {
+    "name": "Koog aan de Zaan",
+    "stop_count": 2
+  },
+  {
+    "name": "Kootstermolen",
+    "stop_count": 2
+  },
+  {
+    "name": "Kootstertille",
+    "stop_count": 9
+  },
+  {
+    "name": "Kootwijk",
+    "stop_count": 3
+  },
+  {
+    "name": "Kootwijkerbroek",
+    "stop_count": 15
+  },
+  {
+    "name": "Kopstukken",
+    "stop_count": 2
+  },
+  {
+    "name": "Kornhorn",
+    "stop_count": 10
+  },
+  {
+    "name": "Kortehemmen",
+    "stop_count": 1
+  },
+  {
+    "name": "Kortenhoef",
+    "stop_count": 5
+  },
+  {
+    "name": "Kortgene",
+    "stop_count": 16
+  },
+  {
+    "name": "Koudekerk a/d Rijn",
+    "stop_count": 12
+  },
+  {
+    "name": "Koudekerk aan den Rijn",
+    "stop_count": 2
+  },
+  {
+    "name": "Koudekerke",
+    "stop_count": 10
+  },
+  {
+    "name": "Koudhoorn",
+    "stop_count": 10
+  },
+  {
+    "name": "Koudum",
+    "stop_count": 10
+  },
+  {
+    "name": "Koudum-Molkwerum",
+    "stop_count": 1
+  },
+  {
+    "name": "Koufurderrige",
+    "stop_count": 4
+  },
+  {
+    "name": "Krabbendijke",
+    "stop_count": 11
+  },
+  {
+    "name": "Kraggenburg",
+    "stop_count": 11
+  },
+  {
+    "name": "Kranenburg",
+    "stop_count": 20
+  },
+  {
+    "name": "Kreileroord",
+    "stop_count": 1
+  },
+  {
+    "name": "Krewerd",
+    "stop_count": 2
+  },
+  {
+    "name": "Krimpen Ad Ijssel",
+    "stop_count": 1
+  },
+  {
+    "name": "Krimpen a/d IJssel",
+    "stop_count": 12
+  },
+  {
+    "name": "Krimpen a/d Ijssel",
+    "stop_count": 54
+  },
+  {
+    "name": "Krimpen a/d Lek",
+    "stop_count": 35
+  },
+  {
+    "name": "Kroezenhoek",
+    "stop_count": 4
+  },
+  {
+    "name": "Krommenie",
+    "stop_count": 33
+  },
+  {
+    "name": "Krommeniedijk",
+    "stop_count": 8
+  },
+  {
+    "name": "Kronenberg",
+    "stop_count": 2
+  },
+  {
+    "name": "Kropswolde",
+    "stop_count": 2
+  },
+  {
+    "name": "Kruiningen",
+    "stop_count": 10
+  },
+  {
+    "name": "Kruisland",
+    "stop_count": 10
+  },
+  {
+    "name": "Kruispolderhaven",
+    "stop_count": 2
+  },
+  {
+    "name": "Kruisstraat",
+    "stop_count": 4
+  },
+  {
+    "name": "Kruisweg",
+    "stop_count": 4
+  },
+  {
+    "name": "Kudelstaart",
+    "stop_count": 18
+  },
+  {
+    "name": "Kuinre",
+    "stop_count": 3
+  },
+  {
+    "name": "Kuitaart",
+    "stop_count": 4
+  },
+  {
+    "name": "Kunrade",
+    "stop_count": 8
+  },
+  {
+    "name": "Kwadendamme",
+    "stop_count": 2
+  },
+  {
+    "name": "Kwadijk",
+    "stop_count": 6
+  },
+  {
+    "name": "Kwintsheul",
+    "stop_count": 4
+  },
+  {
+    "name": "Kûbaard",
+    "stop_count": 1
+  },
+  {
+    "name": "Laag Keppel",
+    "stop_count": 1
+  },
+  {
+    "name": "Laag Zuthem",
+    "stop_count": 2
+  },
+  {
+    "name": "Laag-Keppel",
+    "stop_count": 5
+  },
+  {
+    "name": "Laag-Soeren",
+    "stop_count": 3
+  },
+  {
+    "name": "Laag-Zuthem",
+    "stop_count": 1
+  },
+  {
+    "name": "Laar",
+    "stop_count": 7
+  },
+  {
+    "name": "Lage Mierde",
+    "stop_count": 6
+  },
+  {
+    "name": "Lage Vuursche",
+    "stop_count": 9
+  },
+  {
+    "name": "Lage Zwaluwe",
+    "stop_count": 11
+  },
+  {
+    "name": "Lambertschaag",
+    "stop_count": 5
+  },
+  {
+    "name": "Lamswaarde",
+    "stop_count": 3
+  },
+  {
+    "name": "Landerum",
+    "stop_count": 2
+  },
+  {
+    "name": "Landgraaf",
+    "stop_count": 52
+  },
+  {
+    "name": "Landhorst",
+    "stop_count": 2
+  },
+  {
+    "name": "Landsmeer",
+    "stop_count": 33
+  },
+  {
+    "name": "Langbroek",
+    "stop_count": 4
+  },
+  {
+    "name": "Langedijke",
+    "stop_count": 4
+  },
+  {
+    "name": "Langelille",
+    "stop_count": 2
+  },
+  {
+    "name": "Langelo",
+    "stop_count": 4
+  },
+  {
+    "name": "Langenboom",
+    "stop_count": 12
+  },
+  {
+    "name": "Langeraar",
+    "stop_count": 10
+  },
+  {
+    "name": "Langerak",
+    "stop_count": 8
+  },
+  {
+    "name": "Langeveen",
+    "stop_count": 8
+  },
+  {
+    "name": "Langeweegje",
+    "stop_count": 2
+  },
+  {
+    "name": "Langeweg",
+    "stop_count": 6
+  },
+  {
+    "name": "Langezwaag",
+    "stop_count": 10
+  },
+  {
+    "name": "Langweer",
+    "stop_count": 2
+  },
+  {
+    "name": "Laren",
+    "stop_count": 9
+  },
+  {
+    "name": "Laren NH",
+    "stop_count": 25
+  },
+  {
+    "name": "Laskwerd",
+    "stop_count": 2
+  },
+  {
+    "name": "Lathum",
+    "stop_count": 4
+  },
+  {
+    "name": "Lattrop",
+    "stop_count": 8
+  },
+  {
+    "name": "Laude",
+    "stop_count": 2
+  },
+  {
+    "name": "Laurensberg",
+    "stop_count": 2
+  },
+  {
+    "name": "Lauwersmeer",
+    "stop_count": 6
+  },
+  {
+    "name": "Lauwersoog",
+    "stop_count": 9
+  },
+  {
+    "name": "Ledeacker",
+    "stop_count": 4
+  },
+  {
+    "name": "Leek",
+    "stop_count": 30
+  },
+  {
+    "name": "Leemdobben",
+    "stop_count": 4
+  },
+  {
+    "name": "Leende",
+    "stop_count": 17
+  },
+  {
+    "name": "Leenderstrijp",
+    "stop_count": 2
+  },
+  {
+    "name": "Leens",
+    "stop_count": 16
+  },
+  {
+    "name": "Leentjer",
+    "stop_count": 4
+  },
+  {
+    "name": "Leer (D)",
+    "stop_count": 1
+  },
+  {
+    "name": "Leerbroek",
+    "stop_count": 9
+  },
+  {
+    "name": "Leerdam",
+    "stop_count": 39
+  },
+  {
+    "name": "Leermens",
+    "stop_count": 2
+  },
+  {
+    "name": "Leersum",
+    "stop_count": 12
+  },
+  {
+    "name": "Leeuwarden",
+    "stop_count": 361
+  },
+  {
+    "name": "Leeuwarden Camminghaburen",
+    "stop_count": 1
+  },
+  {
+    "name": "Legemeer",
+    "stop_count": 2
+  },
+  {
+    "name": "Leiden",
+    "stop_count": 230
+  },
+  {
+    "name": "Leiderdorp",
+    "stop_count": 63
+  },
+  {
+    "name": "Leidschendam",
+    "stop_count": 42
+  },
+  {
+    "name": "Leidschendam-Voorburg",
+    "stop_count": 3
+  },
+  {
+    "name": "Leimuiden",
+    "stop_count": 9
+  },
+  {
+    "name": "Leimuiderbrug",
+    "stop_count": 2
+  },
+  {
+    "name": "Lekkerkerk",
+    "stop_count": 55
+  },
+  {
+    "name": "Lekkum",
+    "stop_count": 2
+  },
+  {
+    "name": "Lelystad",
+    "stop_count": 207
+  },
+  {
+    "name": "Lelystad-Haven",
+    "stop_count": 4
+  },
+  {
+    "name": "Lemele",
+    "stop_count": 8
+  },
+  {
+    "name": "Lemelerveld",
+    "stop_count": 25
+  },
+  {
+    "name": "Lemiers",
+    "stop_count": 8
+  },
+  {
+    "name": "Lemmer",
+    "stop_count": 25
+  },
+  {
+    "name": "Lemselo",
+    "stop_count": 6
+  },
+  {
+    "name": "Lennisheuvel",
+    "stop_count": 2
+  },
+  {
+    "name": "Lent",
+    "stop_count": 36
+  },
+  {
+    "name": "Lenthe",
+    "stop_count": 9
+  },
+  {
+    "name": "Leons",
+    "stop_count": 1
+  },
+  {
+    "name": "Lepelstraat",
+    "stop_count": 7
+  },
+  {
+    "name": "Lettelbert",
+    "stop_count": 5
+  },
+  {
+    "name": "Lettele",
+    "stop_count": 7
+  },
+  {
+    "name": "Leunen",
+    "stop_count": 10
+  },
+  {
+    "name": "Leur",
+    "stop_count": 2
+  },
+  {
+    "name": "Leusden",
+    "stop_count": 69
+  },
+  {
+    "name": "Leuth",
+    "stop_count": 14
+  },
+  {
+    "name": "Leuvenheim",
+    "stop_count": 4
+  },
+  {
+    "name": "Leuvenum",
+    "stop_count": 8
+  },
+  {
+    "name": "Leveroy",
+    "stop_count": 8
+  },
+  {
+    "name": "Lewedorp",
+    "stop_count": 6
+  },
+  {
+    "name": "Lexmond",
+    "stop_count": 40
+  },
+  {
+    "name": "Lhee",
+    "stop_count": 8
+  },
+  {
+    "name": "Lheebroek",
+    "stop_count": 2
+  },
+  {
+    "name": "Lichtaard",
+    "stop_count": 2
+  },
+  {
+    "name": "Lichtenvoorde",
+    "stop_count": 28
+  },
+  {
+    "name": "Lichtenvoorde-Groenlo",
+    "stop_count": 2
+  },
+  {
+    "name": "Lichtmis",
+    "stop_count": 5
+  },
+  {
+    "name": "Liempde",
+    "stop_count": 9
+  },
+  {
+    "name": "Lienden",
+    "stop_count": 17
+  },
+  {
+    "name": "Lierderholthuis",
+    "stop_count": 6
+  },
+  {
+    "name": "Lieren",
+    "stop_count": 6
+  },
+  {
+    "name": "Lierop",
+    "stop_count": 6
+  },
+  {
+    "name": "Lies",
+    "stop_count": 4
+  },
+  {
+    "name": "Lieshout",
+    "stop_count": 22
+  },
+  {
+    "name": "Liessel",
+    "stop_count": 16
+  },
+  {
+    "name": "Lievelde",
+    "stop_count": 4
+  },
+  {
+    "name": "Lijnden",
+    "stop_count": 12
+  },
+  {
+    "name": "Limbricht",
+    "stop_count": 6
+  },
+  {
+    "name": "Limmen",
+    "stop_count": 6
+  },
+  {
+    "name": "Linde",
+    "stop_count": 15
+  },
+  {
+    "name": "Linden",
+    "stop_count": 2
+  },
+  {
+    "name": "Lindenheuvel",
+    "stop_count": 14
+  },
+  {
+    "name": "Lingewaal",
+    "stop_count": 1
+  },
+  {
+    "name": "Linne",
+    "stop_count": 8
+  },
+  {
+    "name": "Linschoten",
+    "stop_count": 13
+  },
+  {
+    "name": "Lintelo",
+    "stop_count": 2
+  },
+  {
+    "name": "Lioessens",
+    "stop_count": 1
+  },
+  {
+    "name": "Lippenhuizen",
+    "stop_count": 10
+  },
+  {
+    "name": "Lisse",
+    "stop_count": 41
+  },
+  {
+    "name": "Lisserbroek",
+    "stop_count": 14
+  },
+  {
+    "name": "Lith",
+    "stop_count": 11
+  },
+  {
+    "name": "Lithoijen",
+    "stop_count": 10
+  },
+  {
+    "name": "Littenseradeel",
+    "stop_count": 2
+  },
+  {
+    "name": "Ljussens",
+    "stop_count": 1
+  },
+  {
+    "name": "Lobith",
+    "stop_count": 9
+  },
+  {
+    "name": "Lochem",
+    "stop_count": 42
+  },
+  {
+    "name": "Loenen",
+    "stop_count": 16
+  },
+  {
+    "name": "Loenen a/d Vecht",
+    "stop_count": 14
+  },
+  {
+    "name": "Loenersloot",
+    "stop_count": 5
+  },
+  {
+    "name": "Loil",
+    "stop_count": 2
+  },
+  {
+    "name": "Lollum",
+    "stop_count": 1
+  },
+  {
+    "name": "Lomm",
+    "stop_count": 6
+  },
+  {
+    "name": "Lommel",
+    "stop_count": 17
+  },
+  {
+    "name": "Longerhouw",
+    "stop_count": 2
+  },
+  {
+    "name": "Lonneker",
+    "stop_count": 16
+  },
+  {
+    "name": "Loo ",
+    "stop_count": 1
+  },
+  {
+    "name": "Loon",
+    "stop_count": 2
+  },
+  {
+    "name": "Loon Op Zand",
+    "stop_count": 2
+  },
+  {
+    "name": "Loon op Zand",
+    "stop_count": 15
+  },
+  {
+    "name": "Looperskapelle",
+    "stop_count": 2
+  },
+  {
+    "name": "Loosbroek",
+    "stop_count": 2
+  },
+  {
+    "name": "Loosdrecht",
+    "stop_count": 60
+  },
+  {
+    "name": "Loozen",
+    "stop_count": 12
+  },
+  {
+    "name": "Lopik",
+    "stop_count": 66
+  },
+  {
+    "name": "Lopikerkapel",
+    "stop_count": 8
+  },
+  {
+    "name": "Loppersum",
+    "stop_count": 17
+  },
+  {
+    "name": "Losdorp",
+    "stop_count": 2
+  },
+  {
+    "name": "Losser",
+    "stop_count": 48
+  },
+  {
+    "name": "Lottum",
+    "stop_count": 16
+  },
+  {
+    "name": "Luinjeberd",
+    "stop_count": 2
+  },
+  {
+    "name": "Lunteren",
+    "stop_count": 18
+  },
+  {
+    "name": "Lutjebroek",
+    "stop_count": 4
+  },
+  {
+    "name": "Lutjegast",
+    "stop_count": 8
+  },
+  {
+    "name": "Lutjewinkel",
+    "stop_count": 8
+  },
+  {
+    "name": "Luttelgeest",
+    "stop_count": 14
+  },
+  {
+    "name": "Lutten",
+    "stop_count": 12
+  },
+  {
+    "name": "Luttenberg",
+    "stop_count": 4
+  },
+  {
+    "name": "Luxwoude",
+    "stop_count": 3
+  },
+  {
+    "name": "Luyksgestel",
+    "stop_count": 25
+  },
+  {
+    "name": "Lytsewierrum",
+    "stop_count": 2
+  },
+  {
+    "name": "Maarheeze",
+    "stop_count": 25
+  },
+  {
+    "name": "Maarn",
+    "stop_count": 14
+  },
+  {
+    "name": "Maarsbergen",
+    "stop_count": 3
+  },
+  {
+    "name": "Maarssen",
+    "stop_count": 43
+  },
+  {
+    "name": "Maarssenbroek",
+    "stop_count": 28
+  },
+  {
+    "name": "Maartensdijk",
+    "stop_count": 31
+  },
+  {
+    "name": "Maasbommel",
+    "stop_count": 7
+  },
+  {
+    "name": "Maasbracht",
+    "stop_count": 18
+  },
+  {
+    "name": "Maasbree",
+    "stop_count": 11
+  },
+  {
+    "name": "Maasdam",
+    "stop_count": 10
+  },
+  {
+    "name": "Maasdijk",
+    "stop_count": 10
+  },
+  {
+    "name": "Maasdriel",
+    "stop_count": 1
+  },
+  {
+    "name": "Maaseik",
+    "stop_count": 6
+  },
+  {
+    "name": "Maashees",
+    "stop_count": 2
+  },
+  {
+    "name": "Maaskantje",
+    "stop_count": 4
+  },
+  {
+    "name": "Maasland",
+    "stop_count": 26
+  },
+  {
+    "name": "Maassluis",
+    "stop_count": 50
+  },
+  {
+    "name": "Maastricht",
+    "stop_count": 313
+  },
+  {
+    "name": "Maastricht Noord",
+    "stop_count": 2
+  },
+  {
+    "name": "Maastricht Randwyck",
+    "stop_count": 2
+  },
+  {
+    "name": "Maasvlakte",
+    "stop_count": 13
+  },
+  {
+    "name": "Maasvlakte Rotterdam",
+    "stop_count": 10
+  },
+  {
+    "name": "Macharen",
+    "stop_count": 2
+  },
+  {
+    "name": "Made",
+    "stop_count": 38
+  },
+  {
+    "name": "Magrette",
+    "stop_count": 1
+  },
+  {
+    "name": "Makkinga",
+    "stop_count": 8
+  },
+  {
+    "name": "Makkum",
+    "stop_count": 16
+  },
+  {
+    "name": "Maldegem",
+    "stop_count": 9
+  },
+  {
+    "name": "Malden",
+    "stop_count": 33
+  },
+  {
+    "name": "Manderveen",
+    "stop_count": 5
+  },
+  {
+    "name": "Mantgum",
+    "stop_count": 8
+  },
+  {
+    "name": "Mantinge",
+    "stop_count": 16
+  },
+  {
+    "name": "Maren Kessel",
+    "stop_count": 11
+  },
+  {
+    "name": "Maren-Kessel",
+    "stop_count": 2
+  },
+  {
+    "name": "Margraten",
+    "stop_count": 29
+  },
+  {
+    "name": "Maria Hoop",
+    "stop_count": 8
+  },
+  {
+    "name": "Mariadorp",
+    "stop_count": 2
+  },
+  {
+    "name": "Mariahout",
+    "stop_count": 4
+  },
+  {
+    "name": "Mariaparochie",
+    "stop_count": 2
+  },
+  {
+    "name": "Marienberg",
+    "stop_count": 3
+  },
+  {
+    "name": "Marienheem",
+    "stop_count": 2
+  },
+  {
+    "name": "Marienvelde",
+    "stop_count": 6
+  },
+  {
+    "name": "Marijenkampen",
+    "stop_count": 2
+  },
+  {
+    "name": "Mariënberg",
+    "stop_count": 7
+  },
+  {
+    "name": "Markelo",
+    "stop_count": 14
+  },
+  {
+    "name": "Marken",
+    "stop_count": 3
+  },
+  {
+    "name": "Marknesse",
+    "stop_count": 33
+  },
+  {
+    "name": "Markvelde",
+    "stop_count": 6
+  },
+  {
+    "name": "Marle",
+    "stop_count": 2
+  },
+  {
+    "name": "Marrum",
+    "stop_count": 2
+  },
+  {
+    "name": "Marsum",
+    "stop_count": 9
+  },
+  {
+    "name": "Martenshoek",
+    "stop_count": 2
+  },
+  {
+    "name": "Marum",
+    "stop_count": 20
+  },
+  {
+    "name": "Maten",
+    "stop_count": 4
+  },
+  {
+    "name": "Maurik",
+    "stop_count": 29
+  },
+  {
+    "name": "Maurikseveld",
+    "stop_count": 6
+  },
+  {
+    "name": "Mechelen",
+    "stop_count": 10
+  },
+  {
+    "name": "Meddo",
+    "stop_count": 3
+  },
+  {
+    "name": "Medemblik",
+    "stop_count": 24
+  },
+  {
+    "name": "Meeden",
+    "stop_count": 18
+  },
+  {
+    "name": "Meedhuizen",
+    "stop_count": 10
+  },
+  {
+    "name": "Meerkerk",
+    "stop_count": 21
+  },
+  {
+    "name": "Meerle",
+    "stop_count": 3
+  },
+  {
+    "name": "Meerlo",
+    "stop_count": 8
+  },
+  {
+    "name": "Meers",
+    "stop_count": 1
+  },
+  {
+    "name": "Meersel-Dreef",
+    "stop_count": 1
+  },
+  {
+    "name": "Meerssen",
+    "stop_count": 17
+  },
+  {
+    "name": "Meeuwen",
+    "stop_count": 4
+  },
+  {
+    "name": "Megchelen",
+    "stop_count": 2
+  },
+  {
+    "name": "Megen",
+    "stop_count": 3
+  },
+  {
+    "name": "Meije",
+    "stop_count": 4
+  },
+  {
+    "name": "Meijel",
+    "stop_count": 18
+  },
+  {
+    "name": "Melick",
+    "stop_count": 2
+  },
+  {
+    "name": "Meliskerke",
+    "stop_count": 4
+  },
+  {
+    "name": "Melissant",
+    "stop_count": 2
+  },
+  {
+    "name": "Menaam",
+    "stop_count": 12
+  },
+  {
+    "name": "Mensingeweer",
+    "stop_count": 2
+  },
+  {
+    "name": "Meppel",
+    "stop_count": 82
+  },
+  {
+    "name": "Meppen",
+    "stop_count": 4
+  },
+  {
+    "name": "Merkelbeek",
+    "stop_count": 6
+  },
+  {
+    "name": "Merksplas",
+    "stop_count": 2
+  },
+  {
+    "name": "Merselo",
+    "stop_count": 1
+  },
+  {
+    "name": "Mesch",
+    "stop_count": 1
+  },
+  {
+    "name": "Meteren",
+    "stop_count": 8
+  },
+  {
+    "name": "Meterik",
+    "stop_count": 2
+  },
+  {
+    "name": "Meulunteren",
+    "stop_count": 6
+  },
+  {
+    "name": "Mheer",
+    "stop_count": 8
+  },
+  {
+    "name": "Middelaar",
+    "stop_count": 6
+  },
+  {
+    "name": "Middelbeers",
+    "stop_count": 12
+  },
+  {
+    "name": "Middelbert",
+    "stop_count": 6
+  },
+  {
+    "name": "Middelburg",
+    "stop_count": 85
+  },
+  {
+    "name": "Middelharnis",
+    "stop_count": 11
+  },
+  {
+    "name": "Middelie",
+    "stop_count": 16
+  },
+  {
+    "name": "Middelrode",
+    "stop_count": 4
+  },
+  {
+    "name": "Middelstum",
+    "stop_count": 11
+  },
+  {
+    "name": "Midden-Eierland",
+    "stop_count": 2
+  },
+  {
+    "name": "Middenbeemster",
+    "stop_count": 34
+  },
+  {
+    "name": "Middenmeer",
+    "stop_count": 15
+  },
+  {
+    "name": "Midlaren",
+    "stop_count": 2
+  },
+  {
+    "name": "Midlum",
+    "stop_count": 12
+  },
+  {
+    "name": "Midsland",
+    "stop_count": 10
+  },
+  {
+    "name": "Midsland Aan Zee",
+    "stop_count": 2
+  },
+  {
+    "name": "Midsland Noord",
+    "stop_count": 4
+  },
+  {
+    "name": "Midwolda",
+    "stop_count": 16
+  },
+  {
+    "name": "Midwolde",
+    "stop_count": 12
+  },
+  {
+    "name": "Midwoud",
+    "stop_count": 14
+  },
+  {
+    "name": "Miedum",
+    "stop_count": 2
+  },
+  {
+    "name": "Mierlo",
+    "stop_count": 24
+  },
+  {
+    "name": "Mijdrecht",
+    "stop_count": 59
+  },
+  {
+    "name": "Mijnsheerenland",
+    "stop_count": 21
+  },
+  {
+    "name": "Mildam",
+    "stop_count": 4
+  },
+  {
+    "name": "Milheeze",
+    "stop_count": 12
+  },
+  {
+    "name": "Mill",
+    "stop_count": 26
+  },
+  {
+    "name": "Millingen aan de Rijn",
+    "stop_count": 20
+  },
+  {
+    "name": "Milsbeek",
+    "stop_count": 9
+  },
+  {
+    "name": "Mingersberg",
+    "stop_count": 2
+  },
+  {
+    "name": "Minnertsga",
+    "stop_count": 10
+  },
+  {
+    "name": "Mirns",
+    "stop_count": 4
+  },
+  {
+    "name": "Mitselwier",
+    "stop_count": 6
+  },
+  {
+    "name": "Moarre",
+    "stop_count": 2
+  },
+  {
+    "name": "Moddergat",
+    "stop_count": 2
+  },
+  {
+    "name": "Moerdijk",
+    "stop_count": 17
+  },
+  {
+    "name": "Moergestel",
+    "stop_count": 25
+  },
+  {
+    "name": "Moerkapelle",
+    "stop_count": 15
+  },
+  {
+    "name": "Moerkerke",
+    "stop_count": 1
+  },
+  {
+    "name": "Moerslag",
+    "stop_count": 4
+  },
+  {
+    "name": "Moerstraten",
+    "stop_count": 2
+  },
+  {
+    "name": "Mol",
+    "stop_count": 2
+  },
+  {
+    "name": "Molenaarsgraaf",
+    "stop_count": 20
+  },
+  {
+    "name": "Molenhoek",
+    "stop_count": 13
+  },
+  {
+    "name": "Molenschot",
+    "stop_count": 6
+  },
+  {
+    "name": "Molenwijk",
+    "stop_count": 4
+  },
+  {
+    "name": "Molkwerum",
+    "stop_count": 3
+  },
+  {
+    "name": "Monnickendam",
+    "stop_count": 19
+  },
+  {
+    "name": "Monster",
+    "stop_count": 23
+  },
+  {
+    "name": "Montfoort",
+    "stop_count": 19
+  },
+  {
+    "name": "Montfort",
+    "stop_count": 8
+  },
+  {
+    "name": "Mook",
+    "stop_count": 19
+  },
+  {
+    "name": "Mook-Molenhoek",
+    "stop_count": 2
+  },
+  {
+    "name": "Mookhoek",
+    "stop_count": 3
+  },
+  {
+    "name": "Moordrecht",
+    "stop_count": 18
+  },
+  {
+    "name": "Moriaanshoofd",
+    "stop_count": 2
+  },
+  {
+    "name": "Morra",
+    "stop_count": 2
+  },
+  {
+    "name": "Muiden",
+    "stop_count": 23
+  },
+  {
+    "name": "Muiderberg",
+    "stop_count": 18
+  },
+  {
+    "name": "Munein",
+    "stop_count": 2
+  },
+  {
+    "name": "Munnekeburen",
+    "stop_count": 5
+  },
+  {
+    "name": "Munnekemoer",
+    "stop_count": 4
+  },
+  {
+    "name": "Munnekezijl",
+    "stop_count": 10
+  },
+  {
+    "name": "Munstergeleen",
+    "stop_count": 8
+  },
+  {
+    "name": "Munsterscheveld",
+    "stop_count": 8
+  },
+  {
+    "name": "Muntendam",
+    "stop_count": 16
+  },
+  {
+    "name": "Mussel",
+    "stop_count": 4
+  },
+  {
+    "name": "Musselkanaal",
+    "stop_count": 36
+  },
+  {
+    "name": "Naaldwijk",
+    "stop_count": 33
+  },
+  {
+    "name": "Naarden",
+    "stop_count": 42
+  },
+  {
+    "name": "Nagele",
+    "stop_count": 8
+  },
+  {
+    "name": "Nauerna",
+    "stop_count": 6
+  },
+  {
+    "name": "Neck",
+    "stop_count": 2
+  },
+  {
+    "name": "Nederasselt",
+    "stop_count": 7
+  },
+  {
+    "name": "Nederhemert",
+    "stop_count": 8
+  },
+  {
+    "name": "Nederhemert-Noord",
+    "stop_count": 4
+  },
+  {
+    "name": "Nederhemert-Zuid",
+    "stop_count": 2
+  },
+  {
+    "name": "Nederhorst Den Berg",
+    "stop_count": 5
+  },
+  {
+    "name": "Nederhorst den Berg",
+    "stop_count": 12
+  },
+  {
+    "name": "Nederweert",
+    "stop_count": 17
+  },
+  {
+    "name": "Nederwetten",
+    "stop_count": 6
+  },
+  {
+    "name": "Neede",
+    "stop_count": 32
+  },
+  {
+    "name": "Neeltje Jans",
+    "stop_count": 3
+  },
+  {
+    "name": "Neer",
+    "stop_count": 6
+  },
+  {
+    "name": "Neerbeek",
+    "stop_count": 2
+  },
+  {
+    "name": "Neerijnen",
+    "stop_count": 6
+  },
+  {
+    "name": "Neeritter",
+    "stop_count": 4
+  },
+  {
+    "name": "Neerkant",
+    "stop_count": 12
+  },
+  {
+    "name": "Neerlangel",
+    "stop_count": 1
+  },
+  {
+    "name": "Neerloon",
+    "stop_count": 2
+  },
+  {
+    "name": "Nes",
+    "stop_count": 33
+  },
+  {
+    "name": "Nes A/D Amstel",
+    "stop_count": 8
+  },
+  {
+    "name": "Nes a/d Amstel",
+    "stop_count": 14
+  },
+  {
+    "name": "Netersel",
+    "stop_count": 2
+  },
+  {
+    "name": "Netterden",
+    "stop_count": 2
+  },
+  {
+    "name": "Nibbixwoud",
+    "stop_count": 17
+  },
+  {
+    "name": "Niebert",
+    "stop_count": 8
+  },
+  {
+    "name": "Niekerk",
+    "stop_count": 15
+  },
+  {
+    "name": "Nietap",
+    "stop_count": 2
+  },
+  {
+    "name": "Nieuw Amsterdam",
+    "stop_count": 2
+  },
+  {
+    "name": "Nieuw Balinge",
+    "stop_count": 2
+  },
+  {
+    "name": "Nieuw Milligen",
+    "stop_count": 14
+  },
+  {
+    "name": "Nieuw- en Sint Joosland",
+    "stop_count": 3
+  },
+  {
+    "name": "Nieuw-Amsterdam",
+    "stop_count": 1
+  },
+  {
+    "name": "Nieuw-Balinge",
+    "stop_count": 16
+  },
+  {
+    "name": "Nieuw-Beerta",
+    "stop_count": 7
+  },
+  {
+    "name": "Nieuw-Beijerland",
+    "stop_count": 14
+  },
+  {
+    "name": "Nieuw-Bergen",
+    "stop_count": 6
+  },
+  {
+    "name": "Nieuw-Buinen",
+    "stop_count": 30
+  },
+  {
+    "name": "Nieuw-Dordrecht",
+    "stop_count": 17
+  },
+  {
+    "name": "Nieuw-Haamstede",
+    "stop_count": 8
+  },
+  {
+    "name": "Nieuw-Heeten",
+    "stop_count": 5
+  },
+  {
+    "name": "Nieuw-Lekkerland",
+    "stop_count": 28
+  },
+  {
+    "name": "Nieuw-Loosdrecht",
+    "stop_count": 3
+  },
+  {
+    "name": "Nieuw-Namen",
+    "stop_count": 4
+  },
+  {
+    "name": "Nieuw-Scheemda",
+    "stop_count": 6
+  },
+  {
+    "name": "Nieuw-Schoonebeek",
+    "stop_count": 28
+  },
+  {
+    "name": "Nieuw-Vennep",
+    "stop_count": 60
+  },
+  {
+    "name": "Nieuw-Vossemeer",
+    "stop_count": 5
+  },
+  {
+    "name": "Nieuw-Weerdinge",
+    "stop_count": 22
+  },
+  {
+    "name": "Nieuwaal",
+    "stop_count": 8
+  },
+  {
+    "name": "Nieuwdorp",
+    "stop_count": 6
+  },
+  {
+    "name": "Nieuwe Brug",
+    "stop_count": 2
+  },
+  {
+    "name": "Nieuwe Niedorp",
+    "stop_count": 17
+  },
+  {
+    "name": "Nieuwe Pekela",
+    "stop_count": 34
+  },
+  {
+    "name": "Nieuwe Tonge",
+    "stop_count": 11
+  },
+  {
+    "name": "Nieuwe Wetering",
+    "stop_count": 10
+  },
+  {
+    "name": "Nieuwe-Tonge",
+    "stop_count": 4
+  },
+  {
+    "name": "Nieuwegein",
+    "stop_count": 157
+  },
+  {
+    "name": "Nieuwehorne",
+    "stop_count": 6
+  },
+  {
+    "name": "Nieuwendijk",
+    "stop_count": 8
+  },
+  {
+    "name": "Nieuwenhoorn",
+    "stop_count": 2
+  },
+  {
+    "name": "Nieuwer ter Aa",
+    "stop_count": 3
+  },
+  {
+    "name": "Nieuwerbrug",
+    "stop_count": 7
+  },
+  {
+    "name": "Nieuwerkerk",
+    "stop_count": 6
+  },
+  {
+    "name": "Nieuwerkerk a/d IJssel",
+    "stop_count": 33
+  },
+  {
+    "name": "Nieuwerkerk aan den IJssel",
+    "stop_count": 2
+  },
+  {
+    "name": "Nieuweroord",
+    "stop_count": 10
+  },
+  {
+    "name": "Nieuwersluis",
+    "stop_count": 4
+  },
+  {
+    "name": "Nieuweschoot",
+    "stop_count": 2
+  },
+  {
+    "name": "Nieuwkoop",
+    "stop_count": 22
+  },
+  {
+    "name": "Nieuwkuijk",
+    "stop_count": 5
+  },
+  {
+    "name": "Nieuwland",
+    "stop_count": 4
+  },
+  {
+    "name": "Nieuwlande",
+    "stop_count": 6
+  },
+  {
+    "name": "Nieuwleusen",
+    "stop_count": 34
+  },
+  {
+    "name": "Nieuwolda",
+    "stop_count": 21
+  },
+  {
+    "name": "Nieuwpoort",
+    "stop_count": 8
+  },
+  {
+    "name": "Nieuwstadt",
+    "stop_count": 6
+  },
+  {
+    "name": "Nieuwveen",
+    "stop_count": 16
+  },
+  {
+    "name": "Nieuwvliet",
+    "stop_count": 11
+  },
+  {
+    "name": "Nieuwvliet-Bad",
+    "stop_count": 2
+  },
+  {
+    "name": "Niezijl",
+    "stop_count": 6
+  },
+  {
+    "name": "Nigtevecht",
+    "stop_count": 5
+  },
+  {
+    "name": "Nij Altoenae",
+    "stop_count": 8
+  },
+  {
+    "name": "Nij Beets",
+    "stop_count": 22
+  },
+  {
+    "name": "Nijbroek",
+    "stop_count": 2
+  },
+  {
+    "name": "Nijeberkoop",
+    "stop_count": 2
+  },
+  {
+    "name": "Nijega",
+    "stop_count": 8
+  },
+  {
+    "name": "Nijehaske",
+    "stop_count": 2
+  },
+  {
+    "name": "Nijeholtpade",
+    "stop_count": 3
+  },
+  {
+    "name": "Nijeholtwolde",
+    "stop_count": 1
+  },
+  {
+    "name": "Nijelamer",
+    "stop_count": 1
+  },
+  {
+    "name": "Nijemirdum",
+    "stop_count": 6
+  },
+  {
+    "name": "Nijensleek",
+    "stop_count": 4
+  },
+  {
+    "name": "Nijetrijne",
+    "stop_count": 1
+  },
+  {
+    "name": "Nijeveen",
+    "stop_count": 12
+  },
+  {
+    "name": "Nijewier",
+    "stop_count": 2
+  },
+  {
+    "name": "Nijhuizum",
+    "stop_count": 2
+  },
+  {
+    "name": "Nijkerk",
+    "stop_count": 29
+  },
+  {
+    "name": "Nijkerkerveen",
+    "stop_count": 8
+  },
+  {
+    "name": "Nijland",
+    "stop_count": 2
+  },
+  {
+    "name": "Nijmegen",
+    "stop_count": 378
+  },
+  {
+    "name": "Nijmegen Heyendaal",
+    "stop_count": 2
+  },
+  {
+    "name": "Nijnsel",
+    "stop_count": 2
+  },
+  {
+    "name": "Nijstad",
+    "stop_count": 2
+  },
+  {
+    "name": "Nijswiller",
+    "stop_count": 8
+  },
+  {
+    "name": "Nijverdal",
+    "stop_count": 58
+  },
+  {
+    "name": "Nispen",
+    "stop_count": 8
+  },
+  {
+    "name": "Nisse",
+    "stop_count": 1
+  },
+  {
+    "name": "Nistelrode",
+    "stop_count": 14
+  },
+  {
+    "name": "Noardburgum",
+    "stop_count": 7
+  },
+  {
+    "name": "Nooitgedacht",
+    "stop_count": 4
+  },
+  {
+    "name": "Noorbeek",
+    "stop_count": 10
+  },
+  {
+    "name": "Noord Sleen",
+    "stop_count": 12
+  },
+  {
+    "name": "Noord- en Zuidwest-Friesland",
+    "stop_count": 1
+  },
+  {
+    "name": "Noord-Scharwoude",
+    "stop_count": 10
+  },
+  {
+    "name": "Noordbeemster",
+    "stop_count": 14
+  },
+  {
+    "name": "Noordbroek",
+    "stop_count": 6
+  },
+  {
+    "name": "Noordeinde",
+    "stop_count": 4
+  },
+  {
+    "name": "Noordeinde Gld",
+    "stop_count": 1
+  },
+  {
+    "name": "Noordeinde NH",
+    "stop_count": 2
+  },
+  {
+    "name": "Noordeloos",
+    "stop_count": 9
+  },
+  {
+    "name": "Noorden",
+    "stop_count": 17
+  },
+  {
+    "name": "Noorderhogebrug",
+    "stop_count": 5
+  },
+  {
+    "name": "Noordgouwe",
+    "stop_count": 5
+  },
+  {
+    "name": "Noordhoek",
+    "stop_count": 6
+  },
+  {
+    "name": "Noordhorn",
+    "stop_count": 3
+  },
+  {
+    "name": "Noordijk",
+    "stop_count": 2
+  },
+  {
+    "name": "Noordlaren",
+    "stop_count": 7
+  },
+  {
+    "name": "Noordscheschut",
+    "stop_count": 30
+  },
+  {
+    "name": "Noordwelle",
+    "stop_count": 5
+  },
+  {
+    "name": "Noordwijk",
+    "stop_count": 74
+  },
+  {
+    "name": "Noordwijkerhout",
+    "stop_count": 41
+  },
+  {
+    "name": "Noordwolde",
+    "stop_count": 14
+  },
+  {
+    "name": "Noordwolde-Zuid",
+    "stop_count": 6
+  },
+  {
+    "name": "Nootdorp",
+    "stop_count": 35
+  },
+  {
+    "name": "Nordhorn",
+    "stop_count": 17
+  },
+  {
+    "name": "Norg",
+    "stop_count": 13
+  },
+  {
+    "name": "Notter",
+    "stop_count": 4
+  },
+  {
+    "name": "Nuenen",
+    "stop_count": 42
+  },
+  {
+    "name": "Nuis",
+    "stop_count": 6
+  },
+  {
+    "name": "Nuland",
+    "stop_count": 18
+  },
+  {
+    "name": "Numansdorp",
+    "stop_count": 27
+  },
+  {
+    "name": "Nummer Een",
+    "stop_count": 2
+  },
+  {
+    "name": "Nunhem",
+    "stop_count": 2
+  },
+  {
+    "name": "Nunspeet",
+    "stop_count": 35
+  },
+  {
+    "name": "Nuth",
+    "stop_count": 15
+  },
+  {
+    "name": "Nütterden",
+    "stop_count": 8
+  },
+  {
+    "name": "Obbicht",
+    "stop_count": 2
+  },
+  {
+    "name": "Obdam",
+    "stop_count": 1
+  },
+  {
+    "name": "Ochten",
+    "stop_count": 11
+  },
+  {
+    "name": "Odijk",
+    "stop_count": 17
+  },
+  {
+    "name": "Odiliapeel",
+    "stop_count": 10
+  },
+  {
+    "name": "Odoorn",
+    "stop_count": 8
+  },
+  {
+    "name": "Oeffelt",
+    "stop_count": 7
+  },
+  {
+    "name": "Oegstgeest",
+    "stop_count": 66
+  },
+  {
+    "name": "Oeken",
+    "stop_count": 4
+  },
+  {
+    "name": "Oene",
+    "stop_count": 6
+  },
+  {
+    "name": "Oentsjerk",
+    "stop_count": 4
+  },
+  {
+    "name": "Oerle",
+    "stop_count": 9
+  },
+  {
+    "name": "Offingawier",
+    "stop_count": 6
+  },
+  {
+    "name": "Ohé en Laak",
+    "stop_count": 6
+  },
+  {
+    "name": "Oijen",
+    "stop_count": 1
+  },
+  {
+    "name": "Oirlo",
+    "stop_count": 1
+  },
+  {
+    "name": "Oirsbeek",
+    "stop_count": 4
+  },
+  {
+    "name": "Oirschot",
+    "stop_count": 29
+  },
+  {
+    "name": "Oisterwijk",
+    "stop_count": 33
+  },
+  {
+    "name": "Okkenbroek",
+    "stop_count": 12
+  },
+  {
+    "name": "Olburgen",
+    "stop_count": 4
+  },
+  {
+    "name": "Oldeberkoop",
+    "stop_count": 10
+  },
+  {
+    "name": "Oldebroek",
+    "stop_count": 18
+  },
+  {
+    "name": "Oldeholtpade",
+    "stop_count": 2
+  },
+  {
+    "name": "Oldeholtwolde",
+    "stop_count": 2
+  },
+  {
+    "name": "Oldehove",
+    "stop_count": 17
+  },
+  {
+    "name": "Oldekerk",
+    "stop_count": 8
+  },
+  {
+    "name": "Oldelamer",
+    "stop_count": 4
+  },
+  {
+    "name": "Oldemarkt",
+    "stop_count": 10
+  },
+  {
+    "name": "Oldenzaal",
+    "stop_count": 88
+  },
+  {
+    "name": "Oldeouwer",
+    "stop_count": 2
+  },
+  {
+    "name": "Oldetrijne",
+    "stop_count": 2
+  },
+  {
+    "name": "Olland",
+    "stop_count": 2
+  },
+  {
+    "name": "Olst",
+    "stop_count": 10
+  },
+  {
+    "name": "Olterterp",
+    "stop_count": 2
+  },
+  {
+    "name": "Ommel",
+    "stop_count": 2
+  },
+  {
+    "name": "Ommen",
+    "stop_count": 30
+  },
+  {
+    "name": "Ommeren",
+    "stop_count": 4
+  },
+  {
+    "name": "Onbekend",
+    "stop_count": 27
+  },
+  {
+    "name": "Onderdendam",
+    "stop_count": 4
+  },
+  {
+    "name": "Onderdijk",
+    "stop_count": 10
+  },
+  {
+    "name": "Onnen",
+    "stop_count": 8
+  },
+  {
+    "name": "Onstwedde",
+    "stop_count": 10
+  },
+  {
+    "name": "Ooij",
+    "stop_count": 10
+  },
+  {
+    "name": "Ooltgensplaat",
+    "stop_count": 7
+  },
+  {
+    "name": "Oost Gelre",
+    "stop_count": 1
+  },
+  {
+    "name": "Oost West en Middelbeers",
+    "stop_count": 4
+  },
+  {
+    "name": "Oost-Maarland",
+    "stop_count": 4
+  },
+  {
+    "name": "Oost-Souburg",
+    "stop_count": 12
+  },
+  {
+    "name": "Oostburg",
+    "stop_count": 21
+  },
+  {
+    "name": "Oostdijk",
+    "stop_count": 3
+  },
+  {
+    "name": "Oosteind",
+    "stop_count": 14
+  },
+  {
+    "name": "Oosteinde",
+    "stop_count": 11
+  },
+  {
+    "name": "Oostelbeers",
+    "stop_count": 4
+  },
+  {
+    "name": "Oosterbeek",
+    "stop_count": 52
+  },
+  {
+    "name": "Oosterbierum",
+    "stop_count": 6
+  },
+  {
+    "name": "Oosterblokker",
+    "stop_count": 12
+  },
+  {
+    "name": "Oosterend",
+    "stop_count": 9
+  },
+  {
+    "name": "Oosterend NH",
+    "stop_count": 12
+  },
+  {
+    "name": "Oosterhaar",
+    "stop_count": 2
+  },
+  {
+    "name": "Oosterhesselen",
+    "stop_count": 16
+  },
+  {
+    "name": "Oosterhout",
+    "stop_count": 116
+  },
+  {
+    "name": "Oosterhuizen",
+    "stop_count": 11
+  },
+  {
+    "name": "Oosterland",
+    "stop_count": 6
+  },
+  {
+    "name": "Oosterstreek",
+    "stop_count": 6
+  },
+  {
+    "name": "Oosterwijk",
+    "stop_count": 2
+  },
+  {
+    "name": "Oosterwijtwerd",
+    "stop_count": 2
+  },
+  {
+    "name": "Oosterwolde",
+    "stop_count": 40
+  },
+  {
+    "name": "Oosterzee",
+    "stop_count": 12
+  },
+  {
+    "name": "Oosthem",
+    "stop_count": 1
+  },
+  {
+    "name": "Oosthuizen",
+    "stop_count": 13
+  },
+  {
+    "name": "Oostkapelle",
+    "stop_count": 23
+  },
+  {
+    "name": "Oostknollendam",
+    "stop_count": 7
+  },
+  {
+    "name": "Oostrum",
+    "stop_count": 8
+  },
+  {
+    "name": "Oostvoorne",
+    "stop_count": 12
+  },
+  {
+    "name": "Oostwold",
+    "stop_count": 17
+  },
+  {
+    "name": "Oostwoud",
+    "stop_count": 12
+  },
+  {
+    "name": "Oostzaan",
+    "stop_count": 18
+  },
+  {
+    "name": "Ootmarsum",
+    "stop_count": 30
+  },
+  {
+    "name": "Opeinde",
+    "stop_count": 8
+  },
+  {
+    "name": "Opende",
+    "stop_count": 10
+  },
+  {
+    "name": "Ophemert",
+    "stop_count": 24
+  },
+  {
+    "name": "Opheusden",
+    "stop_count": 17
+  },
+  {
+    "name": "Opijnen",
+    "stop_count": 12
+  },
+  {
+    "name": "Oploo",
+    "stop_count": 8
+  },
+  {
+    "name": "Opmeer",
+    "stop_count": 12
+  },
+  {
+    "name": "Oppenhuizen",
+    "stop_count": 2
+  },
+  {
+    "name": "Opperdoes",
+    "stop_count": 10
+  },
+  {
+    "name": "Oranje",
+    "stop_count": 2
+  },
+  {
+    "name": "Oranjewoud",
+    "stop_count": 2
+  },
+  {
+    "name": "Orvelte",
+    "stop_count": 8
+  },
+  {
+    "name": "Ospel",
+    "stop_count": 10
+  },
+  {
+    "name": "Ospeldijk",
+    "stop_count": 8
+  },
+  {
+    "name": "Oss",
+    "stop_count": 69
+  },
+  {
+    "name": "Ossendrecht",
+    "stop_count": 21
+  },
+  {
+    "name": "Ossenisse",
+    "stop_count": 3
+  },
+  {
+    "name": "Ossenzijl",
+    "stop_count": 4
+  },
+  {
+    "name": "Otterlo",
+    "stop_count": 14
+  },
+  {
+    "name": "Ottersum",
+    "stop_count": 4
+  },
+  {
+    "name": "Ottoland",
+    "stop_count": 13
+  },
+  {
+    "name": "Oud Ade",
+    "stop_count": 10
+  },
+  {
+    "name": "Oud Gastel",
+    "stop_count": 25
+  },
+  {
+    "name": "Oud Reemst",
+    "stop_count": 4
+  },
+  {
+    "name": "Oud Zevenaar",
+    "stop_count": 2
+  },
+  {
+    "name": "Oud-Alblas",
+    "stop_count": 16
+  },
+  {
+    "name": "Oud-Beijerland",
+    "stop_count": 60
+  },
+  {
+    "name": "Oud-Loosdrecht",
+    "stop_count": 2
+  },
+  {
+    "name": "Oud-Maarsseveen",
+    "stop_count": 6
+  },
+  {
+    "name": "Oud-Sabbinge",
+    "stop_count": 3
+  },
+  {
+    "name": "Oud-Turnhout",
+    "stop_count": 4
+  },
+  {
+    "name": "Oud-Vossemeer",
+    "stop_count": 2
+  },
+  {
+    "name": "Ouddorp",
+    "stop_count": 21
+  },
+  {
+    "name": "Oude Leede",
+    "stop_count": 2
+  },
+  {
+    "name": "Oude Meer",
+    "stop_count": 2
+  },
+  {
+    "name": "Oude Pekela",
+    "stop_count": 25
+  },
+  {
+    "name": "Oude Wetering",
+    "stop_count": 6
+  },
+  {
+    "name": "Oude-Tonge",
+    "stop_count": 6
+  },
+  {
+    "name": "Oudebildtzijl",
+    "stop_count": 20
+  },
+  {
+    "name": "Oudega",
+    "stop_count": 11
+  },
+  {
+    "name": "Oudehaske",
+    "stop_count": 8
+  },
+  {
+    "name": "Oudehorne",
+    "stop_count": 6
+  },
+  {
+    "name": "Oudelande",
+    "stop_count": 4
+  },
+  {
+    "name": "Oudemirdum",
+    "stop_count": 6
+  },
+  {
+    "name": "Oudemolen",
+    "stop_count": 10
+  },
+  {
+    "name": "Oudenbosch",
+    "stop_count": 21
+  },
+  {
+    "name": "Oudendijk",
+    "stop_count": 7
+  },
+  {
+    "name": "Oudenhoorn",
+    "stop_count": 7
+  },
+  {
+    "name": "Ouderkerk a/d Amstel",
+    "stop_count": 12
+  },
+  {
+    "name": "Ouderkerk a/d IJssel",
+    "stop_count": 42
+  },
+  {
+    "name": "Oudeschans",
+    "stop_count": 2
+  },
+  {
+    "name": "Oudeschild",
+    "stop_count": 15
+  },
+  {
+    "name": "Oudeschoot",
+    "stop_count": 8
+  },
+  {
+    "name": "Oudesluis",
+    "stop_count": 4
+  },
+  {
+    "name": "Oudewater",
+    "stop_count": 21
+  },
+  {
+    "name": "Oudheusden",
+    "stop_count": 6
+  },
+  {
+    "name": "Oudkarspel",
+    "stop_count": 6
+  },
+  {
+    "name": "Oudleusen",
+    "stop_count": 14
+  },
+  {
+    "name": "Oudorp",
+    "stop_count": 3
+  },
+  {
+    "name": "Oudorp NH",
+    "stop_count": 9
+  },
+  {
+    "name": "Oudwoude",
+    "stop_count": 2
+  },
+  {
+    "name": "Ouwerkerk",
+    "stop_count": 6
+  },
+  {
+    "name": "Ouwster-Nijega",
+    "stop_count": 2
+  },
+  {
+    "name": "Ouwsterhaule",
+    "stop_count": 2
+  },
+  {
+    "name": "Overasselt",
+    "stop_count": 24
+  },
+  {
+    "name": "Overberg",
+    "stop_count": 9
+  },
+  {
+    "name": "Overdinkel",
+    "stop_count": 10
+  },
+  {
+    "name": "Overlangel",
+    "stop_count": 2
+  },
+  {
+    "name": "Overleek",
+    "stop_count": 2
+  },
+  {
+    "name": "Overloon",
+    "stop_count": 14
+  },
+  {
+    "name": "Overschild",
+    "stop_count": 7
+  },
+  {
+    "name": "Overslag",
+    "stop_count": 2
+  },
+  {
+    "name": "Overveen",
+    "stop_count": 19
+  },
+  {
+    "name": "Ovezande",
+    "stop_count": 4
+  },
+  {
+    "name": "Paal",
+    "stop_count": 2
+  },
+  {
+    "name": "Padhuis",
+    "stop_count": 2
+  },
+  {
+    "name": "Paezens",
+    "stop_count": 3
+  },
+  {
+    "name": "Panheel",
+    "stop_count": 4
+  },
+  {
+    "name": "Pannerden",
+    "stop_count": 6
+  },
+  {
+    "name": "Panningen",
+    "stop_count": 20
+  },
+  {
+    "name": "Papendrecht",
+    "stop_count": 59
+  },
+  {
+    "name": "Papenveer",
+    "stop_count": 2
+  },
+  {
+    "name": "Papenvoort",
+    "stop_count": 10
+  },
+  {
+    "name": "Parrega",
+    "stop_count": 8
+  },
+  {
+    "name": "Partij",
+    "stop_count": 4
+  },
+  {
+    "name": "Paterswolde",
+    "stop_count": 10
+  },
+  {
+    "name": "Peest",
+    "stop_count": 4
+  },
+  {
+    "name": "Peij",
+    "stop_count": 8
+  },
+  {
+    "name": "Peins",
+    "stop_count": 1
+  },
+  {
+    "name": "Peize",
+    "stop_count": 4
+  },
+  {
+    "name": "Peizermade",
+    "stop_count": 4
+  },
+  {
+    "name": "Peizerwold",
+    "stop_count": 2
+  },
+  {
+    "name": "Peperga",
+    "stop_count": 2
+  },
+  {
+    "name": "Pepinusbrug",
+    "stop_count": 4
+  },
+  {
+    "name": "Pernis",
+    "stop_count": 17
+  },
+  {
+    "name": "Pernis Rotterdam",
+    "stop_count": 5
+  },
+  {
+    "name": "Pesse",
+    "stop_count": 10
+  },
+  {
+    "name": "Petten",
+    "stop_count": 17
+  },
+  {
+    "name": "Philippine",
+    "stop_count": 3
+  },
+  {
+    "name": "Piaam",
+    "stop_count": 2
+  },
+  {
+    "name": "Piershil",
+    "stop_count": 5
+  },
+  {
+    "name": "Pieterburen",
+    "stop_count": 6
+  },
+  {
+    "name": "Pietersbierum",
+    "stop_count": 6
+  },
+  {
+    "name": "Pijlebrug",
+    "stop_count": 2
+  },
+  {
+    "name": "Pijnacker",
+    "stop_count": 64
+  },
+  {
+    "name": "Pingjum",
+    "stop_count": 2
+  },
+  {
+    "name": "Plasmolen",
+    "stop_count": 6
+  },
+  {
+    "name": "Pleegste",
+    "stop_count": 8
+  },
+  {
+    "name": "Poederoijen",
+    "stop_count": 14
+  },
+  {
+    "name": "Poeldijk",
+    "stop_count": 6
+  },
+  {
+    "name": "Polsbroek",
+    "stop_count": 20
+  },
+  {
+    "name": "Polsbroekerdam",
+    "stop_count": 2
+  },
+  {
+    "name": "Poortugaal",
+    "stop_count": 45
+  },
+  {
+    "name": "Poortvliet",
+    "stop_count": 2
+  },
+  {
+    "name": "Poppel",
+    "stop_count": 1
+  },
+  {
+    "name": "Poppenwier",
+    "stop_count": 2
+  },
+  {
+    "name": "Posterenk",
+    "stop_count": 2
+  },
+  {
+    "name": "Posterholt",
+    "stop_count": 12
+  },
+  {
+    "name": "Prinsenbeek",
+    "stop_count": 25
+  },
+  {
+    "name": "Puiflijk",
+    "stop_count": 4
+  },
+  {
+    "name": "Purmerend",
+    "stop_count": 190
+  },
+  {
+    "name": "Purmerland",
+    "stop_count": 12
+  },
+  {
+    "name": "Puth",
+    "stop_count": 6
+  },
+  {
+    "name": "Putte",
+    "stop_count": 11
+  },
+  {
+    "name": "Putten",
+    "stop_count": 32
+  },
+  {
+    "name": "Puttershoek",
+    "stop_count": 8
+  },
+  {
+    "name": "Quatrebras",
+    "stop_count": 4
+  },
+  {
+    "name": "Raalte",
+    "stop_count": 44
+  },
+  {
+    "name": "Raamsdonk",
+    "stop_count": 6
+  },
+  {
+    "name": "Raamsdonksveer",
+    "stop_count": 25
+  },
+  {
+    "name": "Raard",
+    "stop_count": 2
+  },
+  {
+    "name": "Radio Kootwijk",
+    "stop_count": 1
+  },
+  {
+    "name": "Raerd",
+    "stop_count": 4
+  },
+  {
+    "name": "Ramskapelle",
+    "stop_count": 2
+  },
+  {
+    "name": "Randwijk",
+    "stop_count": 9
+  },
+  {
+    "name": "Ransdorp",
+    "stop_count": 14
+  },
+  {
+    "name": "Ravels",
+    "stop_count": 1
+  },
+  {
+    "name": "Ravenstein",
+    "stop_count": 9
+  },
+  {
+    "name": "Ravenswaaij",
+    "stop_count": 8
+  },
+  {
+    "name": "Ravenswoud",
+    "stop_count": 1
+  },
+  {
+    "name": "Readtsjerk",
+    "stop_count": 9
+  },
+  {
+    "name": "Reahus",
+    "stop_count": 1
+  },
+  {
+    "name": "Rechteren",
+    "stop_count": 2
+  },
+  {
+    "name": "Reduzum",
+    "stop_count": 8
+  },
+  {
+    "name": "Reek",
+    "stop_count": 11
+  },
+  {
+    "name": "Reeuwijk",
+    "stop_count": 1
+  },
+  {
+    "name": "Reeuwijk-Brug",
+    "stop_count": 21
+  },
+  {
+    "name": "Reeuwijk-Dorp",
+    "stop_count": 10
+  },
+  {
+    "name": "Reijmerstok",
+    "stop_count": 12
+  },
+  {
+    "name": "Reitsum",
+    "stop_count": 2
+  },
+  {
+    "name": "Rekken",
+    "stop_count": 11
+  },
+  {
+    "name": "Renesse",
+    "stop_count": 27
+  },
+  {
+    "name": "Renkum",
+    "stop_count": 37
+  },
+  {
+    "name": "Renswoude",
+    "stop_count": 10
+  },
+  {
+    "name": "Ressen",
+    "stop_count": 3
+  },
+  {
+    "name": "Retersbeek",
+    "stop_count": 2
+  },
+  {
+    "name": "Retie",
+    "stop_count": 1
+  },
+  {
+    "name": "Retranchement",
+    "stop_count": 6
+  },
+  {
+    "name": "Reusel",
+    "stop_count": 10
+  },
+  {
+    "name": "Reutum",
+    "stop_count": 6
+  },
+  {
+    "name": "Reuver",
+    "stop_count": 15
+  },
+  {
+    "name": "Rha",
+    "stop_count": 2
+  },
+  {
+    "name": "Rheden",
+    "stop_count": 24
+  },
+  {
+    "name": "Rheeze",
+    "stop_count": 14
+  },
+  {
+    "name": "Rhenen",
+    "stop_count": 50
+  },
+  {
+    "name": "Rhenoy",
+    "stop_count": 1
+  },
+  {
+    "name": "Rhoon",
+    "stop_count": 42
+  },
+  {
+    "name": "Richterich",
+    "stop_count": 9
+  },
+  {
+    "name": "Ridderkerk",
+    "stop_count": 154
+  },
+  {
+    "name": "Ried",
+    "stop_count": 1
+  },
+  {
+    "name": "Riel",
+    "stop_count": 15
+  },
+  {
+    "name": "Rien",
+    "stop_count": 2
+  },
+  {
+    "name": "Riethoven",
+    "stop_count": 6
+  },
+  {
+    "name": "Rietmolen",
+    "stop_count": 7
+  },
+  {
+    "name": "Rijckholt",
+    "stop_count": 2
+  },
+  {
+    "name": "Rijen",
+    "stop_count": 26
+  },
+  {
+    "name": "Rijkevoort",
+    "stop_count": 3
+  },
+  {
+    "name": "Rijkevoort-De Walsert",
+    "stop_count": 4
+  },
+  {
+    "name": "Rijnsaterwoude",
+    "stop_count": 6
+  },
+  {
+    "name": "Rijnsburg",
+    "stop_count": 14
+  },
+  {
+    "name": "Rijpwetering",
+    "stop_count": 10
+  },
+  {
+    "name": "Rijs",
+    "stop_count": 8
+  },
+  {
+    "name": "Rijsbergen",
+    "stop_count": 9
+  },
+  {
+    "name": "Rijsenhout",
+    "stop_count": 19
+  },
+  {
+    "name": "Rijssen",
+    "stop_count": 104
+  },
+  {
+    "name": "Rijswijk",
+    "stop_count": 160
+  },
+  {
+    "name": "Rilland",
+    "stop_count": 11
+  },
+  {
+    "name": "Rimburg",
+    "stop_count": 8
+  },
+  {
+    "name": "Rinsumageast",
+    "stop_count": 11
+  },
+  {
+    "name": "Ritthem",
+    "stop_count": 2
+  },
+  {
+    "name": "Rockanje",
+    "stop_count": 19
+  },
+  {
+    "name": "Roden",
+    "stop_count": 30
+  },
+  {
+    "name": "Roderesch",
+    "stop_count": 2
+  },
+  {
+    "name": "Roelofarendsveen",
+    "stop_count": 31
+  },
+  {
+    "name": "Roerdalen",
+    "stop_count": 2
+  },
+  {
+    "name": "Roermond",
+    "stop_count": 113
+  },
+  {
+    "name": "Rogat",
+    "stop_count": 2
+  },
+  {
+    "name": "Roggel",
+    "stop_count": 12
+  },
+  {
+    "name": "Rohel",
+    "stop_count": 5
+  },
+  {
+    "name": "Rolde",
+    "stop_count": 32
+  },
+  {
+    "name": "Ronduite",
+    "stop_count": 2
+  },
+  {
+    "name": "Roodeschool",
+    "stop_count": 7
+  },
+  {
+    "name": "Roosendaal",
+    "stop_count": 184
+  },
+  {
+    "name": "Roosteren",
+    "stop_count": 6
+  },
+  {
+    "name": "Rosmalen",
+    "stop_count": 72
+  },
+  {
+    "name": "Rossum",
+    "stop_count": 28
+  },
+  {
+    "name": "Rothem",
+    "stop_count": 4
+  },
+  {
+    "name": "Rotstergaast",
+    "stop_count": 2
+  },
+  {
+    "name": "Rotsterhaule",
+    "stop_count": 6
+  },
+  {
+    "name": "Rotterdam",
+    "stop_count": 1372
+  },
+  {
+    "name": "Rotterdam Maasvlakte",
+    "stop_count": 1
+  },
+  {
+    "name": "Rotterdam-Albrandswaard",
+    "stop_count": 4
+  },
+  {
+    "name": "Rottevalle",
+    "stop_count": 6
+  },
+  {
+    "name": "Rottum",
+    "stop_count": 8
+  },
+  {
+    "name": "Rouveen",
+    "stop_count": 20
+  },
+  {
+    "name": "Rozenburg",
+    "stop_count": 28
+  },
+  {
+    "name": "Rozendaal",
+    "stop_count": 5
+  },
+  {
+    "name": "Rucphen",
+    "stop_count": 12
+  },
+  {
+    "name": "Ruigahuizen",
+    "stop_count": 2
+  },
+  {
+    "name": "Ruinen",
+    "stop_count": 20
+  },
+  {
+    "name": "Ruinerwold",
+    "stop_count": 12
+  },
+  {
+    "name": "Ruitenveen",
+    "stop_count": 12
+  },
+  {
+    "name": "Rumpt",
+    "stop_count": 6
+  },
+  {
+    "name": "Rustenburg",
+    "stop_count": 2
+  },
+  {
+    "name": "Rutten",
+    "stop_count": 8
+  },
+  {
+    "name": "Ruurlo",
+    "stop_count": 20
+  },
+  {
+    "name": "Ryptsjerk",
+    "stop_count": 7
+  },
+  {
+    "name": "Saaksum",
+    "stop_count": 2
+  },
+  {
+    "name": "Saasveld",
+    "stop_count": 4
+  },
+  {
+    "name": "Sambeek",
+    "stop_count": 2
+  },
+  {
+    "name": "Sandfirden",
+    "stop_count": 2
+  },
+  {
+    "name": "Santpoort",
+    "stop_count": 8
+  },
+  {
+    "name": "Santpoort-Noord",
+    "stop_count": 14
+  },
+  {
+    "name": "Santpoort-Zuid",
+    "stop_count": 15
+  },
+  {
+    "name": "Sappemeer",
+    "stop_count": 19
+  },
+  {
+    "name": "Sas Van Gent",
+    "stop_count": 2
+  },
+  {
+    "name": "Sas van Gent",
+    "stop_count": 9
+  },
+  {
+    "name": "Sassenheim",
+    "stop_count": 23
+  },
+  {
+    "name": "Sauwerd",
+    "stop_count": 4
+  },
+  {
+    "name": "Schaarsbergen",
+    "stop_count": 29
+  },
+  {
+    "name": "Schaft",
+    "stop_count": 6
+  },
+  {
+    "name": "Schagen",
+    "stop_count": 61
+  },
+  {
+    "name": "Schagerbrug",
+    "stop_count": 15
+  },
+  {
+    "name": "Schaijk",
+    "stop_count": 23
+  },
+  {
+    "name": "Schalkhaar",
+    "stop_count": 24
+  },
+  {
+    "name": "Schalkwijk",
+    "stop_count": 25
+  },
+  {
+    "name": "Schalsum",
+    "stop_count": 1
+  },
+  {
+    "name": "Schardam",
+    "stop_count": 2
+  },
+  {
+    "name": "Scharendijke",
+    "stop_count": 14
+  },
+  {
+    "name": "Scharmer",
+    "stop_count": 11
+  },
+  {
+    "name": "Scharnegoutum",
+    "stop_count": 8
+  },
+  {
+    "name": "Scharsterbrug",
+    "stop_count": 10
+  },
+  {
+    "name": "Scharwoude",
+    "stop_count": 6
+  },
+  {
+    "name": "Scheemda",
+    "stop_count": 22
+  },
+  {
+    "name": "Scheerwolde",
+    "stop_count": 6
+  },
+  {
+    "name": "Schellinkhout",
+    "stop_count": 14
+  },
+  {
+    "name": "Schelluinen",
+    "stop_count": 4
+  },
+  {
+    "name": "Schermerhorn",
+    "stop_count": 7
+  },
+  {
+    "name": "Scherpenisse",
+    "stop_count": 1
+  },
+  {
+    "name": "Scherpenzeel",
+    "stop_count": 31
+  },
+  {
+    "name": "Schettens",
+    "stop_count": 3
+  },
+  {
+    "name": "Scheulder",
+    "stop_count": 2
+  },
+  {
+    "name": "Schiedam",
+    "stop_count": 148
+  },
+  {
+    "name": "Schiermonnikoog",
+    "stop_count": 39
+  },
+  {
+    "name": "Schijf",
+    "stop_count": 2
+  },
+  {
+    "name": "Schijndel",
+    "stop_count": 39
+  },
+  {
+    "name": "Schildwolde",
+    "stop_count": 10
+  },
+  {
+    "name": "Schimmert",
+    "stop_count": 18
+  },
+  {
+    "name": "Schin Op Geul",
+    "stop_count": 2
+  },
+  {
+    "name": "Schin op Geul",
+    "stop_count": 6
+  },
+  {
+    "name": "Schinnen",
+    "stop_count": 11
+  },
+  {
+    "name": "Schinveld",
+    "stop_count": 12
+  },
+  {
+    "name": "Schiphol",
+    "stop_count": 90
+  },
+  {
+    "name": "Schiphol-Rijk",
+    "stop_count": 25
+  },
+  {
+    "name": "Schipluiden",
+    "stop_count": 29
+  },
+  {
+    "name": "Schoondijke",
+    "stop_count": 8
+  },
+  {
+    "name": "Schoonebeek",
+    "stop_count": 20
+  },
+  {
+    "name": "Schoonhoven",
+    "stop_count": 17
+  },
+  {
+    "name": "Schoonloo",
+    "stop_count": 8
+  },
+  {
+    "name": "Schoonoord",
+    "stop_count": 14
+  },
+  {
+    "name": "Schoonrewoerd",
+    "stop_count": 6
+  },
+  {
+    "name": "Schoorl",
+    "stop_count": 31
+  },
+  {
+    "name": "Schoorldam",
+    "stop_count": 5
+  },
+  {
+    "name": "Schore",
+    "stop_count": 9
+  },
+  {
+    "name": "Schouw",
+    "stop_count": 4
+  },
+  {
+    "name": "Schouwen-Duiveland",
+    "stop_count": 3
+  },
+  {
+    "name": "Schraard",
+    "stop_count": 2
+  },
+  {
+    "name": "Schuddebeurs",
+    "stop_count": 4
+  },
+  {
+    "name": "Schuilingsoord",
+    "stop_count": 6
+  },
+  {
+    "name": "Sebaldeburen",
+    "stop_count": 11
+  },
+  {
+    "name": "Sellingen",
+    "stop_count": 10
+  },
+  {
+    "name": "Serooskerke",
+    "stop_count": 14
+  },
+  {
+    "name": "Serooskerke(S)",
+    "stop_count": 3
+  },
+  {
+    "name": "Sevenum",
+    "stop_count": 12
+  },
+  {
+    "name": "Sexbierum",
+    "stop_count": 8
+  },
+  {
+    "name": "Sibbe",
+    "stop_count": 8
+  },
+  {
+    "name": "Sibculo",
+    "stop_count": 4
+  },
+  {
+    "name": "Sibrandabuorren",
+    "stop_count": 4
+  },
+  {
+    "name": "Sibrandahûs",
+    "stop_count": 2
+  },
+  {
+    "name": "Siddeburen",
+    "stop_count": 11
+  },
+  {
+    "name": "Siebengewald",
+    "stop_count": 8
+  },
+  {
+    "name": "Siegerswoude",
+    "stop_count": 9
+  },
+  {
+    "name": "Sijsele",
+    "stop_count": 1
+  },
+  {
+    "name": "Silvolde",
+    "stop_count": 14
+  },
+  {
+    "name": "Simonshaven",
+    "stop_count": 4
+  },
+  {
+    "name": "Simpelveld",
+    "stop_count": 20
+  },
+  {
+    "name": "Sinderen",
+    "stop_count": 6
+  },
+  {
+    "name": "Sint  Kruis",
+    "stop_count": 1
+  },
+  {
+    "name": "Sint Agatha",
+    "stop_count": 9
+  },
+  {
+    "name": "Sint Anna ter Muiden",
+    "stop_count": 4
+  },
+  {
+    "name": "Sint Annaland",
+    "stop_count": 3
+  },
+  {
+    "name": "Sint Annaparochie",
+    "stop_count": 30
+  },
+  {
+    "name": "Sint Annen",
+    "stop_count": 3
+  },
+  {
+    "name": "Sint Anthonis",
+    "stop_count": 13
+  },
+  {
+    "name": "Sint Geertruid",
+    "stop_count": 7
+  },
+  {
+    "name": "Sint Hubert",
+    "stop_count": 4
+  },
+  {
+    "name": "Sint Isidorushoeve",
+    "stop_count": 4
+  },
+  {
+    "name": "Sint Jacobiparochie",
+    "stop_count": 15
+  },
+  {
+    "name": "Sint Jansklooster",
+    "stop_count": 12
+  },
+  {
+    "name": "Sint Jansteen",
+    "stop_count": 12
+  },
+  {
+    "name": "Sint Joost",
+    "stop_count": 2
+  },
+  {
+    "name": "Sint Kruis",
+    "stop_count": 2
+  },
+  {
+    "name": "Sint Laurens",
+    "stop_count": 6
+  },
+  {
+    "name": "Sint Maarten",
+    "stop_count": 18
+  },
+  {
+    "name": "Sint Maartensbrug",
+    "stop_count": 2
+  },
+  {
+    "name": "Sint Maartensdijk",
+    "stop_count": 4
+  },
+  {
+    "name": "Sint Maartensvlotbrug",
+    "stop_count": 7
+  },
+  {
+    "name": "Sint Maartenszee",
+    "stop_count": 7
+  },
+  {
+    "name": "Sint Nicolaasga",
+    "stop_count": 16
+  },
+  {
+    "name": "Sint Odilienberg",
+    "stop_count": 6
+  },
+  {
+    "name": "Sint Odiliënberg",
+    "stop_count": 2
+  },
+  {
+    "name": "Sint Pancras",
+    "stop_count": 7
+  },
+  {
+    "name": "Sint Philipsland",
+    "stop_count": 4
+  },
+  {
+    "name": "Sint Willebrord",
+    "stop_count": 14
+  },
+  {
+    "name": "Sint-Gillis-Waas",
+    "stop_count": 1
+  },
+  {
+    "name": "Sint-Jozef",
+    "stop_count": 8
+  },
+  {
+    "name": "Sint-Michielsgestel",
+    "stop_count": 23
+  },
+  {
+    "name": "Sint-Oedenrode",
+    "stop_count": 26
+  },
+  {
+    "name": "Sintjohannesga",
+    "stop_count": 6
+  },
+  {
+    "name": "Sirjansland",
+    "stop_count": 4
+  },
+  {
+    "name": "Sittard",
+    "stop_count": 82
+  },
+  {
+    "name": "Skingen",
+    "stop_count": 1
+  },
+  {
+    "name": "Slagharen",
+    "stop_count": 16
+  },
+  {
+    "name": "Slangenburg",
+    "stop_count": 2
+  },
+  {
+    "name": "Slaperstil",
+    "stop_count": 7
+  },
+  {
+    "name": "Slappeterp",
+    "stop_count": 1
+  },
+  {
+    "name": "Sleen",
+    "stop_count": 4
+  },
+  {
+    "name": "Sleeuwijk",
+    "stop_count": 25
+  },
+  {
+    "name": "Slenaken",
+    "stop_count": 6
+  },
+  {
+    "name": "Sliedrecht",
+    "stop_count": 41
+  },
+  {
+    "name": "Slijk-Ewijk",
+    "stop_count": 1
+  },
+  {
+    "name": "Slijkenburg",
+    "stop_count": 3
+  },
+  {
+    "name": "Slochteren",
+    "stop_count": 18
+  },
+  {
+    "name": "Slootdorp",
+    "stop_count": 10
+  },
+  {
+    "name": "Sloten",
+    "stop_count": 6
+  },
+  {
+    "name": "Sluipwijk",
+    "stop_count": 6
+  },
+  {
+    "name": "Sluis",
+    "stop_count": 13
+  },
+  {
+    "name": "Sluiskil",
+    "stop_count": 11
+  },
+  {
+    "name": "Smakt",
+    "stop_count": 4
+  },
+  {
+    "name": "Smalle Ee",
+    "stop_count": 2
+  },
+  {
+    "name": "Smallebrugge",
+    "stop_count": 1
+  },
+  {
+    "name": "Smeerling",
+    "stop_count": 6
+  },
+  {
+    "name": "Smilde",
+    "stop_count": 8
+  },
+  {
+    "name": "Sneek",
+    "stop_count": 50
+  },
+  {
+    "name": "Sneek Noord",
+    "stop_count": 2
+  },
+  {
+    "name": "Snikzwaag",
+    "stop_count": 2
+  },
+  {
+    "name": "Soerendonk",
+    "stop_count": 10
+  },
+  {
+    "name": "Soest",
+    "stop_count": 89
+  },
+  {
+    "name": "Soesterberg",
+    "stop_count": 26
+  },
+  {
+    "name": "Someren",
+    "stop_count": 31
+  },
+  {
+    "name": "Someren Heide",
+    "stop_count": 6
+  },
+  {
+    "name": "Someren-Eind",
+    "stop_count": 8
+  },
+  {
+    "name": "Sommelsdijk",
+    "stop_count": 11
+  },
+  {
+    "name": "Son",
+    "stop_count": 42
+  },
+  {
+    "name": "Son en Breugel",
+    "stop_count": 2
+  },
+  {
+    "name": "Sondel",
+    "stop_count": 8
+  },
+  {
+    "name": "Sonnega",
+    "stop_count": 1
+  },
+  {
+    "name": "Spaarndam",
+    "stop_count": 8
+  },
+  {
+    "name": "Spaarndam West",
+    "stop_count": 4
+  },
+  {
+    "name": "Spakenburg",
+    "stop_count": 2
+  },
+  {
+    "name": "Spanbroek",
+    "stop_count": 17
+  },
+  {
+    "name": "Spanga",
+    "stop_count": 1
+  },
+  {
+    "name": "Spankeren",
+    "stop_count": 5
+  },
+  {
+    "name": "Spannenburg",
+    "stop_count": 4
+  },
+  {
+    "name": "Spannum",
+    "stop_count": 2
+  },
+  {
+    "name": "Spaubeek",
+    "stop_count": 10
+  },
+  {
+    "name": "Speuld",
+    "stop_count": 8
+  },
+  {
+    "name": "Spier",
+    "stop_count": 14
+  },
+  {
+    "name": "Spierdijk",
+    "stop_count": 2
+  },
+  {
+    "name": "Spijk",
+    "stop_count": 30
+  },
+  {
+    "name": "Spijkenisse",
+    "stop_count": 183
+  },
+  {
+    "name": "Spoordonk",
+    "stop_count": 14
+  },
+  {
+    "name": "Sprang-Capelle",
+    "stop_count": 32
+  },
+  {
+    "name": "Sprundel",
+    "stop_count": 5
+  },
+  {
+    "name": "Spui",
+    "stop_count": 1
+  },
+  {
+    "name": "St. Willebrord",
+    "stop_count": 1
+  },
+  {
+    "name": "St.Jansklooster",
+    "stop_count": 4
+  },
+  {
+    "name": "Stad aan 't Haringvliet",
+    "stop_count": 10
+  },
+  {
+    "name": "Stadskanaal",
+    "stop_count": 89
+  },
+  {
+    "name": "Stahe",
+    "stop_count": 4
+  },
+  {
+    "name": "Stampersgat",
+    "stop_count": 16
+  },
+  {
+    "name": "Standdaarbuiten",
+    "stop_count": 7
+  },
+  {
+    "name": "Staphorst",
+    "stop_count": 35
+  },
+  {
+    "name": "Stavenisse",
+    "stop_count": 5
+  },
+  {
+    "name": "Staverden",
+    "stop_count": 4
+  },
+  {
+    "name": "Stavoren",
+    "stop_count": 8
+  },
+  {
+    "name": "Stedum",
+    "stop_count": 4
+  },
+  {
+    "name": "Steenbergen",
+    "stop_count": 26
+  },
+  {
+    "name": "Steendam",
+    "stop_count": 6
+  },
+  {
+    "name": "Steenderen",
+    "stop_count": 8
+  },
+  {
+    "name": "Steenenkamer",
+    "stop_count": 3
+  },
+  {
+    "name": "Steensel",
+    "stop_count": 2
+  },
+  {
+    "name": "Steenwijk",
+    "stop_count": 35
+  },
+  {
+    "name": "Steenwijkerwold",
+    "stop_count": 2
+  },
+  {
+    "name": "Steenwijksmoer",
+    "stop_count": 9
+  },
+  {
+    "name": "Stegeren",
+    "stop_count": 2
+  },
+  {
+    "name": "Steggerda",
+    "stop_count": 10
+  },
+  {
+    "name": "Stein",
+    "stop_count": 12
+  },
+  {
+    "name": "Stekene",
+    "stop_count": 1
+  },
+  {
+    "name": "Stellendam",
+    "stop_count": 11
+  },
+  {
+    "name": "Stepelo",
+    "stop_count": 6
+  },
+  {
+    "name": "Sterksel",
+    "stop_count": 11
+  },
+  {
+    "name": "Stevensbeek",
+    "stop_count": 4
+  },
+  {
+    "name": "Stevensweert",
+    "stop_count": 6
+  },
+  {
+    "name": "Stiens",
+    "stop_count": 20
+  },
+  {
+    "name": "Stiphout",
+    "stop_count": 4
+  },
+  {
+    "name": "Stitswerd",
+    "stop_count": 2
+  },
+  {
+    "name": "Stokkum",
+    "stop_count": 4
+  },
+  {
+    "name": "Stolwijk",
+    "stop_count": 26
+  },
+  {
+    "name": "Stompetoren",
+    "stop_count": 16
+  },
+  {
+    "name": "Stompwijk",
+    "stop_count": 2
+  },
+  {
+    "name": "Stoutenburg",
+    "stop_count": 6
+  },
+  {
+    "name": "Strabrechtseheide",
+    "stop_count": 2
+  },
+  {
+    "name": "Stramproy",
+    "stop_count": 7
+  },
+  {
+    "name": "Streefkerk",
+    "stop_count": 24
+  },
+  {
+    "name": "Strijbeek",
+    "stop_count": 1
+  },
+  {
+    "name": "Strijen",
+    "stop_count": 24
+  },
+  {
+    "name": "Strijensas",
+    "stop_count": 1
+  },
+  {
+    "name": "Stroe",
+    "stop_count": 18
+  },
+  {
+    "name": "Stroobos",
+    "stop_count": 2
+  },
+  {
+    "name": "Sumar",
+    "stop_count": 7
+  },
+  {
+    "name": "Surhuisterveen",
+    "stop_count": 22
+  },
+  {
+    "name": "Surhuizum",
+    "stop_count": 8
+  },
+  {
+    "name": "Susteren",
+    "stop_count": 6
+  },
+  {
+    "name": "Susterseel",
+    "stop_count": 2
+  },
+  {
+    "name": "Suwâld",
+    "stop_count": 2
+  },
+  {
+    "name": "Swalmen",
+    "stop_count": 10
+  },
+  {
+    "name": "Swartbroek",
+    "stop_count": 2
+  },
+  {
+    "name": "Sweagerbosk",
+    "stop_count": 2
+  },
+  {
+    "name": "Sweikhuizen",
+    "stop_count": 2
+  },
+  {
+    "name": "Swichum",
+    "stop_count": 2
+  },
+  {
+    "name": "Swier",
+    "stop_count": 2
+  },
+  {
+    "name": "Swifterbant",
+    "stop_count": 21
+  },
+  {
+    "name": "Swolgen",
+    "stop_count": 8
+  },
+  {
+    "name": "Süsterseel",
+    "stop_count": 2
+  },
+  {
+    "name": "Tange",
+    "stop_count": 2
+  },
+  {
+    "name": "Teckop",
+    "stop_count": 10
+  },
+  {
+    "name": "Teeffelen",
+    "stop_count": 1
+  },
+  {
+    "name": "Tegelen",
+    "stop_count": 27
+  },
+  {
+    "name": "Tempel",
+    "stop_count": 4
+  },
+  {
+    "name": "Ten Arlo",
+    "stop_count": 4
+  },
+  {
+    "name": "Ten Boer",
+    "stop_count": 17
+  },
+  {
+    "name": "Ten Post",
+    "stop_count": 4
+  },
+  {
+    "name": "Ter Aar",
+    "stop_count": 15
+  },
+  {
+    "name": "Ter Aard",
+    "stop_count": 4
+  },
+  {
+    "name": "Ter Apel",
+    "stop_count": 57
+  },
+  {
+    "name": "Ter Apelkanaal",
+    "stop_count": 8
+  },
+  {
+    "name": "Ter Borg",
+    "stop_count": 2
+  },
+  {
+    "name": "Ter Haar",
+    "stop_count": 4
+  },
+  {
+    "name": "Ter Idzard",
+    "stop_count": 1
+  },
+  {
+    "name": "Ter Wisch",
+    "stop_count": 4
+  },
+  {
+    "name": "Terband",
+    "stop_count": 1
+  },
+  {
+    "name": "Terborg",
+    "stop_count": 16
+  },
+  {
+    "name": "Terdiek",
+    "stop_count": 2
+  },
+  {
+    "name": "Terheijden",
+    "stop_count": 17
+  },
+  {
+    "name": "Terherne",
+    "stop_count": 8
+  },
+  {
+    "name": "Terhole",
+    "stop_count": 2
+  },
+  {
+    "name": "Terkaple",
+    "stop_count": 6
+  },
+  {
+    "name": "Terlet",
+    "stop_count": 3
+  },
+  {
+    "name": "Termunten",
+    "stop_count": 4
+  },
+  {
+    "name": "Termunterzijl",
+    "stop_count": 4
+  },
+  {
+    "name": "Ternaard",
+    "stop_count": 6
+  },
+  {
+    "name": "Terneuzen",
+    "stop_count": 55
+  },
+  {
+    "name": "Teroele",
+    "stop_count": 2
+  },
+  {
+    "name": "Terschelling",
+    "stop_count": 2
+  },
+  {
+    "name": "Terschuur",
+    "stop_count": 13
+  },
+  {
+    "name": "Tersoal",
+    "stop_count": 4
+  },
+  {
+    "name": "Terwispel",
+    "stop_count": 4
+  },
+  {
+    "name": "Terwolde",
+    "stop_count": 9
+  },
+  {
+    "name": "Teteringen",
+    "stop_count": 6
+  },
+  {
+    "name": "Teuge",
+    "stop_count": 8
+  },
+  {
+    "name": "Texel",
+    "stop_count": 6
+  },
+  {
+    "name": "Thesinge",
+    "stop_count": 11
+  },
+  {
+    "name": "Thij",
+    "stop_count": 4
+  },
+  {
+    "name": "Tholen",
+    "stop_count": 9
+  },
+  {
+    "name": "Thorn",
+    "stop_count": 8
+  },
+  {
+    "name": "Tiel",
+    "stop_count": 109
+  },
+  {
+    "name": "Tiendeveen",
+    "stop_count": 8
+  },
+  {
+    "name": "Tienhoven",
+    "stop_count": 20
+  },
+  {
+    "name": "Tienhoven A/D Lek",
+    "stop_count": 2
+  },
+  {
+    "name": "Tienray",
+    "stop_count": 4
+  },
+  {
+    "name": "Tijnje",
+    "stop_count": 12
+  },
+  {
+    "name": "Tilburg",
+    "stop_count": 339
+  },
+  {
+    "name": "Tilligte",
+    "stop_count": 7
+  },
+  {
+    "name": "Tinte",
+    "stop_count": 2
+  },
+  {
+    "name": "Tirns",
+    "stop_count": 2
+  },
+  {
+    "name": "Tjalhuizum",
+    "stop_count": 1
+  },
+  {
+    "name": "Tjalleberd",
+    "stop_count": 2
+  },
+  {
+    "name": "Tjamsweer",
+    "stop_count": 3
+  },
+  {
+    "name": "Tjerkgaast",
+    "stop_count": 6
+  },
+  {
+    "name": "Tjerkwerd",
+    "stop_count": 2
+  },
+  {
+    "name": "Tjuchem",
+    "stop_count": 5
+  },
+  {
+    "name": "Tolbert",
+    "stop_count": 13
+  },
+  {
+    "name": "Toldijk",
+    "stop_count": 8
+  },
+  {
+    "name": "Tolkamer",
+    "stop_count": 4
+  },
+  {
+    "name": "Tollebeek",
+    "stop_count": 6
+  },
+  {
+    "name": "Tonden",
+    "stop_count": 2
+  },
+  {
+    "name": "Tongeren",
+    "stop_count": 2
+  },
+  {
+    "name": "Tricht",
+    "stop_count": 1
+  },
+  {
+    "name": "Triemen",
+    "stop_count": 2
+  },
+  {
+    "name": "Tronde",
+    "stop_count": 2
+  },
+  {
+    "name": "Tubbergen",
+    "stop_count": 17
+  },
+  {
+    "name": "Tuddern",
+    "stop_count": 4
+  },
+  {
+    "name": "Tuil",
+    "stop_count": 2
+  },
+  {
+    "name": "Tuitjenhorn",
+    "stop_count": 22
+  },
+  {
+    "name": "Tuk",
+    "stop_count": 4
+  },
+  {
+    "name": "Tull En 'T Waal",
+    "stop_count": 5
+  },
+  {
+    "name": "Tungelroy",
+    "stop_count": 6
+  },
+  {
+    "name": "Turnhout",
+    "stop_count": 9
+  },
+  {
+    "name": "Twello",
+    "stop_count": 41
+  },
+  {
+    "name": "Twijtel",
+    "stop_count": 2
+  },
+  {
+    "name": "Twijzel",
+    "stop_count": 8
+  },
+  {
+    "name": "Twijzelerheide",
+    "stop_count": 1
+  },
+  {
+    "name": "Twisk",
+    "stop_count": 14
+  },
+  {
+    "name": "Tynaarlo",
+    "stop_count": 8
+  },
+  {
+    "name": "Tytsjerk",
+    "stop_count": 3
+  },
+  {
+    "name": "Tzum",
+    "stop_count": 8
+  },
+  {
+    "name": "Tzummarum",
+    "stop_count": 10
+  },
+  {
+    "name": "Tüddern",
+    "stop_count": 2
+  },
+  {
+    "name": "Ubach over Worms",
+    "stop_count": 25
+  },
+  {
+    "name": "Ubach-Palenberg",
+    "stop_count": 4
+  },
+  {
+    "name": "Ubachsberg",
+    "stop_count": 6
+  },
+  {
+    "name": "Ubbena",
+    "stop_count": 6
+  },
+  {
+    "name": "Ubbergen",
+    "stop_count": 8
+  },
+  {
+    "name": "Uddel",
+    "stop_count": 12
+  },
+  {
+    "name": "Uden",
+    "stop_count": 49
+  },
+  {
+    "name": "Udenhout",
+    "stop_count": 25
+  },
+  {
+    "name": "Uffelte",
+    "stop_count": 6
+  },
+  {
+    "name": "Ugchelen",
+    "stop_count": 8
+  },
+  {
+    "name": "Uilesprong",
+    "stop_count": 2
+  },
+  {
+    "name": "Uitdam",
+    "stop_count": 6
+  },
+  {
+    "name": "Uitgeest",
+    "stop_count": 11
+  },
+  {
+    "name": "Uithoorn",
+    "stop_count": 68
+  },
+  {
+    "name": "Uithuizen",
+    "stop_count": 23
+  },
+  {
+    "name": "Uithuizermeeden",
+    "stop_count": 18
+  },
+  {
+    "name": "Uitwellingerga",
+    "stop_count": 4
+  },
+  {
+    "name": "Uitwijk",
+    "stop_count": 1
+  },
+  {
+    "name": "Ulestraten",
+    "stop_count": 8
+  },
+  {
+    "name": "Ulft",
+    "stop_count": 21
+  },
+  {
+    "name": "Ulicoten",
+    "stop_count": 6
+  },
+  {
+    "name": "Ulrum",
+    "stop_count": 13
+  },
+  {
+    "name": "Ulvenhout",
+    "stop_count": 11
+  },
+  {
+    "name": "Unknown",
+    "stop_count": 39
+  },
+  {
+    "name": "Ureterp",
+    "stop_count": 24
+  },
+  {
+    "name": "Urk",
+    "stop_count": 29
+  },
+  {
+    "name": "Urmond",
+    "stop_count": 16
+  },
+  {
+    "name": "Ursem",
+    "stop_count": 5
+  },
+  {
+    "name": "Usquert",
+    "stop_count": 8
+  },
+  {
+    "name": "Usselo",
+    "stop_count": 6
+  },
+  {
+    "name": "Utrecht",
+    "stop_count": 658
+  },
+  {
+    "name": "Vaals",
+    "stop_count": 32
+  },
+  {
+    "name": "Vaassen",
+    "stop_count": 9
+  },
+  {
+    "name": "Valburg",
+    "stop_count": 6
+  },
+  {
+    "name": "Valkenburg",
+    "stop_count": 50
+  },
+  {
+    "name": "Valkenswaard",
+    "stop_count": 37
+  },
+  {
+    "name": "Valthe",
+    "stop_count": 18
+  },
+  {
+    "name": "Valthermond",
+    "stop_count": 39
+  },
+  {
+    "name": "Van Ewijcksluis",
+    "stop_count": 2
+  },
+  {
+    "name": "Varik",
+    "stop_count": 14
+  },
+  {
+    "name": "Varsen",
+    "stop_count": 6
+  },
+  {
+    "name": "Varsselder",
+    "stop_count": 2
+  },
+  {
+    "name": "Varsseveld",
+    "stop_count": 17
+  },
+  {
+    "name": "Vasse",
+    "stop_count": 12
+  },
+  {
+    "name": "Veele",
+    "stop_count": 2
+  },
+  {
+    "name": "Veelerveen",
+    "stop_count": 12
+  },
+  {
+    "name": "Veen",
+    "stop_count": 4
+  },
+  {
+    "name": "Veendam",
+    "stop_count": 86
+  },
+  {
+    "name": "Veendijk",
+    "stop_count": 4
+  },
+  {
+    "name": "Veenendaal",
+    "stop_count": 91
+  },
+  {
+    "name": "Veenhuizen",
+    "stop_count": 13
+  },
+  {
+    "name": "Veeningen",
+    "stop_count": 4
+  },
+  {
+    "name": "Veere",
+    "stop_count": 13
+  },
+  {
+    "name": "Veessen",
+    "stop_count": 8
+  },
+  {
+    "name": "Vegelinsoord",
+    "stop_count": 2
+  },
+  {
+    "name": "Veghel",
+    "stop_count": 65
+  },
+  {
+    "name": "Velddriel",
+    "stop_count": 7
+  },
+  {
+    "name": "Velden",
+    "stop_count": 8
+  },
+  {
+    "name": "Veldhoek",
+    "stop_count": 2
+  },
+  {
+    "name": "Veldhoven",
+    "stop_count": 88
+  },
+  {
+    "name": "Velp",
+    "stop_count": 55
+  },
+  {
+    "name": "Velsen",
+    "stop_count": 4
+  },
+  {
+    "name": "Velsen Zuid",
+    "stop_count": 2
+  },
+  {
+    "name": "Velsen-Noord",
+    "stop_count": 2
+  },
+  {
+    "name": "Velsen-Zuid",
+    "stop_count": 12
+  },
+  {
+    "name": "Velserbroek",
+    "stop_count": 16
+  },
+  {
+    "name": "Velswijk",
+    "stop_count": 2
+  },
+  {
+    "name": "Ven-Zelderheide",
+    "stop_count": 1
+  },
+  {
+    "name": "Veneburen",
+    "stop_count": 2
+  },
+  {
+    "name": "Venhorst",
+    "stop_count": 1
+  },
+  {
+    "name": "Venhuizen",
+    "stop_count": 16
+  },
+  {
+    "name": "Venlo",
+    "stop_count": 114
+  },
+  {
+    "name": "Venray",
+    "stop_count": 55
+  },
+  {
+    "name": "Verrebroek",
+    "stop_count": 2
+  },
+  {
+    "name": "Vessem",
+    "stop_count": 9
+  },
+  {
+    "name": "Veulen",
+    "stop_count": 1
+  },
+  {
+    "name": "Vianen",
+    "stop_count": 57
+  },
+  {
+    "name": "Vianen NB",
+    "stop_count": 1
+  },
+  {
+    "name": "Vierakker",
+    "stop_count": 2
+  },
+  {
+    "name": "Vierhouten",
+    "stop_count": 10
+  },
+  {
+    "name": "Vierhuizen",
+    "stop_count": 4
+  },
+  {
+    "name": "Vierlingsbeek",
+    "stop_count": 8
+  },
+  {
+    "name": "Vierpolders",
+    "stop_count": 6
+  },
+  {
+    "name": "Vijfhuizen",
+    "stop_count": 4
+  },
+  {
+    "name": "Vijlen",
+    "stop_count": 13
+  },
+  {
+    "name": "Vilsteren",
+    "stop_count": 6
+  },
+  {
+    "name": "Vilt",
+    "stop_count": 2
+  },
+  {
+    "name": "Vinkega",
+    "stop_count": 4
+  },
+  {
+    "name": "Vinkel",
+    "stop_count": 4
+  },
+  {
+    "name": "Vinkeveen",
+    "stop_count": 27
+  },
+  {
+    "name": "Visvliet",
+    "stop_count": 2
+  },
+  {
+    "name": "Vlaardingen",
+    "stop_count": 102
+  },
+  {
+    "name": "Vlagtwedde",
+    "stop_count": 29
+  },
+  {
+    "name": "Vledder",
+    "stop_count": 8
+  },
+  {
+    "name": "Vledderveen",
+    "stop_count": 2
+  },
+  {
+    "name": "Vleuten",
+    "stop_count": 40
+  },
+  {
+    "name": "Vlieghuis",
+    "stop_count": 2
+  },
+  {
+    "name": "Vlieland",
+    "stop_count": 28
+  },
+  {
+    "name": "Vlierden",
+    "stop_count": 5
+  },
+  {
+    "name": "Vlijmen",
+    "stop_count": 24
+  },
+  {
+    "name": "Vlissingen",
+    "stop_count": 49
+  },
+  {
+    "name": "Vlissingen-Oost",
+    "stop_count": 2
+  },
+  {
+    "name": "Vlist",
+    "stop_count": 10
+  },
+  {
+    "name": "Vlodrop",
+    "stop_count": 10
+  },
+  {
+    "name": "Voerendaal",
+    "stop_count": 12
+  },
+  {
+    "name": "Vogelenzang",
+    "stop_count": 9
+  },
+  {
+    "name": "Vogelwaarde",
+    "stop_count": 13
+  },
+  {
+    "name": "Volendam",
+    "stop_count": 46
+  },
+  {
+    "name": "Volkel",
+    "stop_count": 15
+  },
+  {
+    "name": "Vollenhove",
+    "stop_count": 6
+  },
+  {
+    "name": "Voorburg",
+    "stop_count": 78
+  },
+  {
+    "name": "Voorhout",
+    "stop_count": 14
+  },
+  {
+    "name": "Voorschoten",
+    "stop_count": 41
+  },
+  {
+    "name": "Voorst",
+    "stop_count": 10
+  },
+  {
+    "name": "Voorst-Empe",
+    "stop_count": 1
+  },
+  {
+    "name": "Voorstonden",
+    "stop_count": 4
+  },
+  {
+    "name": "Voorthuizen",
+    "stop_count": 20
+  },
+  {
+    "name": "Vorchten",
+    "stop_count": 1
+  },
+  {
+    "name": "Vorden",
+    "stop_count": 31
+  },
+  {
+    "name": "Vorstenbosch",
+    "stop_count": 6
+  },
+  {
+    "name": "Vortum-Mullen",
+    "stop_count": 1
+  },
+  {
+    "name": "Vragender",
+    "stop_count": 2
+  },
+  {
+    "name": "Vreeland",
+    "stop_count": 1
+  },
+  {
+    "name": "Vries",
+    "stop_count": 14
+  },
+  {
+    "name": "Vriescheloo",
+    "stop_count": 12
+  },
+  {
+    "name": "Vriezenveen",
+    "stop_count": 31
+  },
+  {
+    "name": "Vroomshoop",
+    "stop_count": 16
+  },
+  {
+    "name": "Vrouwbuurtstermolen",
+    "stop_count": 2
+  },
+  {
+    "name": "Vrouwenakker",
+    "stop_count": 4
+  },
+  {
+    "name": "Vrouwenparochie",
+    "stop_count": 10
+  },
+  {
+    "name": "Vrouwenpolder",
+    "stop_count": 10
+  },
+  {
+    "name": "Vught",
+    "stop_count": 78
+  },
+  {
+    "name": "Vuren",
+    "stop_count": 7
+  },
+  {
+    "name": "Waal",
+    "stop_count": 4
+  },
+  {
+    "name": "Waalre",
+    "stop_count": 24
+  },
+  {
+    "name": "Waalwijk",
+    "stop_count": 66
+  },
+  {
+    "name": "Waarde",
+    "stop_count": 11
+  },
+  {
+    "name": "Waardenburg",
+    "stop_count": 9
+  },
+  {
+    "name": "Waarder",
+    "stop_count": 6
+  },
+  {
+    "name": "Waardhuizen",
+    "stop_count": 1
+  },
+  {
+    "name": "Waarland",
+    "stop_count": 14
+  },
+  {
+    "name": "Waaxens",
+    "stop_count": 3
+  },
+  {
+    "name": "Wachtebeke",
+    "stop_count": 2
+  },
+  {
+    "name": "Wachtum",
+    "stop_count": 2
+  },
+  {
+    "name": "Waddinxveen",
+    "stop_count": 52
+  },
+  {
+    "name": "Wadenoijen",
+    "stop_count": 4
+  },
+  {
+    "name": "Wadway",
+    "stop_count": 1
+  },
+  {
+    "name": "Wagenberg",
+    "stop_count": 8
+  },
+  {
+    "name": "Wagenborgen",
+    "stop_count": 14
+  },
+  {
+    "name": "Wageningen",
+    "stop_count": 60
+  },
+  {
+    "name": "Wahlwiller",
+    "stop_count": 2
+  },
+  {
+    "name": "Walsoorden",
+    "stop_count": 5
+  },
+  {
+    "name": "Walterswâld",
+    "stop_count": 6
+  },
+  {
+    "name": "Wamel",
+    "stop_count": 5
+  },
+  {
+    "name": "Wanneperveen",
+    "stop_count": 20
+  },
+  {
+    "name": "Wanroij",
+    "stop_count": 11
+  },
+  {
+    "name": "Wanssum",
+    "stop_count": 8
+  },
+  {
+    "name": "Wapenveld",
+    "stop_count": 8
+  },
+  {
+    "name": "Wapse",
+    "stop_count": 12
+  },
+  {
+    "name": "Warder",
+    "stop_count": 7
+  },
+  {
+    "name": "Warffum",
+    "stop_count": 5
+  },
+  {
+    "name": "Warfhuizen",
+    "stop_count": 2
+  },
+  {
+    "name": "Warfstermolen",
+    "stop_count": 3
+  },
+  {
+    "name": "Warmenhuizen",
+    "stop_count": 24
+  },
+  {
+    "name": "Warmond",
+    "stop_count": 17
+  },
+  {
+    "name": "Warns",
+    "stop_count": 8
+  },
+  {
+    "name": "Warnsveld",
+    "stop_count": 36
+  },
+  {
+    "name": "Warstiens",
+    "stop_count": 2
+  },
+  {
+    "name": "Warten",
+    "stop_count": 3
+  },
+  {
+    "name": "Waskemeer",
+    "stop_count": 6
+  },
+  {
+    "name": "Waspik",
+    "stop_count": 9
+  },
+  {
+    "name": "Wassenaar",
+    "stop_count": 62
+  },
+  {
+    "name": "Watergang",
+    "stop_count": 4
+  },
+  {
+    "name": "Waterhuizen",
+    "stop_count": 4
+  },
+  {
+    "name": "Wateringen",
+    "stop_count": 15
+  },
+  {
+    "name": "Waterland",
+    "stop_count": 8
+  },
+  {
+    "name": "Waterlandkerkje",
+    "stop_count": 1
+  },
+  {
+    "name": "Watervliet",
+    "stop_count": 1
+  },
+  {
+    "name": "Waverveen",
+    "stop_count": 4
+  },
+  {
+    "name": "Wedde",
+    "stop_count": 10
+  },
+  {
+    "name": "Wedderveen",
+    "stop_count": 2
+  },
+  {
+    "name": "Wedderveer",
+    "stop_count": 6
+  },
+  {
+    "name": "Weebosch",
+    "stop_count": 4
+  },
+  {
+    "name": "Weelde",
+    "stop_count": 1
+  },
+  {
+    "name": "Weende",
+    "stop_count": 1
+  },
+  {
+    "name": "Weener Bus",
+    "stop_count": 1
+  },
+  {
+    "name": "Weerdinge",
+    "stop_count": 11
+  },
+  {
+    "name": "Weerselo",
+    "stop_count": 17
+  },
+  {
+    "name": "Weert",
+    "stop_count": 83
+  },
+  {
+    "name": "Weesp",
+    "stop_count": 40
+  },
+  {
+    "name": "Wehe-den Hoorn",
+    "stop_count": 10
+  },
+  {
+    "name": "Wehl",
+    "stop_count": 13
+  },
+  {
+    "name": "Weidum",
+    "stop_count": 8
+  },
+  {
+    "name": "Weijerswold",
+    "stop_count": 1
+  },
+  {
+    "name": "Weiteveen",
+    "stop_count": 19
+  },
+  {
+    "name": "Wekerom",
+    "stop_count": 13
+  },
+  {
+    "name": "Welberg",
+    "stop_count": 2
+  },
+  {
+    "name": "Well",
+    "stop_count": 16
+  },
+  {
+    "name": "Wellerlooi",
+    "stop_count": 8
+  },
+  {
+    "name": "Wellseind",
+    "stop_count": 2
+  },
+  {
+    "name": "Wemeldinge",
+    "stop_count": 10
+  },
+  {
+    "name": "Wenum",
+    "stop_count": 6
+  },
+  {
+    "name": "Weper",
+    "stop_count": 4
+  },
+  {
+    "name": "Weperpolder",
+    "stop_count": 2
+  },
+  {
+    "name": "Wercheren",
+    "stop_count": 2
+  },
+  {
+    "name": "Wergea",
+    "stop_count": 4
+  },
+  {
+    "name": "Werkendam",
+    "stop_count": 18
+  },
+  {
+    "name": "Werkhoven",
+    "stop_count": 4
+  },
+  {
+    "name": "Wernhout",
+    "stop_count": 2
+  },
+  {
+    "name": "Wervershoof",
+    "stop_count": 14
+  },
+  {
+    "name": "Wesepe",
+    "stop_count": 12
+  },
+  {
+    "name": "Wessem",
+    "stop_count": 6
+  },
+  {
+    "name": "West Aan Zee",
+    "stop_count": 1
+  },
+  {
+    "name": "West Terschelling",
+    "stop_count": 16
+  },
+  {
+    "name": "West aan Zee",
+    "stop_count": 2
+  },
+  {
+    "name": "West-Graftdijk",
+    "stop_count": 2
+  },
+  {
+    "name": "West-Souburg",
+    "stop_count": 2
+  },
+  {
+    "name": "Westbeemster",
+    "stop_count": 7
+  },
+  {
+    "name": "Westbroek",
+    "stop_count": 14
+  },
+  {
+    "name": "Westdorpe",
+    "stop_count": 14
+  },
+  {
+    "name": "Westelbeers",
+    "stop_count": 5
+  },
+  {
+    "name": "Westendorp",
+    "stop_count": 2
+  },
+  {
+    "name": "Westenschouwen",
+    "stop_count": 10
+  },
+  {
+    "name": "Westerbeek",
+    "stop_count": 17
+  },
+  {
+    "name": "Westerblokker",
+    "stop_count": 3
+  },
+  {
+    "name": "Westerbork",
+    "stop_count": 20
+  },
+  {
+    "name": "Westerbroek",
+    "stop_count": 4
+  },
+  {
+    "name": "Westeremden",
+    "stop_count": 7
+  },
+  {
+    "name": "Westergeast",
+    "stop_count": 1
+  },
+  {
+    "name": "Westergeest",
+    "stop_count": 3
+  },
+  {
+    "name": "Westerhaar",
+    "stop_count": 19
+  },
+  {
+    "name": "Westerhoven",
+    "stop_count": 12
+  },
+  {
+    "name": "Westerland",
+    "stop_count": 2
+  },
+  {
+    "name": "Westerlee",
+    "stop_count": 16
+  },
+  {
+    "name": "Westernieland",
+    "stop_count": 2
+  },
+  {
+    "name": "Westerveld",
+    "stop_count": 2
+  },
+  {
+    "name": "Westervoort",
+    "stop_count": 30
+  },
+  {
+    "name": "Westerwijk",
+    "stop_count": 1
+  },
+  {
+    "name": "Westhem",
+    "stop_count": 2
+  },
+  {
+    "name": "Westhoek",
+    "stop_count": 6
+  },
+  {
+    "name": "Westkapelle",
+    "stop_count": 31
+  },
+  {
+    "name": "Westlaren",
+    "stop_count": 4
+  },
+  {
+    "name": "Westmaas",
+    "stop_count": 4
+  },
+  {
+    "name": "Westwoud",
+    "stop_count": 4
+  },
+  {
+    "name": "Westzaan",
+    "stop_count": 14
+  },
+  {
+    "name": "Wetering",
+    "stop_count": 4
+  },
+  {
+    "name": "Weteringbrug",
+    "stop_count": 6
+  },
+  {
+    "name": "Wetsens",
+    "stop_count": 4
+  },
+  {
+    "name": "Wetsinge",
+    "stop_count": 4
+  },
+  {
+    "name": "Weurt",
+    "stop_count": 2
+  },
+  {
+    "name": "Weustenrade",
+    "stop_count": 2
+  },
+  {
+    "name": "Wezep",
+    "stop_count": 21
+  },
+  {
+    "name": "Wezup",
+    "stop_count": 6
+  },
+  {
+    "name": "Wichmond",
+    "stop_count": 7
+  },
+  {
+    "name": "Wier",
+    "stop_count": 4
+  },
+  {
+    "name": "Wierden",
+    "stop_count": 12
+  },
+  {
+    "name": "Wierhuizen",
+    "stop_count": 2
+  },
+  {
+    "name": "Wieringerwaard",
+    "stop_count": 7
+  },
+  {
+    "name": "Wieringerwerf",
+    "stop_count": 16
+  },
+  {
+    "name": "Wierum",
+    "stop_count": 4
+  },
+  {
+    "name": "Wijbosch",
+    "stop_count": 5
+  },
+  {
+    "name": "Wijchen",
+    "stop_count": 94
+  },
+  {
+    "name": "Wijckel",
+    "stop_count": 12
+  },
+  {
+    "name": "Wijdenes",
+    "stop_count": 16
+  },
+  {
+    "name": "Wijdewormer",
+    "stop_count": 3
+  },
+  {
+    "name": "Wijhe",
+    "stop_count": 26
+  },
+  {
+    "name": "Wijk Aan Zee",
+    "stop_count": 2
+  },
+  {
+    "name": "Wijk Bij Duurstede",
+    "stop_count": 1
+  },
+  {
+    "name": "Wijk En Aalburg",
+    "stop_count": 3
+  },
+  {
+    "name": "Wijk aan Zee",
+    "stop_count": 7
+  },
+  {
+    "name": "Wijk bij Duurstede",
+    "stop_count": 23
+  },
+  {
+    "name": "Wijk en Aalburg",
+    "stop_count": 16
+  },
+  {
+    "name": "Wijlre",
+    "stop_count": 10
+  },
+  {
+    "name": "Wijnaldum",
+    "stop_count": 5
+  },
+  {
+    "name": "Wijnandsrade",
+    "stop_count": 4
+  },
+  {
+    "name": "Wijnbergen",
+    "stop_count": 2
+  },
+  {
+    "name": "Wijngaarden",
+    "stop_count": 6
+  },
+  {
+    "name": "Wijnjewoude",
+    "stop_count": 18
+  },
+  {
+    "name": "Wijster",
+    "stop_count": 6
+  },
+  {
+    "name": "Wijthmen",
+    "stop_count": 6
+  },
+  {
+    "name": "Wilbertoord",
+    "stop_count": 2
+  },
+  {
+    "name": "Wildervank",
+    "stop_count": 32
+  },
+  {
+    "name": "Wilhelminadorp",
+    "stop_count": 6
+  },
+  {
+    "name": "Wilhelminaoord",
+    "stop_count": 2
+  },
+  {
+    "name": "Willemsoord",
+    "stop_count": 4
+  },
+  {
+    "name": "Willemstad",
+    "stop_count": 5
+  },
+  {
+    "name": "Willeskop",
+    "stop_count": 12
+  },
+  {
+    "name": "Wilnis",
+    "stop_count": 30
+  },
+  {
+    "name": "Wilp",
+    "stop_count": 10
+  },
+  {
+    "name": "Wilsum",
+    "stop_count": 10
+  },
+  {
+    "name": "Windesheim",
+    "stop_count": 4
+  },
+  {
+    "name": "Windraak",
+    "stop_count": 2
+  },
+  {
+    "name": "Winkel",
+    "stop_count": 10
+  },
+  {
+    "name": "Winneweer",
+    "stop_count": 2
+  },
+  {
+    "name": "Winschoten",
+    "stop_count": 56
+  },
+  {
+    "name": "Winssen",
+    "stop_count": 8
+  },
+  {
+    "name": "Winsum",
+    "stop_count": 27
+  },
+  {
+    "name": "Wintelre",
+    "stop_count": 8
+  },
+  {
+    "name": "Winterswijk",
+    "stop_count": 28
+  },
+  {
+    "name": "Winterswijk Corle",
+    "stop_count": 1
+  },
+  {
+    "name": "Winterswijk Henxel",
+    "stop_count": 2
+  },
+  {
+    "name": "Winterswijk Kotten",
+    "stop_count": 2
+  },
+  {
+    "name": "Winterswijk Meddo",
+    "stop_count": 3
+  },
+  {
+    "name": "Winterswijk Miste",
+    "stop_count": 3
+  },
+  {
+    "name": "Winterswijk West",
+    "stop_count": 1
+  },
+  {
+    "name": "Winterswijk Woold",
+    "stop_count": 3
+  },
+  {
+    "name": "Wirdum",
+    "stop_count": 3
+  },
+  {
+    "name": "Wissenkerke",
+    "stop_count": 7
+  },
+  {
+    "name": "Witharen",
+    "stop_count": 4
+  },
+  {
+    "name": "Witmarsum",
+    "stop_count": 8
+  },
+  {
+    "name": "Wittelte",
+    "stop_count": 2
+  },
+  {
+    "name": "Wittem",
+    "stop_count": 4
+  },
+  {
+    "name": "Witten",
+    "stop_count": 3
+  },
+  {
+    "name": "Wittenberg",
+    "stop_count": 9
+  },
+  {
+    "name": "Witteveen",
+    "stop_count": 4
+  },
+  {
+    "name": "Wittewierum",
+    "stop_count": 2
+  },
+  {
+    "name": "Wiuwert",
+    "stop_count": 2
+  },
+  {
+    "name": "Wjelsryp",
+    "stop_count": 4
+  },
+  {
+    "name": "Woensdrecht",
+    "stop_count": 1
+  },
+  {
+    "name": "Woerden",
+    "stop_count": 110
+  },
+  {
+    "name": "Woerdense Verlaat",
+    "stop_count": 6
+  },
+  {
+    "name": "Woeste Hoeve",
+    "stop_count": 5
+  },
+  {
+    "name": "Wognum",
+    "stop_count": 21
+  },
+  {
+    "name": "Woldendorp",
+    "stop_count": 11
+  },
+  {
+    "name": "Wolfersveen",
+    "stop_count": 2
+  },
+  {
+    "name": "Wolfheze",
+    "stop_count": 13
+  },
+  {
+    "name": "Wolphaartsdijk",
+    "stop_count": 10
+  },
+  {
+    "name": "Wolsum",
+    "stop_count": 1
+  },
+  {
+    "name": "Woltersum",
+    "stop_count": 2
+  },
+  {
+    "name": "Wolvega",
+    "stop_count": 19
+  },
+  {
+    "name": "Wommels",
+    "stop_count": 10
+  },
+  {
+    "name": "Wons",
+    "stop_count": 4
+  },
+  {
+    "name": "Workum",
+    "stop_count": 18
+  },
+  {
+    "name": "Wormer",
+    "stop_count": 35
+  },
+  {
+    "name": "Wormerveer",
+    "stop_count": 37
+  },
+  {
+    "name": "Wortel",
+    "stop_count": 2
+  },
+  {
+    "name": "Woubrugge",
+    "stop_count": 13
+  },
+  {
+    "name": "Woudenberg",
+    "stop_count": 21
+  },
+  {
+    "name": "Woudrichem",
+    "stop_count": 5
+  },
+  {
+    "name": "Woudsend",
+    "stop_count": 6
+  },
+  {
+    "name": "Wouw",
+    "stop_count": 12
+  },
+  {
+    "name": "Wouwse Plantage",
+    "stop_count": 4
+  },
+  {
+    "name": "Wyler",
+    "stop_count": 14
+  },
+  {
+    "name": "Wyns",
+    "stop_count": 2
+  },
+  {
+    "name": "Wytgaard",
+    "stop_count": 6
+  },
+  {
+    "name": "Wânswert",
+    "stop_count": 2
+  },
+  {
+    "name": "Yerseke",
+    "stop_count": 12
+  },
+  {
+    "name": "Ypecolsgea",
+    "stop_count": 4
+  },
+  {
+    "name": "Ysbrechtum",
+    "stop_count": 2
+  },
+  {
+    "name": "Ysselsteyn",
+    "stop_count": 4
+  },
+  {
+    "name": "Zaamslag",
+    "stop_count": 9
+  },
+  {
+    "name": "Zaandam",
+    "stop_count": 168
+  },
+  {
+    "name": "Zaandijk",
+    "stop_count": 24
+  },
+  {
+    "name": "Zaanstad",
+    "stop_count": 2
+  },
+  {
+    "name": "Zalk",
+    "stop_count": 4
+  },
+  {
+    "name": "Zaltbommel",
+    "stop_count": 49
+  },
+  {
+    "name": "Zandberg",
+    "stop_count": 2
+  },
+  {
+    "name": "Zandeweer",
+    "stop_count": 4
+  },
+  {
+    "name": "Zandhuizen",
+    "stop_count": 2
+  },
+  {
+    "name": "Zandstraat",
+    "stop_count": 2
+  },
+  {
+    "name": "Zandvoort",
+    "stop_count": 42
+  },
+  {
+    "name": "Zeddam",
+    "stop_count": 7
+  },
+  {
+    "name": "Zeeland",
+    "stop_count": 23
+  },
+  {
+    "name": "Zeerijp",
+    "stop_count": 8
+  },
+  {
+    "name": "Zeevang",
+    "stop_count": 3
+  },
+  {
+    "name": "Zeewolde",
+    "stop_count": 70
+  },
+  {
+    "name": "Zegge",
+    "stop_count": 5
+  },
+  {
+    "name": "Zegveld",
+    "stop_count": 20
+  },
+  {
+    "name": "Zeijen",
+    "stop_count": 4
+  },
+  {
+    "name": "Zeilberg",
+    "stop_count": 2
+  },
+  {
+    "name": "Zeist",
+    "stop_count": 108
+  },
+  {
+    "name": "Zelhem",
+    "stop_count": 33
+  },
+  {
+    "name": "Zelzate",
+    "stop_count": 11
+  },
+  {
+    "name": "Zenderen",
+    "stop_count": 11
+  },
+  {
+    "name": "Zetten",
+    "stop_count": 13
+  },
+  {
+    "name": "Zetten-Andelst",
+    "stop_count": 2
+  },
+  {
+    "name": "Zevenaar",
+    "stop_count": 46
+  },
+  {
+    "name": "Zevenbergen",
+    "stop_count": 32
+  },
+  {
+    "name": "Zevenbergsche Hoek",
+    "stop_count": 6
+  },
+  {
+    "name": "Zevenbergschen Hoek",
+    "stop_count": 1
+  },
+  {
+    "name": "Zevenhoven",
+    "stop_count": 8
+  },
+  {
+    "name": "Zevenhuizen",
+    "stop_count": 47
+  },
+  {
+    "name": "Zierikzee",
+    "stop_count": 42
+  },
+  {
+    "name": "Zieuwent",
+    "stop_count": 4
+  },
+  {
+    "name": "Zijderveld",
+    "stop_count": 2
+  },
+  {
+    "name": "Zijdewind",
+    "stop_count": 2
+  },
+  {
+    "name": "Zijpe",
+    "stop_count": 4
+  },
+  {
+    "name": "Zoelen",
+    "stop_count": 6
+  },
+  {
+    "name": "Zoelmond",
+    "stop_count": 6
+  },
+  {
+    "name": "Zoetermeer",
+    "stop_count": 188
+  },
+  {
+    "name": "Zoeterwoude",
+    "stop_count": 14
+  },
+  {
+    "name": "Zoeterwoude-Rd",
+    "stop_count": 1
+  },
+  {
+    "name": "Zoeterwoude-Rijndijk",
+    "stop_count": 18
+  },
+  {
+    "name": "Zonnemaire",
+    "stop_count": 4
+  },
+  {
+    "name": "Zoutelande",
+    "stop_count": 12
+  },
+  {
+    "name": "Zoutkamp",
+    "stop_count": 9
+  },
+  {
+    "name": "Zuid-Beijerland",
+    "stop_count": 11
+  },
+  {
+    "name": "Zuid-Scharwoude",
+    "stop_count": 12
+  },
+  {
+    "name": "Zuidbarge",
+    "stop_count": 14
+  },
+  {
+    "name": "Zuidbroek",
+    "stop_count": 23
+  },
+  {
+    "name": "Zuiddorpe",
+    "stop_count": 8
+  },
+  {
+    "name": "Zuidermeer",
+    "stop_count": 2
+  },
+  {
+    "name": "Zuideropgaande",
+    "stop_count": 6
+  },
+  {
+    "name": "Zuiderwoude",
+    "stop_count": 10
+  },
+  {
+    "name": "Zuidhorn",
+    "stop_count": 23
+  },
+  {
+    "name": "Zuidland",
+    "stop_count": 23
+  },
+  {
+    "name": "Zuidlaren",
+    "stop_count": 20
+  },
+  {
+    "name": "Zuidoostbeemster",
+    "stop_count": 34
+  },
+  {
+    "name": "Zuidveen",
+    "stop_count": 2
+  },
+  {
+    "name": "Zuidvelde",
+    "stop_count": 2
+  },
+  {
+    "name": "Zuidwolde",
+    "stop_count": 33
+  },
+  {
+    "name": "Zuidzande",
+    "stop_count": 4
+  },
+  {
+    "name": "Zuilichem",
+    "stop_count": 14
+  },
+  {
+    "name": "Zuna",
+    "stop_count": 3
+  },
+  {
+    "name": "Zundert",
+    "stop_count": 22
+  },
+  {
+    "name": "Zurich",
+    "stop_count": 2
+  },
+  {
+    "name": "Zutphen",
+    "stop_count": 67
+  },
+  {
+    "name": "Zutphen (Hoven)",
+    "stop_count": 6
+  },
+  {
+    "name": "Zuurdijk",
+    "stop_count": 4
+  },
+  {
+    "name": "Zwaag",
+    "stop_count": 37
+  },
+  {
+    "name": "Zwaagdijk",
+    "stop_count": 25
+  },
+  {
+    "name": "Zwaanshoek",
+    "stop_count": 10
+  },
+  {
+    "name": "Zwammerdam",
+    "stop_count": 15
+  },
+  {
+    "name": "Zwanenburg",
+    "stop_count": 17
+  },
+  {
+    "name": "Zwartebroek",
+    "stop_count": 6
+  },
+  {
+    "name": "Zwartemeer",
+    "stop_count": 10
+  },
+  {
+    "name": "Zwartenberg",
+    "stop_count": 2
+  },
+  {
+    "name": "Zwartewaal",
+    "stop_count": 2
+  },
+  {
+    "name": "Zwartsluis",
+    "stop_count": 18
+  },
+  {
+    "name": "Zweeloo",
+    "stop_count": 2
+  },
+  {
+    "name": "Zweins",
+    "stop_count": 4
+  },
+  {
+    "name": "Zwijndrecht",
+    "stop_count": 62
+  },
+  {
+    "name": "Zwinderen",
+    "stop_count": 10
+  },
+  {
+    "name": "Zwolle",
+    "stop_count": 324
+  },
+  {
+    "name": "aardenburg",
+    "stop_count": 1
+  },
+  {
+    "name": "de Wijk",
+    "stop_count": 10
+  }
+]

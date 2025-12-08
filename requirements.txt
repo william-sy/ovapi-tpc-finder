@@ -1,0 +1,11 @@
+# No external dependencies required
+# This project uses only Python 3.7+ standard library modules:
+# - urllib.request (HTTP downloads)
+# - gzip (decompression)
+# - sqlite3 (database)
+# - json (data export)
+# - xml.etree.ElementTree (XML parsing)
+# - pathlib, os, sys, argparse (utilities)
+
+# To run this project, you only need Python 3.7 or higher:
+# python3 --version

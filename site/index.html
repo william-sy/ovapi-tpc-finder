@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVAPI Stop Finder - Find Timing Point Codes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🚆 OVAPI Stop Finder</h1>
+        <p class="subtitle">Find timing point codes (TPCs) for your Home Assistant integration</p>
+        
+        <div class="legend">
+            <div class="legend-title">Transport Types:</div>
+            <div class="legend-items">
+                <span class="legend-item"><span class="line-tag bus">Bus</span></span>
+                <span class="legend-item"><span class="line-tag tram">Tram</span></span>
+                <span class="legend-item"><span class="line-tag train">Train</span></span>
+                <span class="legend-item"><span class="line-tag metro">Metro</span></span>
+                <span class="legend-item"><span class="line-tag ferry">Ferry</span></span>
+                <span class="legend-item"><span class="line-tag boat">Boat</span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <div class="search-container">
+                <label for="city-select">1. Type City/Town:</label>
+                <input 
+                    type="text" 
+                    id="city-select" 
+                    placeholder="Start typing city name (e.g., Rosmalen, Amsterdam)..."
+                    autocomplete="off"
+                >
+                <div id="city-suggestions" class="suggestions"></div>
+
+                <label for="stop-search">2. Search for Stop:</label>
+                <input 
+                    type="text" 
+                    id="stop-search" 
+                    placeholder="Type stop name..." 
+                    disabled
+                >
+                
+                <label for="line-filter">3. Filter by Line (optional):</label>
+                <input 
+                    type="text" 
+                    id="line-filter" 
+                    placeholder="e.g., 4, 251, or leave empty for all lines" 
+                    disabled
+                >
+
+                <div class="filter-options">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="realtime-only-filter">
+                        <span>🟢 Show only stops with real-time data</span>
+                    </label>
+                </div>
+
+                <div class="search-hint" id="search-hint">
+                    Select a city first, then search for stops
+                </div>
+            </div>
+            
+            <div class="selection-tools" id="selection-tools" style="display: none;">
+                <div class="tools-left">
+                    <button id="select-all-btn" class="tool-btn">Select All</button>
+                    <button id="deselect-all-btn" class="tool-btn">Deselect All</button>
+                    <button id="select-pairs-btn" class="tool-btn">Select Pairs</button>
+                    <button id="copy-selected-btn" class="tool-btn primary">Copy Selected TPCs</button>
+                    <span id="selected-count" class="selected-count"></span>
+                </div>
+                <div class="tools-right">
+                    <button id="view-cards-btn" class="tool-btn view-btn active" title="Card View">
+                        <span>⊞</span> Cards
+                    </button>
+                    <button id="view-list-btn" class="tool-btn view-btn" title="List View">
+                        <span>☰</span> List
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="results-section">
+            <div id="results-container" class="results-container view-cards">
+                <div class="empty-state">
+                    <p>👆 Select a city and search for stops to find timing point codes</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <details>
+                <summary>ℹ️ How to use</summary>
+                <div class="info-content">
+                    <h3>Finding Timing Point Codes (TPCs)</h3>
+                    <ol>
+                        <li><strong>Select your city</strong> from the dropdown</li>
+                        <li><strong>Search</strong> for your stop name or line number</li>
+                        <li><strong>Click "Copy TPC"</strong> on the result you want</li>
+                        <li><strong>Paste</strong> the timing point code into your Home Assistant integration setup</li>
+                    </ol>
+
+                    <h3>Multiple Platforms</h3>
+                    <p>
+                        Major stations (like Amsterdam Centraal) have <strong>multiple timing point codes</strong> 
+                        - one for each platform or transport mode. Use the bidirectional/multi-stop feature in 
+                        the integration to monitor multiple platforms at once.
+                    </p>
+
+                    <h3>What is a Timing Point Code?</h3>
+                    <p>
+                        A TPC is an 8-digit code that uniquely identifies a specific stop/platform in the 
+                        OVAPI system. Example: <code>30001953</code>
+                    </p>
+
+                    <h3>Data Source</h3>
+                    <p>
+                        Data is scraped from <a href="http://v0.ovapi.nl" target="_blank">v0.ovapi.nl</a> - 
+                        the public transport API for the Netherlands.
+                    </p>
+                </div>
+            </details>
+
+            <details>
+                <summary>🔗 Links</summary>
+                <div class="info-content">
+                    <ul>
+                        <li><a href="../api-docs/README.md" target="_blank">API Documentation</a></li>
+                        <li><a href="https://github.com/william-sy/ovapi" target="_blank">GitHub Repository</a></li>
+                        <li><a href="http://v0.ovapi.nl" target="_blank">OVAPI Website</a></li>
+                    </ul>
+                </div>
+            </details>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            Data from <a href="http://v0.ovapi.nl" target="_blank">v0.ovapi.nl</a> | 
+            <span id="last-update">Last updated: Loading...</span>
+        </p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
