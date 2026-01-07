@@ -68,18 +68,25 @@ class OVAPIStopFinder {
     
     async loadData() {
         try {
+            // Determine base path for data files
+            // If running on GitHub Pages, use the repo path, otherwise use relative path
+            const isGitHubPages = window.location.hostname.includes('github.io');
+            const basePath = isGitHubPages 
+                ? 'https://william-sy.github.io/ovapi-tpc-finder/data'
+                : '../data';
+            
             // Load cities list
-            const citiesResponse = await fetch('../data/cities.json');
+            const citiesResponse = await fetch(`${basePath}/cities.json`);
             if (!citiesResponse.ok) throw new Error('Failed to load cities');
             this.cities = await citiesResponse.json();
             
             // Load stops by city
-            const stopsResponse = await fetch('../data/stops_by_city.json');
+            const stopsResponse = await fetch(`${basePath}/stops_by_city.json`);
             if (!stopsResponse.ok) throw new Error('Failed to load stops');
             this.stopsByCity = await stopsResponse.json();
             
             // Load lines by stop
-            const linesByStopResponse = await fetch('../data/lines_by_stop.json');
+            const linesByStopResponse = await fetch(`${basePath}/lines_by_stop.json`);
             if (!linesByStopResponse.ok) throw new Error('Failed to load lines');
             this.linesByStop = await linesByStopResponse.json();
             
@@ -587,7 +594,7 @@ class OVAPIStopFinder {
     async copySelected() {
         if (this.selectedTPCs.size === 0) return;
         
-        const tpcs = Array.from(this.selectedTPCs).sort().join(', ');
+        const tpcs = Array.from(this.selectedTPCs).sort().join(',');
         
         try {
             await navigator.clipboard.writeText(tpcs);
